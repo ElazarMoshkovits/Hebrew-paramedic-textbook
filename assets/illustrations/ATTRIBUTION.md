@@ -1,6 +1,6 @@
 # Illustration attribution and licenses
 
-Draft 0.02 — December 22, 2026. The 161 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
+Draft 0.03 — December 22, 2026. The 163 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
 
 All figure IDs map to the published PDF and the machine-readable [catalog](catalog.json). The underlying sources have been resized, framed, cropped, combined with teaching schematics, or rasterized as described below.
 
@@ -289,3 +289,11 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 ## Original project illustrations
 
 The remaining chapter illustrations and the 30 synthetic ECG exercise images (D01–D30) are original project teaching artwork, licensed CC BY-SA 4.0. The ECG images are synthetic and calibrated for their corresponding exercises.
+
+### Original educational illustrations for Israeli ALS context
+
+Three project-created bilingual teaching illustrations use factual material from the MDA April 2024 ALS handbook. The original layouts and artwork are CC BY-SA 4.0. The cited handbook remains subject to its own copyright. MDA photographs, artwork and flowchart designs are excluded from these panels.
+
+- [MDA-AUTH-01.png](MDA-AUTH-01.png) — authorization and medical oversight. Factual sources [MDA ALS 2024, pp. 10–11](https://www.mdais.org/media/5033/als-2024.pdf#page=10), [p. 17](https://www.mdais.org/media/5033/als-2024.pdf#page=17) and [pp. 235–244](https://www.mdais.org/media/5033/als-2024.pdf#page=235).
+- [MDA-MON-01.png](MDA-MON-01.png) — reassessment and documentation intervals. Factual source [MDA ALS 2024, p. 21](https://www.mdais.org/media/5033/als-2024.pdf#page=21).
+- [59-2.png](59-2.png) — local MDA mass-casualty triage labels. Factual source [MDA ALS 2024, pp. 165–170](https://www.mdais.org/media/5033/als-2024.pdf#page=165).
