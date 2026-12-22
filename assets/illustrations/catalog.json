@@ -15,18 +15,18 @@
       "composition": "Original project illustration"
     },
     {
-      "id": "MDA-AUTH-01",
-      "path": "assets/illustrations/MDA-AUTH-01.png",
-      "sha256": "38c16d21703fddad54ee8ec4e0f93eae1c187aecc5803c14aff98ea9822d338b",
+      "id": "ISR-AUTH-01",
+      "path": "assets/illustrations/ISR-AUTH-01.png",
+      "sha256": "21ab9df0a253754238074f3b21d5e8d35f13b28169f25ef1b27bb652fb943149",
       "license": "CC BY-SA 4.0",
       "source_records": [],
       "chapter": 1,
       "section": "1.4",
-      "title_he": "סמכות טיפול וייעוץ רפואי במד״א",
+      "title_he": "סמכות טיפול וייעוץ רפואי — מהדורת הייחוס",
       "title_en": "Authorization and medical oversight",
-      "caption_he": "השוואה לימודית בין קטגוריות הרשאה במד״א. יש לבדוק את הסמכות האישית ואת הנסיבות. פעולה מסומנת בטלפון או חריגה מן הפרוטוקול מחייבת אישור רפואי קודם. לנט״ן בטלמדיסין חלה רשימת ההרשאות הייעודית. מקור הנתונים: מד״א ALS אפריל 2024, עמ׳ 10, 17, 235–237, נספח עמ׳ 239–244.",
+      "caption_he": "השוואה לימודית בין קטגוריות ההרשאה המתוארות במהדורת הייחוס הישראלית. יש לבדוק את הסמכות האישית ואת הנסיבות. פעולה מסומנת בטלפון או חריגה מן הפרוטוקול מחייבת אישור רפואי קודם. לנט״ן בטלמדיסין חלה רשימת ההרשאות הייעודית. מקור הנתונים: מהדורת הייחוס לפרוטוקולי ALS בישראל, אפריל 2024, עמ׳ 10, 17, 235–237, נספח עמ׳ 239–244.",
       "review_action": "new",
-      "composition": "Original bilingual teaching illustration, independent matrix layout and phrasing. Factual categories verified in MDA ALS April 2024, printed pp. 10,17,235–237,239–244 (https://www.mdais.org/media/5033/als-2024.pdf#page=10); no MDA image reproduced."
+      "composition": "Original bilingual teaching illustration, independent matrix layout and phrasing. Factual categories verified in MDA ALS April 2024, printed pp. 10,17,235–237,239–244 (https://www.mdais.org/media/5033/als-2024.pdf#page=10); no MDA image reproduced. Draft 0.05: organization-neutral heading and reference terminology; original clinical facts and underlying source attribution retained."
     },
     {
       "id": "SAFE-01",
@@ -1251,18 +1251,18 @@
       "composition": "Original project illustration"
     },
     {
-      "id": "MDA-MON-01",
-      "path": "assets/illustrations/MDA-MON-01.png",
-      "sha256": "a7b8823374d66f28dcb422b1b5e0d1c5f7c23ca5c07cc3e774171bb7ed3c2594",
+      "id": "ISR-MON-01",
+      "path": "assets/illustrations/ISR-MON-01.png",
+      "sha256": "eccf71f756c1796103526ccf56762e3668c505eb92766acf5d0cb3c61db590a9",
       "license": "CC BY-SA 4.0",
       "source_records": [],
       "chapter": 18,
       "section": "18.6",
-      "title_he": "תיעוד מדדים לאורך מפגש במד״א",
+      "title_he": "תיעוד מדדים לאורך מפגש — מהדורת הייחוס",
       "title_en": "Reassessment and documentation schedule",
-      "caption_he": "תדירות תיעוד מדדים לפי אוגדן מד״א ALS 2024, עמ׳ 21. חריג לנסיעה רגילה ממושכת מעל 30 דקות כשמערך המדדים הראשון תקין מאפשר תיעוד בכל 30 דקות. לפני מסירה מדידה נוספת אם חלפו לפחות 10 דקות מאז המדידה הקודמת. שינוי קליני או התערבות מחייבים הערכה מתאימה בזמן.",
+      "caption_he": "תדירות תיעוד מדדים לפי מהדורת הייחוס הישראלית 2024, עמ׳ 21. חריג לנסיעה רגילה ממושכת מעל 30 דקות כשמערך המדדים הראשון תקין מאפשר תיעוד בכל 30 דקות. לפני מסירה מדידה נוספת אם חלפו לפחות 10 דקות מאז המדידה הקודמת. שינוי קליני או התערבות מחייבים הערכה מתאימה בזמן.",
       "review_action": "new",
-      "composition": "Original factual schedule in independent bilingual teaching panel, based on the documentation rule in MDA ALS April 2024 printed p. 21 (https://www.mdais.org/media/5033/als-2024.pdf#page=21). No reproduced MDA artwork."
+      "composition": "Original factual schedule in independent bilingual teaching panel, based on the documentation rule in MDA ALS April 2024 printed p. 21 (https://www.mdais.org/media/5033/als-2024.pdf#page=21). No reproduced MDA artwork. Draft 0.05: organization-neutral heading and reference terminology; original clinical facts and underlying source attribution retained."
     },
     {
       "id": "MON-05",
@@ -2281,7 +2281,7 @@
       "section": "45.3",
       "title_he": "שליטה בדימום חיצוני",
       "title_en": "External haemorrhage control",
-      "caption_he": "התרשים מציג בחירת אמצעי לפי מיקום וחומרת הדימום, והערכה חוזרת. השימוש בחסם או במילוי פצע תלוי בהתוויה ובהכשרה; אין כאן הוראות לביצוע המיומנות. במד״א לחץ ישיר בעדיפות ראשונה כאשר מעשי, והנחת חסם עורקים ראשוני במרחק כ־10 ס״מ מעל מקור הדימום או גבוה בגפה כשהמקור אינו נגיש, בהתאם לציוד ולנוהל. אין לבצע מילוי פצע חודר לחזה. מקור מד״א ALS 2024 עמ׳ 117, 274, 276–278, ראו סעיף 45.3.",
+      "caption_he": "התרשים מציג בחירת אמצעי לפי מיקום וחומרת הדימום, והערכה חוזרת. השימוש בחסם או במילוי פצע תלוי בהתוויה ובהכשרה; אין כאן הוראות לביצוע המיומנות. במהדורת הייחוס הישראלית לחץ ישיר בעדיפות ראשונה כאשר מעשי, והנחת חסם עורקים ראשוני במרחק כ־10 ס״מ מעל מקור הדימום או גבוה בגפה כשהמקור אינו נגיש, בהתאם לציוד ולנוהל. אין לבצע מילוי פצע חודר לחזה. מקור: מהדורת הייחוס הישראלית 2024 עמ׳ 117, 274, 276–278, ראו סעיף 45.3.",
       "review_action": "retain",
       "composition": "Original project illustration"
     },
@@ -2384,7 +2384,7 @@
       "section": "46.7",
       "title_he": "ציוני דרך אנטומיים בבית החזה",
       "title_en": "Chest wall landmarks and intercostal spaces",
-      "caption_he": "זיהוי סכמטי של מרווח בין־צלעי שני בקו אמצע עצם הבריח, ומרווחים 4–5 בקו בית השחי הקדמי כפי שנקבעו במיומנות מד״א ALS 2024 (עמ׳ 260). כלי הדם והעצב סמוכים לשפת הצלע. התרשים אינו מגדיר עומק או אורך מחט; התערבות מחייבת זיהוי אנטומי מעשי, התאמת התקן, התוויה והכשרה, ראו סעיף 46.7. מקור עובדתי: אוגדן מד״א ALS 2024, עמ׳ 260.",
+      "caption_he": "זיהוי סכמטי של מרווח בין־צלעי שני בקו אמצע עצם הבריח, ומרווחים 4–5 בקו בית השחי הקדמי כפי שנקבעו במיומנות המתוארת במהדורת הייחוס הישראלית 2024 (עמ׳ 260). כלי הדם והעצב סמוכים לשפת הצלע. התרשים אינו מגדיר עומק או אורך מחט; התערבות מחייבת זיהוי אנטומי מעשי, התאמת התקן, התוויה והכשרה, ראו סעיף 46.7. מקור עובדתי: מהדורת הייחוס הישראלית 2024, עמ׳ 260.",
       "review_action": "replace",
       "composition": "Original project educational anatomical diagram; factual source MDA ALS 2024 p.260; no reproduced source artwork"
     },
@@ -2467,7 +2467,7 @@
       "section": "48.4",
       "title_he": "מיקום אנטומי של התקן קיבוע אגן",
       "title_en": "Pelvic compression device landmarks",
-      "caption_he": "כאשר נבחר התקן בהתוויית המערכת, מיקומו בסביבות הטרוכנטרים הגדולים, לא מעל רכסי הכסל. איור ללא כוח מופעל, ללא המלצה גורפת, וללא בדיקת יציבות ידנית. מקומו של מקבע על הטרוכנטרים הגדולים תואם למיומנות מד״א ALS 2024 עמ׳ 275, כאשר קיימת התוויה. ראו סעיף 48.4.",
+      "caption_he": "כאשר נבחר התקן בהתוויית המערכת, מיקומו בסביבות הטרוכנטרים הגדולים, לא מעל רכסי הכסל. איור ללא כוח מופעל, ללא המלצה גורפת, וללא בדיקת יציבות ידנית. מקומו של מקבע על הטרוכנטרים הגדולים תואם למיומנות המתוארת במהדורת הייחוס הישראלית 2024 עמ׳ 275, כאשר קיימת התוויה. ראו סעיף 48.4.",
       "review_action": "retain",
       "composition": "Original project illustration"
     },
@@ -2654,7 +2654,7 @@
       "section": "52.6",
       "title_he": "חיישן לפני או אחרי תעלת העורק",
       "title_en": "Preductal and postductal saturation landmarks",
-      "caption_he": "ביילוד יד ימין משמשת נקודת מדידה קדם־דוקטלית ורגל נקודה בתר־דוקטלית בעת הערכה מתאימה. אין כאן ערכי יעד או הוראת טיפול. בנוהל הטיפול המיידי ביילוד במד״א ALS 2024 עמ׳ 41 מקום הניטור הוא יד ימין בלבד. ההשוואה לנקודה בתר־דוקטלית משמשת להבנת הפיזיולוגיה ואינה הוראה למדידה כפולה בשטח.",
+      "caption_he": "ביילוד יד ימין משמשת נקודת מדידה קדם־דוקטלית ורגל נקודה בתר־דוקטלית בעת הערכה מתאימה. אין כאן ערכי יעד או הוראת טיפול. בנוהל הטיפול המיידי ביילוד במהדורת הייחוס הישראלית 2024 עמ׳ 41 מקום הניטור הוא יד ימין בלבד. ההשוואה לנקודה בתר־דוקטלית משמשת להבנת הפיזיולוגיה ואינה הוראה למדידה כפולה בשטח.",
       "review_action": "retain",
       "composition": "Original project illustration"
     },
@@ -2801,7 +2801,7 @@
       "section": "56.6",
       "title_he": "צניחת חבל הטבור: דחיסה ומנח",
       "title_en": "Cord prolapse: compression and positioning",
-      "caption_he": "חבל הטבור עלול להילחץ ליד החלק המקדים. מנח ברכיים–חזה בזירה או צידי בטוח בהעברה מוצג עקרונית בלבד. פעולה לפי הנחיית הצוות המוסמך ובהתאם לנסיבות. במד״א ALS 2024 עמ׳ 158–159 מתוארת הרמת האגן באמצעות כרית או תנוחת רכינה על ברכיים. יש לתאם מנח מאובטח במהלך הפינוי ולהפחית לחץ על החבל במסגרת ההכשרה. ראו 56.6.",
+      "caption_he": "חבל הטבור עלול להילחץ ליד החלק המקדים. מנח ברכיים–חזה בזירה או צידי בטוח בהעברה מוצג עקרונית בלבד. פעולה לפי הנחיית הצוות המוסמך ובהתאם לנסיבות. במהדורת הייחוס הישראלית 2024 עמ׳ 158–159 מתוארת הרמת האגן באמצעות כרית או תנוחת רכינה על ברכיים. יש לתאם מנח מאובטח במהלך הפינוי ולהפחית לחץ על החבל במסגרת ההכשרה. ראו 56.6.",
       "review_action": "retain",
       "composition": "Original project illustration"
     },
@@ -2815,7 +2815,7 @@
       "section": "56.6",
       "title_he": "כליאת כתפיים: מנח ומיקום לחץ",
       "title_en": "Shoulder dystocia: positioning and pressure regions",
-      "caption_he": "מנח McRoberts וסימון אזור מעל עצם החיק לצורך הבנת המנגנון בלבד, מול איסור לחץ על קרקעית הרחם. מיומנות מצריכה הדרכה מיילדותית מעשית והרשאה. תמרון מק׳רוברטס ולחץ סופראפובי כלולים במסמך מד״א ALS 2024 עמ׳ 160; אין לבצע משיכה בכוח והפעולה דורשת הכשרה. ראו סעיף 56.6.",
+      "caption_he": "מנח McRoberts וסימון אזור מעל עצם החיק לצורך הבנת המנגנון בלבד, מול איסור לחץ על קרקעית הרחם. מיומנות מצריכה הדרכה מיילדותית מעשית והרשאה. תמרון מק׳רוברטס ולחץ סופראפובי כלולים במסמך הייחוס הישראלי 2024 עמ׳ 160; אין לבצע משיכה בכוח והפעולה דורשת הכשרה. ראו סעיף 56.6.",
       "review_action": "retain",
       "composition": "Original project illustration"
     },
@@ -2897,23 +2897,23 @@
       "section": "59.1",
       "title_he": "ניהול מודולרי באירוע רב־נפגעים",
       "title_en": "Modular mass-casualty incident coordination",
-      "caption_he": "ניהול זירה, מיון וטיפול, פינוי והערכה חוזרת מוצגים כתחומי תיאום. שימוש בשיטת המיון המקומית המאושרת וללא ערבוב אלגוריתמים. סדר התפקידים והמיון המקומי נלמד לפי מד״א ALS 2024 עמ׳ 165–170. התרשים מציג עקרונות תיאום כלליים ואינו מגדיר סמכות תפקיד בישראל.",
+      "caption_he": "ניהול זירה, מיון וטיפול, פינוי והערכה חוזרת מוצגים כתחומי תיאום. שימוש בשיטת המיון המקומית המאושרת וללא ערבוב אלגוריתמים. סדר התפקידים והמיון המקומי נלמד לפי מהדורת הייחוס הישראלית 2024 עמ׳ 165–170. התרשים מציג עקרונות תיאום כלליים ואינו מגדיר סמכות תפקיד בישראל.",
       "review_action": "retain",
       "composition": "Original project illustration"
     },
     {
       "id": "59-2",
       "path": "assets/illustrations/59-2.png",
-      "sha256": "8d6850b17e03a8b0350c2bd849a2a63349a88cee8309419e61780e558f98fc76",
+      "sha256": "d6b1842ef6a8dbb40b878c11853372827bedd701700d6c400d6f9d8fe631a02b",
       "license": "CC BY-SA 4.0",
       "source_records": [],
       "chapter": 59,
       "section": "59.2",
-      "title_he": "מיון וסימון נפגעים במד״א",
-      "title_en": "MDA mass-casualty triage labels",
-      "caption_he": "איור לימודי מקורי המבאר את שש אפשרויות הסימון המקומיות בשלבי הערכה, לפי אוגדן ALS מד״א אפריל 2024 עמ׳ 165–170. לבן טרם מיון, ירוק לא דחוף, אדום דחוף, צהוב דחוף יציב, כחול אנוש, שחור נפטר. הספחים של הערכת ALS דורשים פראמדיק או רופא; רק פראמדיק או רופא רשאים לסמן נפטר. ההערכה הקלינית ב־START/SALT מתבצעת לפי המסלול המקומי, והתוויות צבע אחרות המופיעות בשיטות בין־לאומיות הן ידע השוואתי. האיור אינו תחליף לתג הרשמי או לפרוטוקול. ראו סעיפים 59.2 ו־59.3.",
+      "title_he": "מיון וסימון נפגעים — מהדורת הייחוס הישראלית",
+      "title_en": "Mass-casualty triage labels — Israeli reference edition",
+      "caption_he": "איור לימודי מקורי המבאר את שש אפשרויות הסימון המקומיות בשלבי הערכה, לפי מהדורת הייחוס לפרוטוקולי ALS בישראל, אפריל 2024 עמ׳ 165–170. לבן טרם מיון, ירוק לא דחוף, אדום דחוף, צהוב דחוף יציב, כחול אנוש, שחור נפטר. לפי מהדורת הייחוס הספחים של הערכת ALS דורשים פראמדיק או רופא; רק פראמדיק או רופא רשאים לסמן נפטר. מהדורת הייחוס מתארת את שיטות START ו־SALT בהקשרים המוגדרים בה. בפועל משתמשים בשיטת המיון המאושרת במסגרת השירות; התוויות צבע אחרות בשיטות בין־לאומיות משמשות להשוואה לימודית. האיור אינו תחליף לתג הרשמי או לפרוטוקול. ראו סעיפים 59.2 ו־59.3.",
       "review_action": "replace",
-      "composition": "Original project teaching graphic summarizing facts from MDA ALS 2024 pp. 165–170; no artwork, tag form, or flowchart from the manual reproduced.",
+      "composition": "Original project teaching graphic summarizing facts from MDA ALS 2024 pp. 165–170; no artwork, tag form, or flowchart from the manual reproduced. Draft 0.05: organization-neutral heading and reference terminology; original clinical facts and underlying source attribution retained.",
       "fact_sources": [
         {
           "title": "MDA ALS Professional Manual, April 2024, pp.165–170",

@@ -1,6 +1,6 @@
 # Illustration attribution and licenses
 
-Draft 0.04 — December 22, 2026. The 166 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
+Draft 0.05 — December 22, 2026. The 166 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
 
 All figure IDs map to the published PDF and the machine-readable [catalog](catalog.json). The underlying sources have been resized, framed, cropped, combined with teaching schematics, or rasterized as described below.
 
@@ -294,9 +294,9 @@ The remaining chapter illustrations and the 30 synthetic ECG exercise images (D0
 
 Three project-created bilingual teaching illustrations use factual material from the MDA April 2024 ALS handbook. The original layouts and artwork are CC BY-SA 4.0. The cited handbook remains subject to its own copyright. MDA photographs, artwork and flowchart designs are excluded from these panels.
 
-- [MDA-AUTH-01.png](MDA-AUTH-01.png) — authorization and medical oversight. Factual sources [MDA ALS 2024, pp. 10–11](https://www.mdais.org/media/5033/als-2024.pdf#page=10), [p. 17](https://www.mdais.org/media/5033/als-2024.pdf#page=17) and [pp. 235–244](https://www.mdais.org/media/5033/als-2024.pdf#page=235).
-- [MDA-MON-01.png](MDA-MON-01.png) — reassessment and documentation intervals. Factual source [MDA ALS 2024, p. 21](https://www.mdais.org/media/5033/als-2024.pdf#page=21).
-- [59-2.png](59-2.png) — local MDA mass-casualty triage labels. Factual source [MDA ALS 2024, pp. 165–170](https://www.mdais.org/media/5033/als-2024.pdf#page=165).
+- [ISR-AUTH-01.png](ISR-AUTH-01.png) — authorization and medical oversight. Factual sources [MDA ALS 2024, pp. 10–11](https://www.mdais.org/media/5033/als-2024.pdf#page=10), [p. 17](https://www.mdais.org/media/5033/als-2024.pdf#page=17) and [pp. 235–244](https://www.mdais.org/media/5033/als-2024.pdf#page=235).
+- [ISR-MON-01.png](ISR-MON-01.png) — reassessment and documentation intervals. Factual source [MDA ALS 2024, p. 21](https://www.mdais.org/media/5033/als-2024.pdf#page=21).
+- [59-2.png](59-2.png) — Israeli reference-edition mass-casualty triage labels. Factual source [MDA ALS 2024, pp. 165–170](https://www.mdais.org/media/5033/als-2024.pdf#page=165).
 
 ### Draft 0.04 original teaching improvements
 
@@ -307,3 +307,7 @@ The project created three original additions and redesigned two existing origina
 - [HEMO-THERAPY-01.png](HEMO-THERAPY-01.png) — hemostasis and medication targets. [MDA ALS 2024, p. 291](https://www.mdais.org/media/5033/als-2024.pdf#page=291), [pp. 299–300](https://www.mdais.org/media/5033/als-2024.pdf#page=299).
 - [CARD-01B.png](CARD-01B.png) — heart wall layers and ventricular cycle. [OpenStax Anatomy and Physiology 2e, §19.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle).
 - [46-5.png](46-5.png) — chest wall landmarks and intercostal anatomy. [MDA ALS 2024, p. 260](https://www.mdais.org/media/5033/als-2024.pdf#page=260).
+
+### Draft 0.05 terminology revisions
+
+The project renamed the authorization and reassessment figures ISR-AUTH-01 and ISR-MON-01 (formerly MDA-AUTH-01 and MDA-MON-01) and revised the wording in 59-2. Clinical facts, dates, source attribution and license CC BY-SA 4.0 are preserved. All other original and third-party artwork retains its source credits. The neutral figure captions refer to the April 2024 Israeli ALS reference edition, identified bibliographically in Appendix I.
