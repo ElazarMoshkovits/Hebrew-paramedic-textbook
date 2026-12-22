@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.05 — 2026-12-22
+
+- Standardize all chapter and appendix teaching language around Israeli EMS and ALS protocols and the specified April 2024 reference edition. Use organization-neutral citation labels with unchanged source URLs and preserve the actual publisher in the bibliography.
+- Retain source-specific clinical parameters, indications, limits, route and authorization. Explain that applicable service protocols, equipment and medical oversight govern implementation.
+- Update three original artwork titles and terminology, ten figure catalog records and the PDF cover. Preserve all third-party attribution, original illustration content and ECG images.
+- Maintain the curriculum and local source traceability identifiers and reconcile the revised learning objective in Appendix H.
+- Resolve three independently reviewed RTL readability findings in the emergency number citation, infusion dose-rate explanation and weight-based intramuscular epinephrine calculation.
+
+See the [verified terminology change register](docs/draft-0.05-changes.tsv), [curriculum audit](docs/draft-0.05-curriculum-review.md) and [verification summary](docs/verification.md).
+
 ## 0.04 — 2026-12-22
 
 Independent clinical, educational, curriculum and visual refinement of the Israeli ALS edition.
