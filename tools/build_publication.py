@@ -11,7 +11,8 @@ BUILD=Path(__file__).resolve().parent
 ROOT=BUILD.parent
 TEXT=ROOT/'textbook'
 CATALOG=ROOT/'assets'/'illustrations'/'catalog.json'
-RELEASE_MANIFEST=ROOT/'docs'/'draft-0.01-manifest.json'
+VERSION=(ROOT/'VERSION').read_text(encoding='utf-8').strip()
+RELEASE_MANIFEST=ROOT/'docs'/f'draft-{VERSION}-manifest.json'
 MD=MarkdownIt('commonmark', {'html':False}).enable('table')
 NS='''xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0"'''
 XML='<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -211,7 +212,18 @@ class Book:
         for rec in self.figures.get(self.section,[]):
             title=rec['title_he'];en=rec['title_en'];label='איור '+rec['id']+' — '+title+' ('+en+')'
             self.body.append(p(bookmark(figure_anchor(rec['id']))+self.frame(rec['_path'],label,maxwidth=BODY_WIDTH,maxheight=14.2),'Figure'))
-            caption=span(esc(bidi_text(label)),'Bold')+'<text:line-break/>'+esc(bidi_text(rec.get('caption_he','')))+' '+esc('איור לימודי; ראו ')+link('#'+num_anchor(self.section),esc('סעיף '+self.section))+'.'
+            caption_text=rec.get('caption_he','')
+            section_target='#'+num_anchor(self.section)
+            # When the authored caption already identifies its own section,
+            # make that reference clickable and avoid repeating the locator.
+            existing_ref=re.search(r'(?<![\w])(?:[במל])?סעיף\s+'+re.escape(self.section)+r'(?!\d|\.\d)',caption_text)
+            if existing_ref:
+                body=esc(bidi_text(caption_text[:existing_ref.start()]))
+                body+=link(section_target,esc(bidi_text(existing_ref.group())))
+                body+=esc(bidi_text(caption_text[existing_ref.end():]))+' איור לימודי.'
+            else:
+                body=esc(bidi_text(caption_text))+' '+esc('איור לימודי; ראו ')+link(section_target,esc('סעיף '+self.section))+'.'
+            caption=span(esc(bidi_text(label)),'Bold')+'<text:line-break/>'+body
             if rec.get('source_records'):
                 caption+='<text:line-break/>'+esc('מקור ורישיון: ')
                 credits=[]
@@ -321,7 +333,7 @@ class Book:
             raise ValueError((file.name,i,k,t.content[:80]))
         self.insert_figures()
     def cover_and_toc(self):
-        self.body.extend([p('רפואת חירום טרום־אשפוזית','CoverKicker'),p('ספר לימוד לפרמדיקים','CoverTitle'),p('PARAMEDIC TEXTBOOK','CoverEn'),p('מדעי היסוד • הערכת מטופל • טיפול מתקדם • קבלת החלטות קלינית','CoverSub'),p('11 חלקים  |  62 פרקים  |  9 נספחים','CoverStats'),p(esc(self.edition),'CoverEdition'),p('דצמבר 2026','CoverDate'),p('הספר מיועד להכשרה וללמידה. השימוש הקליני כפוף להרשאה, לנוהל המקומי ולפיקוח רפואי. נדרשים אימות מקצועי אנושי של התוכן והאיורים, אימות מיומנויות בפיקוח והתאמה לתחום העיסוק המקומי.','CoverNotice'),p(link('#toc','מעבר לתוכן העניינים'),'CoverLink')])
+        self.body.extend([p('רפואת חירום טרום־אשפוזית','CoverKicker'),p('ספר לימוד לפרמדיקים','CoverTitle'),p('PARAMEDIC TEXTBOOK','CoverEn'),p('מדעי היסוד • הערכת מטופל • טיפול מתקדם • קבלת החלטות קלינית','CoverSub'),p('11 חלקים  |  62 פרקים  |  9 נספחים','CoverStats'),p(esc(bidi_text(self.edition)),'CoverEdition'),p('דצמבר 2026','CoverDate'),p('הספר מיועד להכשרה וללמידה. השימוש הקליני כפוף להרשאה, לנוהל המקומי ולפיקוח רפואי. נדרשים אימות מקצועי אנושי של התוכן והאיורים, אימות מיומנויות בפיקוח והתאמה לתחום העיסוק המקומי.','CoverNotice'),p('התוכן והאיורים המקוריים ברישיון '+link('https://creativecommons.org/licenses/by-sa/4.0/',esc(bidi_text('CC BY-SA 4.0')))+'. המקורות החיצוניים נשמרים ברישיונותיהם. '+link('https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook','מקור הספר וגרסאותיו')+'.','CoverNotice'),p(link('#toc','מעבר לתוכן העניינים'),'CoverLink')])
         self.body.append(f'<text:h text:style-name="TOCTitle" text:outline-level="1">{bookmark("toc")}תוכן העניינים</text:h>')
         self.body.append(p('לחצו על שם החלק, הפרק או הסעיף כדי לעבור ישירות לתוכן. ניתן להשתמש גם בסימניות במסמך.','TOCIntro'))
         for f,(_,entries) in self.parsed.items():
@@ -455,8 +467,8 @@ def main():
     parser.add_argument('--sample', action='store_true')
     parser.add_argument('--no-new-figures', action='store_true')
     parser.add_argument('--output', type=Path, default=ROOT/'build'/'textbook.odt')
-    parser.add_argument('--edition', default='מהדורה מאוירת עם הסברים מורחבים')
-    parser.add_argument('--verify-source', action='store_true', help='Require the exact draft 0.01 manuscript and illustration hashes.')
+    parser.add_argument('--edition', default=f'מהדורה לימודית מאוירת, טיוטה {VERSION}')
+    parser.add_argument('--verify-source', action='store_true', help='Require the exact current release manuscript and illustration hashes.')
     args = parser.parse_args()
     files = sorted(TEXT.glob('Part_*.md')) + sorted(TEXT.glob('Appendix_*.md'))
     if args.verify_source:

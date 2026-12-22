@@ -1066,8 +1066,6 @@
 
 #### מקורות
 
-- FDA, [Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps — Letter to Health Care Providers, December 17, 2026](https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion), Recommendations, Background והודעות מכשור לפי דגם.
-
 - NHTSA, National EMS Education Standards 2021, עדכון 2025, עמ' 33–34. [תקני חינוך](https://www.ems.gov/assets/EMS_Education_Standards_2021_Updated2_24_25forEO.pdf).
 - NHTSA, National EMS Scope of Practice Model 2019 with 2021 changes, עמ' 28–30, טבלאות IV–VI. [מודל סמכויות](https://rosap.ntl.bts.gov/view/dot/56917/dot_56917_DS1.pdf).
 - NHTSA, Paramedic Instructional Guidelines 2009, עמ' 85–87, ובפרט 86 II.C ו־IV; AEMT Instructional Guidelines 2009, עמ' 30–32 ו־95–97 להקשר ההיסטורי של גישה והשבת נפח; עמ' 98 עוסק בחבלת חזה. [פרמדיק](https://emsa.ca.gov/wp-content/uploads/sites/71/2019/04/National-EMS-Education-Standards-811-077E-01-2009.pdf), [AEMT](https://www.ems.gov/assets/ADV_EMT_Instructional_Guidelines.pdf).
@@ -1088,7 +1086,7 @@
 - WHO 2024, PIVC prevention guideline, [§3.5.2, עמ' PDF 95](https://iris.who.int/bitstream/handle/10665/376722/9789240093829-eng.pdf#page=95), החלפה לאחר החדרה בלתי מבוקרת. CDC, [Injection Safety, Multi-Dose Vials](https://www.cdc.gov/injection-safety/hcp/clinical-safety/index.html).
 - American Society of Hematology, [HIT Guidelines (2018), Recommendations 2.4–2.10, 3.1–3.2](https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for), Queensland Health, [HIT Guideline §4, עמ' 11](https://www.health.qld.gov.au/__data/assets/pdf_file/0035/1178486/hit-guideline.pdf#page=11), מניעת חשיפה להפרין כולל נעילות. [DailyMed, Norepinephrine Bitartrate, §5.1, Emergency Treatment of Extravasation](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ddbef60d-c20a-4ada-928f-e87074c08a54).
 - ACS 2026, [בחירת RhD, Box 2 ותוספת סידן, עמ' 11](https://www.facs.org/media/4y2arm2q/acs-tqp-best-practices-for-transfusion.pdf#page=11), [מעקב לאחר חשיפה, Box 3, עמ' 12](https://www.facs.org/media/4y2arm2q/acs-tqp-best-practices-for-transfusion.pdf#page=12), [סידן והפרדת נתיב, עמ' 24](https://www.facs.org/media/4y2arm2q/acs-tqp-best-practices-for-transfusion.pdf#page=24).
-- FDA, Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps, Letter to Health Care Providers (דצמבר 2026). [השפעת תכונות ערכת העירוי על מסירת תרופות ונוזלים](https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion).
+- FDA, [Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps](https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion), Letter to Health Care Providers, 17 בדצמבר 2026, Recommendations, Background והודעות מכשור לפי דגם.
 
 
 ## פרק 23 — תרופות חירום ותרופות כרוניות

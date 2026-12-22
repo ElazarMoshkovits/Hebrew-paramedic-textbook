@@ -6,7 +6,8 @@ import hashlib
 import json
 
 ROOT = Path(__file__).resolve().parent.parent
-MANIFEST = ROOT / 'docs' / 'draft-0.01-manifest.json'
+VERSION = (ROOT / 'VERSION').read_text(encoding='utf-8').strip()
+MANIFEST = ROOT / 'docs' / f'draft-{VERSION}-manifest.json'
 
 
 def check_files(root, manifest, pdf=None):

@@ -26,3 +26,6 @@
 **/.env
 **/.env.*
 **/*.partial
+
+# Local renderer dependencies may also be installed via a symlink.
+/tools/node_modules

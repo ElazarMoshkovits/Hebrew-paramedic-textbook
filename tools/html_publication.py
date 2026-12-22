@@ -168,7 +168,17 @@ class Converter:
    e=els[i];st=e.get(STY,'');a=self.anchor(e)
    if cover and st=='TOCTitle':out.append('</section>');cover=False
    if st=='LandscapeBreak':
-    assert region is None;out.append('<section class="wide-block">');region='wide'
+    assert region is None
+    # Keep consecutive headings immediately preceding a wide table on the
+    # landscape page with the table, so a forced page break cannot strand them.
+    headings=[]
+    while out and re.match(r'<h[2-5]\b',out[-1]):
+     headings.insert(0,out.pop())
+    out.append('<section class="wide-block">');region='wide'
+    if headings:
+     out.extend(headings)
+     # The print marker repeats the final preceding heading.
+     i+=1;continue
    elif st=='PortraitBreak':
     if region:out.append('</section>');region=None
     i+=1;continue
