@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.03 — 2026-12-22
+
+Israeli ALS educational edition based on the April 2024 Magen David Adom professional handbook.
+
+- Reviewed all 62 chapters, 455 numbered sections and nine appendices for MDA applicability. Adapted 308 sections with original Hebrew source-linked explanations, preserving the educational curriculum. Added 19 local clinical cases.
+- Added 47,013 words relative to draft 0.02, including medication teaching and local clinical context. Appendix E contains 70 acute and 17 chronic medication cards, including nine new local formulary cards.
+- Added two original Israeli clinical teaching illustrations, replaced the original triage illustration with an updated sourced MDA teaching graphic, reviewed all 163 chapter illustrations, and maintained 30 calibrated synthetic ECG exercise panels and attribution.
+- Preserved all 1,062 original curriculum requirements and 24 supplemental MUCC criteria, and reconciled all 421 learning objectives. Added a 130-topic MDA source crosswalk, documenting coverage of the 128 instructional topics and the two unavailable device lesson topics.
+- Corrected integration duplication in two chapters and clarified RTL association of clinical numerical expressions after independent PDF review. Local and international teaching is identified by source and context.
+- Documented specific discrepancies and open qualified medical review requirements for the April 2024 source, current authorizations and practical skills.
+
+See the [verified change register](docs/draft-0.03-changes.tsv), [MDA source traceability](docs/mda-als-2024-traceability.tsv), [curriculum audit](docs/draft-0.03-curriculum-review.md), and [verification and professional review requirements](docs/verification.md).
+
 ## 0.02 — 2026-12-22
 
 Second public educational draft.
