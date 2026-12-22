@@ -1,6 +1,6 @@
 # Illustration attribution and licenses
 
-Draft 0.01 — December 22, 2026. The 153 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
+Draft 0.02 — December 22, 2026. The 158 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
 
 All figure IDs map to the published PDF and the machine-readable [catalog](catalog.json). The underlying sources have been resized, framed, cropped, combined with teaching schematics, or rasterized as described below.
 
@@ -13,7 +13,7 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 
 ### CELL-01 — Nucleated human cell
 
-[CELL-01.png](CELL-01.png). Adaptation: Raster rendering, layout framing and original schematic excerpt where shown; source labels preserved.
+[CELL-01.png](CELL-01.png). Adaptation: Retains original source artwork and positions/meaning of all identifiers; added a bilingual on-image key and high-contrast replacement callouts for source labels 11 and 14. The original CC0 and public-domain attribution line remains visible.
 - [Animal Cell.svg](https://commons.wikimedia.org/wiki/File:Animal_Cell.svg) — Kelvinsong. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [Red Blood Cell](https://bioart.niaid.nih.gov/bioart/444) — Ryan Kissinger; NIAID Visual & Medical Arts. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Courtesy of NIAID
 
@@ -45,8 +45,8 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 
 ### CARD-01 — Heart chambers, valves and circulation
 
-[CARD-01.png](CARD-01.png). Adaptation: Raster rendering, layout framing and original schematic excerpt where shown; source labels preserved.
-- [Human Heart](https://bioart.niaid.nih.gov/bioart/228) — Ryan Kissinger; NIAID Visual & Medical Arts. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+[CARD-01.png](CARD-01.png). Adaptation: Replaced previous simplified chamber cross-section with a detailed CC BY 3.0 OpenStax labeled anterior cutaway, retaining the blood-flow sequence in an original compact bilingual frame. Original source labels preserved.
+- [2008 Internal Anatomy of the HeartN.jpg](https://commons.wikimedia.org/wiki/File:2008_Internal_Anatomy_of_the_HeartN.jpg) — OpenStax College. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). OpenStax College, Anatomy & Physiology, Connexions, 2013. Original illustration reproduced at native resolution, placed in a bilingual teaching frame with original blood-flow recap; source labels unchanged.
 
 ### CARD-02 — Perfusion, resistance and oxygen delivery
 
@@ -219,6 +219,11 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 [46-4.png](46-4.png). Adaptation: Reformatted into a Hebrew-English teaching panel; source image credited.
 - [Blausen 0164 CardiacTamponade 02.png](https://commons.wikimedia.org/wiki/File:Blausen_0164_CardiacTamponade_02.png) — BruceBlaus; Blausen.com staff (2014), WikiJournal of Medicine 1(2), DOI:10.15347/wjm/2014.010. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Resized original source into anatomy comparison; added bilingual labels and preserved other original panel.
 
+### 47-1 — Intracranial hemorrhage compartments
+
+[47-1.png](47-1.png). Adaptation: Original numbered source anatomy unchanged apart from resizing; bilingual explanatory key and clinical limitation; derivative panel CC BY-SA 4.0.
+- [An illustration of the different types of brain hemorrhage.png](https://commons.wikimedia.org/wiki/File:An_illustration_of_the_different_types_of_brain_hemorrhage.png) — MyUpchar. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). MyUpchar; Wikimedia VRT #2019081910003902 confirms rights. Resized original labeled illustration and added Hebrew–English glossary and instructional note; anatomy unchanged. The author released the original via CC BY-SA 4.0. Source page records confirmed copyright-holder permission.
+
 ### 48-1 — Abdominal regions and concealed injury
 
 [48-1.png](48-1.png). Adaptation: Reformatted into a Hebrew-English teaching panel; source image credited.
@@ -243,6 +248,17 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 
 [52-1.png](52-1.png). Adaptation: Reformatted into a Hebrew-English teaching panel; source image credited.
 - [2916 Fetal Circulatory System-02.jpg](https://commons.wikimedia.org/wiki/File:2916_Fetal_Circulatory_System-02.jpg) — OpenStax College. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). 2013 Anatomy & Physiology, Connexions. Historical file-specific CC BY 3.0 from Wikimedia Commons; access source from http://cnx.org/content/col11496/1.6/. Source image resized and laid out alongside the original educational schematic; Hebrew/English heading added.
+
+### 52-3 — Neonatal scalp swelling and hemorrhage compartments
+
+[52-3.png](52-3.png). Adaptation: Original uncropped peer-reviewed Figure 2 resized; all labels and signature retained. New bilingual title, legend and note.
+- [Mechanical birth-related trauma to the neonate: An imaging perspective, Figure 2](https://link.springer.com/article/10.1007/s13244-017-0586-x/figures/2) — Apeksha Chaturvedi, Abhishek Chaturvedi, A. Luana Stanescu, Johan G. Blickman and Steven P. Meyers; illustration signed Nadezhda D. Kiriyak. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Insights Imaging 9, 103–118 (2018), Figure 2; DOI 10.1007/s13244-017-0586-x. Original signed artwork retained. Rescaled the uncropped original academic figure; added Hebrew-English labels and educational clinical context. The source article Rights and permissions section states CC BY 4.0; no third-party exclusion is indicated on Figure 2.
+
+### 55-1 — Tracheostomy versus total laryngectomy
+
+[55-1.png](55-1.png). Adaptation: Two unchanged anatomical source illustrations resized in a bilingual comparison with clinical distinction and NTSP context. Adapted panel CC BY-SA 4.0.
+- [Tracheostomy illustration, Respiratory Failure Treatment](https://commons.wikimedia.org/wiki/File:Tracheostomy_NIH.jpg) — National Heart, Lung, and Blood Institute (NHLBI), NIH. [Public domain (U.S. federal government work)](https://creativecommons.org/publicdomain/mark/1.0/). NHLBI/NIH Respiratory Failure Treatment; https://www.nhlbi.nih.gov/health/respiratory-failure/treatment Resized the original official two-view illustration; anatomy unchanged. Source file page identifies the NHLBI illustration as a U.S. federal government work, public domain.
+- [Diagram showing the position of the stoma after a laryngectomy CRUK 361.svg](https://commons.wikimedia.org/wiki/File:Diagram_showing_the_position_of_the_stoma_after_a_laryngectomy_CRUK_361.svg) — Cancer Research UK / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Required attribution: Cancer Research UK / Wikimedia Commons; VRT ticket #2014090410014061. Cancer Research UK / Wikimedia Commons Used official Wikimedia 1280px raster of the licensed source SVG on white and placed in comparison without anatomical modification; raster URL https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Diagram_showing_the_position_of_the_stoma_after_a_laryngectomy_CRUK_361.svg/1280px-Diagram_showing_the_position_of_the_stoma_after_a_laryngectomy_CRUK_361.svg.png; raster SHA-256 3d9d34254c2c364c93438466e7d10e6c96543cc7e60b84529f62ded3f98cabef. Source file page confirms CC BY-SA 4.0 and copyright-holder permission; attribution to Cancer Research UK / Wikimedia Commons.
 
 ### 56-A1 — Placenta previa and placental abruption
 

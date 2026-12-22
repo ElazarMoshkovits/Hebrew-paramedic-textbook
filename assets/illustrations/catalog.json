@@ -224,7 +224,7 @@
     {
       "id": "CELL-01",
       "path": "assets/illustrations/CELL-01.png",
-      "sha256": "bfc927f3aa5d8aa45971dfbc1c006854d86872ccd73375ba9451698db02a0bb3",
+      "sha256": "23f2bd374f2dca8356b226b8c536aaf981a90db00a52391b416493e86e4d16db",
       "license": "CC BY-SA 4.0 (original project contributions)",
       "source_records": [
         {
@@ -251,9 +251,9 @@
       "section": "7.1",
       "title_he": "תא אדם בעל גרעין",
       "title_en": "Nucleated human cell",
-      "caption_he": "אברוני תא כלליים, ובהשוואה תא דם אדום בוגר החסר גרעין ומיטוכונדריות. הצורה והמיקום משתנים בין סוגי תאים. מקרא: 1 גרעינון (nucleolus); 2 גרעין (nucleus); 3 ריבוזומים (ribosomes); 4 שלפוחית (vesicle); 5 רשת אנדופלזמטית מחוספסת (rough ER); 6 גולג׳י (Golgi); 7 שלד התא (cytoskeleton); 8 רשת אנדופלזמטית חלקה (smooth ER); 9 מיטוכונדריון (mitochondrion); 10 חלולית (vacuole); 11 ציטוזול (cytosol); 12 ליזוזום (lysosome); 13 צנטרוזום/צנטריולים (centrioles); 14 קרום התא (cell membrane). תא דם אדום בוגר חסר גרעין ומיטוכונדריות.",
-      "review_action": "replace",
-      "composition": "Raster rendering, layout framing and original schematic excerpt where shown; source labels preserved."
+      "caption_he": "מרכיבי תא כלליים, ובהשוואה תא דם אדום בוגר החסר גרעין ומיטוכונדריות. הצורה והמיקום משתנים בין סוגי תאים. מקרא: 1 גרעינון (nucleolus); 2 גרעין (nucleus); 3 ריבוזומים (ribosomes); 4 שלפוחית (vesicle); 5 רשת אנדופלזמטית מחוספסת (rough ER); 6 גולג׳י (Golgi); 7 שלד התא (cytoskeleton); 8 רשת אנדופלזמטית חלקה (smooth ER); 9 מיטוכונדריון (mitochondrion); 10 חלולית (vacuole); 11 ציטוזול (cytosol); 12 ליזוזום (lysosome); 13 צנטרוזום/צנטריולים (centrioles); 14 קרום התא (cell membrane). תא דם אדום בוגר חסר גרעין ומיטוכונדריות.",
+      "review_action": "adjust",
+      "composition": "Retains original source artwork and positions/meaning of all identifiers; added a bilingual on-image key and high-contrast replacement callouts for source labels 11 and 14. The original CC0 and public-domain attribution line remains visible."
     },
     {
       "id": "CELL-02",
@@ -346,16 +346,16 @@
     {
       "id": "REG-01",
       "path": "assets/illustrations/REG-01.png",
-      "sha256": "4b6ee37a533612cf6ef4fb49b107624318bc005245683adc14cdbd50b28bd6d2",
+      "sha256": "ea9957b480caa9decb7ae90a21ec7a9fff97c1003cb834f7a01f602a7f8cc0ee",
       "license": "CC BY-SA 4.0",
       "source_records": [],
       "chapter": 7,
       "section": "7.6",
       "title_he": "משוב ובקרת חום",
       "title_en": "Feedback and thermoregulation",
-      "caption_he": "משוב שלילי מפחית סטייה ממשתנה מבוקר; מעגל הגברה עלול להחמיר פגיעה. ויסות חום משלב תגובה עצבית ואיבוד חום לסביבה.",
-      "review_action": "retain",
-      "composition": "Original project illustration"
+      "caption_he": "משוב שלילי מפעיל תגובה המפחיתה סטייה מן התחום המווסת. חיצים דו־כיווניים מציינים שחילוף חום בהולכה (conduction), הסעה (convection) וקרינה (radiation) יכול להביא לאובדן חום או לקליטתו, בהתאם לתנאים ולהפרשי הטמפרטורה. הולכה מחייבת מגע ישיר בין גופים. אידוי (evaporation) של מים מפני העור מסלק חום; יעילותו תלויה בין היתר בלחות הסביבה. הדגם מציג מנגנונים עקרוניים ולא יחס כמותי של איבוד חום.",
+      "review_action": "adjust",
+      "composition": "Original project diagram; preserved feedback panel and redrew heat exchange panel with directional arrows for all four mechanisms, distinguishing bidirectional transfer and evaporation."
     },
     {
       "id": "FLUID-01",
@@ -486,28 +486,44 @@
       "composition": "Raster rendering, layout framing and original schematic excerpt where shown; source labels preserved."
     },
     {
+      "id": "NERV-03",
+      "path": "assets/illustrations/NERV-03.png",
+      "license": "CC BY-SA 4.0",
+      "source_records": [],
+      "chapter": 9,
+      "section": "9.6",
+      "title_he": "לחץ תוך־גולגולתי ורזרבה לפיצוי",
+      "title_en": "Intracranial pressure and compensatory reserve",
+      "caption_he": "עקומה איכותית מקורית המתארת את הקשר האפשרי בין תוספת נפח ללחץ תוך־גולגולתי כאשר רזרבת הפיצוי פוחתת. מקטעי הרוחב שווים ומראים שבחלק התלול יותר אותה תוספת נפח עלולה לגרום לעליית לחץ גדולה יותר. אי אפשר להעריך את רזרבת המטופל לפי עקומה זו או להשתמש בה כערכי סף או יעד טיפול. ראו המקורות וההסבר בסעיף 9.6.",
+      "review_action": "adjust",
+      "composition": "Original educational pressure-volume schematic based on the physiological principle discussed in Monitoring of Intracranial Pressure in Patients with Traumatic Brain Injury (2014), Fig 2, and Continuous Monitoring of the Monro-Kellie Doctrine (2012). Independent qualitative shape with no patient data or reproduced original figure.",
+      "sha256": "79e6af92894c85edfc54b9e7eae9f8432a641c07148cf084573ce62dc826709b"
+    },
+    {
       "id": "CARD-01",
       "path": "assets/illustrations/CARD-01.png",
-      "sha256": "9212a6dd2ad1e306d04d6a405f16c706e35b5109776f5990131a5bd9be58b2be",
+      "sha256": "cc68a46676e6897619068d0b01329133315e98350778f512bd87a6080c5cc144",
       "license": "CC BY-SA 4.0 (original project contributions)",
       "source_records": [
         {
-          "title": "Human Heart",
-          "author": "Ryan Kissinger; NIAID Visual & Medical Arts",
-          "license": "Public domain",
-          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-          "source_page": "https://bioart.niaid.nih.gov/bioart/228",
-          "download_url": "https://bioart.niaid.nih.gov/api/bioarts/228/files/630872",
-          "source_sha256": "4a36e65d74c1e21b861ef2dc85f2a2544e94c71c11b683ffa616fd4e99fe13aa"
+          "title": "2008 Internal Anatomy of the HeartN.jpg",
+          "author": "OpenStax College",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2008_Internal_Anatomy_of_the_HeartN.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2008_Internal_Anatomy_of_the_HeartN.jpg",
+          "source_sha256": "5d962a658cab2538378fa846e2276c67389902c51968d64950873b9850938437",
+          "credit": "OpenStax College, Anatomy & Physiology, Connexions, 2013.",
+          "changes": "Original illustration reproduced at native resolution, placed in a bilingual teaching frame with original blood-flow recap; source labels unchanged."
         }
       ],
       "chapter": 10,
       "section": "10.1",
       "title_he": "הלב ומסלול הדם",
       "title_en": "Heart chambers, valves and circulation",
-      "caption_he": "דם זורם מן הגוף אל הלב הימני ולריאות, ומן הריאות אל הלב השמאלי ולגוף. צבעים מציינים חמצון יחסי בלבד; דם אינו כחול בפועל. הסכמה מבדילה בין האנטומיה, מסלול הזרימה וההולכה החשמלית. מבט חיצוני של הלב וכלי הדם הכליליים (coronary vessels) לצד חתך סכמטי של העליות והחדרים, המסתמים ומסלולי זרימה והולכה.",
-      "review_action": "supplement",
-      "composition": "Raster rendering, layout framing and original schematic excerpt where shown; source labels preserved."
+      "caption_he": "איור חתך אנטומי קדמי מפורט של הלב. ימין המטופל נמצא משמאל לצופה. העלייה הימנית (RA), החדר הימני (RV), העלייה השמאלית (LA), החדר השמאלי (LV), המחיצה הבין־חדרית (interventricular septum), מסתם תלת־צניפי (tricuspid valve), מסתם דו־צניפי (mitral valve), מסתם ריאתי (pulmonary valve) ומסתם אאורטלי (aortic valve) מסומנים באיור. דם זורם מן הגוף דרך הוורידים הנבובים אל העלייה והחדר הימניים, דרך עורקי הריאה אל הריאות, דרך ורידי הריאה אל העלייה והחדר השמאליים, ודרך אבי העורקים אל הגוף. צבעי כלי הדם ממחישים את ההבחנה בין זרימת דם עשיר יחסית בחמצן לבין דם דל יחסית בחמצן; הדם אינו כחול בפועל. שימו לב לדופן החדר השמאלי העבה יחסית.",
+      "review_action": "replace",
+      "composition": "Replaced previous simplified chamber cross-section with a detailed CC BY 3.0 OpenStax labeled anterior cutaway, retaining the blood-flow sequence in an original compact bilingual frame. Original source labels preserved."
     },
     {
       "id": "CARD-01B",
@@ -1031,6 +1047,20 @@
       "caption_he": "איור מושגי של גודל, התפתחות ועתודה פיזיולוגית. התאמת ההערכה נשענת על גיל, הקשר ותפקוד בסיסי, ללא ספי אבחון מתוך האיור.",
       "review_action": "retain",
       "composition": "Original project illustration"
+    },
+    {
+      "id": "AGE-02",
+      "path": "assets/illustrations/AGE-02.png",
+      "license": "CC BY-SA 4.0",
+      "source_records": [],
+      "chapter": 15,
+      "section": "15.2",
+      "title_he": "משולש ההערכה בילדים",
+      "title_en": "Pediatric Assessment Triangle (PAT)",
+      "caption_he": "שלושה מרכיבי התרשמות מהירה בילד: מראה והתנהגות (appearance), עבודת הנשימה (work of breathing) וזרימת דם לעור (circulation to skin). מזהים שינוי מהמצב הבסיסי לפי הגיל וההתפתחות. התרשים מבוסס על ההסבר והמקורות בסעיף 15.2, אינו קובע אבחנה ואינו מחליף הערכה ראשונית, טיפול באיומים ומדידות חוזרות.",
+      "review_action": "adjust",
+      "composition": "Original project illustration of the three established PAT observational domains, using an independent bilingual layout and original wording from the chapter; based on the cited Horeczko et al. 2013 validation and AAP EMS pediatric readiness policy. No reproduced third-party artwork.",
+      "sha256": "5791c4539edaaea90047bca259dc10565fd1f9bdb4800377322c12c69fadcb07"
     },
     {
       "id": "ASSESS-01",
@@ -2253,6 +2283,33 @@
       "composition": "Original project illustration"
     },
     {
+      "id": "47-1",
+      "path": "assets/illustrations/47-1.png",
+      "sha256": "c97b29c72a82ea99072ad264ff3eb3e42dab59531b80aac4d0a715e2fab40346",
+      "license": "CC BY-SA 4.0 (original project contributions; adapted CC BY-SA components remain CC BY-SA 4.0)",
+      "source_records": [
+        {
+          "title": "An illustration of the different types of brain hemorrhage.png",
+          "author": "MyUpchar",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source_page": "https://commons.wikimedia.org/wiki/File:An_illustration_of_the_different_types_of_brain_hemorrhage.png",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/An_illustration_of_the_different_types_of_brain_hemorrhage.png",
+          "source_sha256": "c93eb8b76de95ce8985d7371fe8f636031fc29c89958bd106bb78582e73f3d96",
+          "credit": "MyUpchar; Wikimedia VRT #2019081910003902 confirms rights.",
+          "changes": "Resized original labeled illustration and added Hebrew–English glossary and instructional note; anatomy unchanged.",
+          "permission": "The author released the original via CC BY-SA 4.0. Source page records confirmed copyright-holder permission."
+        }
+      ],
+      "chapter": 47,
+      "section": "47.2",
+      "title_he": "דימומים תוך־גולגולתיים לפי מיקומם",
+      "title_en": "Intracranial hemorrhage compartments",
+      "caption_he": "חתך סכמטי המשווה בין מדורים: המטומה אפידורלית בין העצם לקרום הקשה, המטומה סבדורלית בין הקרום הקשה לקרום העכבישי, דימום תת־עכבישי בחלל שבין הקרום העכבישי לקרום העדין ודימום תוך־מוחי ברקמת המוח. זהו איור של מיקומים אפשריים, ללא משמעות לגבי שכיחות או קיום כל הממצאים יחד. זיהוי המדור המדויק דורש הדמיה והערכה רפואית מתאימה.",
+      "review_action": "supplement",
+      "composition": "Original numbered source anatomy unchanged apart from resizing; bilingual explanatory key and clinical limitation; derivative panel CC BY-SA 4.0."
+    },
+    {
       "id": "48-1",
       "path": "assets/illustrations/48-1.png",
       "sha256": "d0b0adb02d6bc97f0f971edd57fb62144ea9cee183280f06ce4ba18c09792979",
@@ -2496,6 +2553,33 @@
       "composition": "Original project illustration"
     },
     {
+      "id": "52-3",
+      "path": "assets/illustrations/52-3.png",
+      "sha256": "17299e7962f29e972b3fdaeddfabad613e71120fd67cd7f1a1c628e0acef2c2e",
+      "license": "CC BY-SA 4.0 (original project contributions; adapted CC BY-SA components remain CC BY-SA 4.0)",
+      "source_records": [
+        {
+          "title": "Mechanical birth-related trauma to the neonate: An imaging perspective, Figure 2",
+          "author": "Apeksha Chaturvedi, Abhishek Chaturvedi, A. Luana Stanescu, Johan G. Blickman and Steven P. Meyers; illustration signed Nadezhda D. Kiriyak",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://link.springer.com/article/10.1007/s13244-017-0586-x/figures/2",
+          "download_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs13244-017-0586-x/MediaObjects/13244_2017_586_Fig2_HTML.gif",
+          "source_sha256": "dc5e8180dc2ea1667152a95d244402a0187031a435d49781fa86f94e480d6e31",
+          "credit": "Insights Imaging 9, 103–118 (2018), Figure 2; DOI 10.1007/s13244-017-0586-x. Original signed artwork retained.",
+          "changes": "Rescaled the uncropped original academic figure; added Hebrew-English labels and educational clinical context.",
+          "permission": "The source article Rights and permissions section states CC BY 4.0; no third-party exclusion is indicated on Figure 2."
+        }
+      ],
+      "chapter": 52,
+      "section": "52.7",
+      "title_he": "נפיחות ראש ביילוד: הבחנה לפי מדור אנטומי",
+      "title_en": "Neonatal scalp swelling and hemorrhage compartments",
+      "caption_he": "משמאל למדור הקרקפת מוצגים באיור גם אזורי דימום תוך־גולגולתיים. מימין באיור המקורי מוצגים שלושה מצבים בקרקפת: בצקת לידה שטחית (Caput Succedaneum), דימום תת־גאליאלי (Subgaleal Hemorrhage) והמטומה תת־פריאוסטלית (Cephalohematoma). בדימום תת־גאליאלי אפשרית התפשטות דם בחלל נרחב והידרדרות המודינמית; גם בצקת שטחית יכולה לעבור קווי תפר, ולכן חיוניות ההערכה הסדרתית והערכת הזילוח. איור להמחשה אנטומית בלבד; ראו סעיף 52.7.",
+      "review_action": "supplement",
+      "composition": "Original uncropped peer-reviewed Figure 2 resized; all labels and signature retained. New bilingual title, legend and note."
+    },
+    {
       "id": "53-1",
       "path": "assets/illustrations/53-1.png",
       "sha256": "ca0dab388b3cb0b347cf3d8cc7859aab54a93906b43ec32957885c03a4a1b078",
@@ -2522,6 +2606,46 @@
       "caption_he": "המעברים מוצגים כאפשרות בלבד; המצבים עשויים להתפתח במהירות או להשתפר בעקבות טיפול. הערכה חוזרת ותמיכה מיידית לפי ממצאים חיוניים.",
       "review_action": "retain",
       "composition": "Original project illustration"
+    },
+    {
+      "id": "55-1",
+      "path": "assets/illustrations/55-1.png",
+      "sha256": "aa7af85774f5a4cacb330a04222bd1da3b80c00390b937ae26b5f481ccdce510",
+      "license": "CC BY-SA 4.0 (original project contributions; adapted CC BY-SA components remain CC BY-SA 4.0)",
+      "source_records": [
+        {
+          "title": "Tracheostomy illustration, Respiratory Failure Treatment",
+          "author": "National Heart, Lung, and Blood Institute (NHLBI), NIH",
+          "license": "Public domain (U.S. federal government work)",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Tracheostomy_NIH.jpg",
+          "download_url": "https://www.nhlbi.nih.gov/sites/default/files/inline-images/respiratory%20failure%20image.jpg",
+          "source_sha256": "bd5397c40cba3c178a31e8795bfdea9a83d564d800f2e2fe3fb2764d2f3f176c",
+          "credit": "NHLBI/NIH Respiratory Failure Treatment; https://www.nhlbi.nih.gov/health/respiratory-failure/treatment",
+          "changes": "Resized the original official two-view illustration; anatomy unchanged.",
+          "permission": "Source file page identifies the NHLBI illustration as a U.S. federal government work, public domain."
+        },
+        {
+          "title": "Diagram showing the position of the stoma after a laryngectomy CRUK 361.svg",
+          "author": "Cancer Research UK / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_position_of_the_stoma_after_a_laryngectomy_CRUK_361.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Diagram_showing_the_position_of_the_stoma_after_a_laryngectomy_CRUK_361.svg",
+          "source_sha256": "a609c949d6be9331b1f274d768f1ec7b8c541e9d762bdcdfa94d4ef237d6de59",
+          "credit": "Required attribution: Cancer Research UK / Wikimedia Commons; VRT ticket #2014090410014061.",
+          "changes": "Used official Wikimedia 1280px raster of the licensed source SVG on white and placed in comparison without anatomical modification; raster URL https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Diagram_showing_the_position_of_the_stoma_after_a_laryngectomy_CRUK_361.svg/1280px-Diagram_showing_the_position_of_the_stoma_after_a_laryngectomy_CRUK_361.svg.png; raster SHA-256 3d9d34254c2c364c93438466e7d10e6c96543cc7e60b84529f62ded3f98cabef.",
+          "required_attribution": "Cancer Research UK / Wikimedia Commons",
+          "permission": "Source file page confirms CC BY-SA 4.0 and copyright-holder permission; attribution to Cancer Research UK / Wikimedia Commons."
+        }
+      ],
+      "chapter": 55,
+      "section": "55.2",
+      "title_he": "טרכאוסטומיה לעומת כריתה מלאה של הגרון",
+      "title_en": "Tracheostomy versus total laryngectomy",
+      "caption_he": "בטרכאוסטומיה פתח בקדמת הצוואר מוביל לקנה הנשימה; נתיב הנשימה העליון עשוי להיות מחובר אנטומית לקנה אך פתיחותו בפועל תלויה בבעיה ובצינור. לאחר כריתה מלאה של הגרון קצה הקנה מחובר לסטומה בצוואר ואין רצף של נתיב האוויר מן הפה או האף אל הריאות. במקרה של אי־ודאות לגבי סוג הסטומה נותנים חמצן לפנים ולסטומה ומעריכים את נתיב האוויר לפי הנוהל, עם פנייה לעזרה מיומנת. האיור משווה אנטומיה בלבד.",
+      "review_action": "supplement",
+      "composition": "Two unchanged anatomical source illustrations resized in a bilingual comparison with clinical distinction and NTSP context. Adapted panel CC BY-SA 4.0."
     },
     {
       "id": "56-A1",
