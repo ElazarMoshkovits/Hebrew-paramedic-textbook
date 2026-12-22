@@ -368,8 +368,8 @@
 | לבלב (Pancreas) | — | 12 |
 | לובן העין (Sclera) | — | 13/47 |
 | לוע (Pharynx) | — | 11/25 |
-| לכידה חשמלית (Electrical capture) | — | 28/29/נספח ד |
-| לכידה מכנית (Mechanical capture) | — | 28/29/נספח ד |
+| לכידה חשמלית (Electrical capture) | — | פרקים 28–29, נספח ד |
+| לכידה מכנית (Mechanical capture) | — | פרקים 28–29, נספח ד |
 | לחץ דם (Blood pressure) | BP | 18 |
 | לחץ דם דיאסטולי (Diastolic blood pressure) | DBP | 18 |
 | לחץ דם סיסטולי (Systolic blood pressure) | SBP | 18 |
