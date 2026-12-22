@@ -25,10 +25,10 @@ python tools/verify_pdf.py build/Paramedic_Textbook_HE.pdf build/verification --
 
 The verifier checks named destinations, links, printed contents numbers, text character and symbol counts, page geometry and exact image pixels. Review the generated JSON and inspect high-risk medical expressions and changed page layouts before releasing an edited edition. The current verified publication is available as the release PDF. Different browser or font versions may alter pagination and the PDF byte hash.
 
-To verify the unmodified draft 0.01 source and a downloaded PDF against the recorded release hashes:
+To verify the unmodified current draft source and a downloaded PDF against the recorded release hashes:
 
 ```bash
-python tools/check_release.py --pdf /path/to/Paramedic_Textbook_HE_Refined_Explanations.pdf
+python tools/check_release.py --pdf /path/to/Paramedic_Textbook_HE_Draft_0.02.pdf
 ```
 
 The draft manifest records an immutable release snapshot. Update it for a new accepted release, after relevant medical, editorial and publication checks. During ordinary manuscript editing the build can run without the frozen-source check.

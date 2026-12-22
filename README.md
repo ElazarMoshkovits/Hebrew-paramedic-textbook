@@ -1,13 +1,14 @@
 # ספר לימוד לפרמדיקים | Hebrew Paramedic Textbook
 
-**Draft 0.01 — December 22, 2026**
+**Draft 0.02 — December 22, 2026**
 
-An open educational textbook in Hebrew for paramedic students, based on the U.S. national EMS education standards and scope-of-practice model. Medical terminology is presented in Hebrew and English. The initial edition includes 11 parts, 62 chapters, 455 numbered sections, nine appendices, 153 chapter illustrations and 30 synthetic ECG exercises.
+An open educational textbook in Hebrew for paramedic students, based on the U.S. national EMS education standards and scope-of-practice model. Medical terminology is presented in Hebrew and English. Draft 0.02 includes 11 parts, 62 chapters, 455 numbered sections, nine appendices, 161 chapter illustrations and 30 synthetic ECG exercises. It adds 5,075 words of revised teaching material, updates 39 sections, improves four illustrations and adds eight.
 
 ## Read and download
 
-- [Download the 1,565-page illustrated PDF (draft 0.01)](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.01/Paramedic_Textbook_HE_Refined_Explanations.pdf)
-- [Release notes and verification information](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/tag/v0.01)
+- [Download the 1,577-page illustrated PDF (draft 0.02)](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.02/Paramedic_Textbook_HE_Draft_0.02.pdf)
+- [Release notes and verification information](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/tag/v0.02)
+- [Previous draft 0.01 PDF](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.01/Paramedic_Textbook_HE_Refined_Explanations.pdf)
 - [Hebrew table of contents](supporting/Table_of_Contents_HE.md)
 - [Editable textbook and appendices](textbook/)
 - [Hebrew–English medical glossary](supporting/Medical_Glossary_HE_EN.md)
@@ -28,7 +29,7 @@ The approved PDF is distributed as a release asset so future PDF editions can be
 
 ## Curriculum and verification
 
-The [curriculum traceability matrix](docs/curriculum-traceability.tsv) maps 1,062 baseline education, scope, institutional and historical requirement identities to the reader; [24 supplemental MUCC criteria](docs/mucc-traceability.tsv) are tracked separately. See the [reference registry](docs/references.md), [verification summary and professional review requirements](docs/verification.md), and [exact draft manifest](docs/draft-0.01-manifest.json).
+The [curriculum traceability matrix](docs/curriculum-traceability.tsv) maps 1,062 baseline education, scope, institutional and historical requirement identities to the reader; [24 supplemental MUCC criteria](docs/mucc-traceability.tsv) are tracked separately. See the [reference registry](docs/references.md), [verification summary and professional review requirements](docs/verification.md), and [exact draft manifest](docs/draft-0.02-manifest.json). The [draft 0.02 change register](docs/draft-0.02-changes.tsv) records verified source changes, evidence and revision hashes. See the [independent curriculum audit](docs/draft-0.02-curriculum-review.md) and [revision-specific requirement mappings](docs/draft-0.02-curriculum-changes.tsv).
 
 ## Contributing and building
 
