@@ -1,0 +1,1060 @@
+{
+  "version": "0.03",
+  "date": "2026-12-22",
+  "status": "educational development draft",
+  "manuscript_files": [
+    {
+      "path": "textbook/Appendix_A_Medical_Glossary.md",
+      "sha256": "c21b3100d58df60e9a0d7ad72aca37a1c7f9d38af3d19b57ff69f7aaf80036f0"
+    },
+    {
+      "path": "textbook/Appendix_B_Reference_Values.md",
+      "sha256": "6eff38156c8a136c0c08a8c248e5114fcda22a9cb30f0f52c8a339c73e457b7f"
+    },
+    {
+      "path": "textbook/Appendix_C_Formulas_and_Calculations.md",
+      "sha256": "420e33f7414b08d586ecfdbf4867a4d2bf3947bf4b7698d40a1b43ecefd1f96a"
+    },
+    {
+      "path": "textbook/Appendix_D_ECG_Atlas.md",
+      "sha256": "022389b41b8649a6d534976bfa3772ce83bd0801e60d17baf99451d4966c37cf"
+    },
+    {
+      "path": "textbook/Appendix_E_Drug_Cards.md",
+      "sha256": "628c7e54b6006a78e5f93fbefc50d06b276298579a5ae976217fcd5e6810cb78"
+    },
+    {
+      "path": "textbook/Appendix_F_Clinical_Templates.md",
+      "sha256": "29331a989403d1200ce01a4caeb8691343a7fdc28b6dcbc8f7a7faad804a0895"
+    },
+    {
+      "path": "textbook/Appendix_G_Practical_Competencies.md",
+      "sha256": "8fa4d602ecdde68462d58b11b463f632e049f42c35e47f21c35103a52e1d3a30"
+    },
+    {
+      "path": "textbook/Appendix_H_Learning_Objective_Index.md",
+      "sha256": "e6b5f460734b9493b3ddc13649cfe3a76d513713e83aa3ee5c8bf4d46a28ad03"
+    },
+    {
+      "path": "textbook/Appendix_I_References_and_Index.md",
+      "sha256": "b573db5b72a707a65c015098045fd94428b8e44ad20bf7bb83fcced3695cbe17"
+    },
+    {
+      "path": "textbook/Part_01_EMS_Foundations.md",
+      "sha256": "9f347a29c1d4f71017eb23d5f510e9d8962ebe83bf94427bbf31ed9a48fcd72c"
+    },
+    {
+      "path": "textbook/Part_02_Basic_Sciences.md",
+      "sha256": "4dd00f8f506140bddef52edf8d9ef01841159f13457e08ce5fa087d02e289046"
+    },
+    {
+      "path": "textbook/Part_03_Patient_Assessment.md",
+      "sha256": "1d6c64379c5c50da99265f4f45283e727937c8a46ab8fda265073838c72a9f04"
+    },
+    {
+      "path": "textbook/Part_04_Pharmacology.md",
+      "sha256": "d5755f3bcad37f12b1e3c9fe9e4517a6277955b983e7a790e2f9c25a1b95a8dd"
+    },
+    {
+      "path": "textbook/Part_05_Respiratory_Emergencies.md",
+      "sha256": "f93520c9ef6509f808676e836892dd2f8fa6c81d907df78cd7b3f06207ff35c5"
+    },
+    {
+      "path": "textbook/Part_06_Cardiology_and_Resuscitation.md",
+      "sha256": "51aec706f9660e7f74a2837f355ca90f77448544b2cebda4ab45994b3eb1ca20"
+    },
+    {
+      "path": "textbook/Part_07_Medical_Emergencies.md",
+      "sha256": "c0075025be79535e9d8da3b567fcc4fc5837897952b0311bca7abe3b90d89b02"
+    },
+    {
+      "path": "textbook/Part_08_Trauma.md",
+      "sha256": "2af900a39d54fd6ae43537526e23f029aae0a8ab82fe875b7edd08ff9f51e2ef"
+    },
+    {
+      "path": "textbook/Part_09_Special_Populations.md",
+      "sha256": "004094d6e01908573f356976c9b0fa79321b5f329a329c2e159ac76d80cbac73"
+    },
+    {
+      "path": "textbook/Part_10_EMS_Operations.md",
+      "sha256": "20c100fda32091de6ee62d86040c2d097e9d85787dd7fe301d397cc128cde683"
+    },
+    {
+      "path": "textbook/Part_11_Clinical_Practice_and_Exams.md",
+      "sha256": "ff669bdcca9973609de7e0f1e5e378a69b15b17d6a88c7a7928e85b12fdcfae0"
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "ILL-001",
+      "path": "assets/illustrations/ILL-001.png",
+      "sha256": "237a45b94ee775e542d186bc62c8c048a1ce3b47c8b42d09478722435091ecfe"
+    },
+    {
+      "id": "MDA-AUTH-01",
+      "path": "assets/illustrations/MDA-AUTH-01.png",
+      "sha256": "38c16d21703fddad54ee8ec4e0f93eae1c187aecc5803c14aff98ea9822d338b"
+    },
+    {
+      "id": "SAFE-01",
+      "path": "assets/illustrations/SAFE-01.png",
+      "sha256": "072e3cadc06a981068415833b134eca78d4f73c3db0895ba8c59ecbb569e9798"
+    },
+    {
+      "id": "SAFE-02",
+      "path": "assets/illustrations/SAFE-02.png",
+      "sha256": "21820a6248590a1561c4044c2bd4d8f0d1598574936b2b43aec58d15f36eece6"
+    },
+    {
+      "id": "SAFE-03",
+      "path": "assets/illustrations/SAFE-03.png",
+      "sha256": "6b4d1cd3a3c0e5212d384dd659f9074864e934416f2e2d517408ad9e6dc66cf8"
+    },
+    {
+      "id": "SAFE-04",
+      "path": "assets/illustrations/SAFE-04.png",
+      "sha256": "a0c42cea8d294caec9b94ac54285223a12d758572c9b8bca067e3e3dd444217c"
+    },
+    {
+      "id": "ETH-01",
+      "path": "assets/illustrations/ETH-01.png",
+      "sha256": "7b58aa5a0551805a2c5038f9843d0fea4601031f3064f73cf7b7a9f9c2896ad2"
+    },
+    {
+      "id": "ETH-02",
+      "path": "assets/illustrations/ETH-02.png",
+      "sha256": "215aee970a0058530fd2e172a172e2c268b4511b494fa94cd3cb62103c5ef883"
+    },
+    {
+      "id": "COMM-01",
+      "path": "assets/illustrations/COMM-01.png",
+      "sha256": "339d4335246837b73802c0e300d55a000e00b5f1044b321a6106818a9ec76471"
+    },
+    {
+      "id": "COMM-02",
+      "path": "assets/illustrations/COMM-02.png",
+      "sha256": "0119fd2456dc2798266580c390ad7f6f5302eb3e770d858060daeb975ac013f5"
+    },
+    {
+      "id": "PH-01",
+      "path": "assets/illustrations/PH-01.png",
+      "sha256": "ca24d03bf3f4fa007faab89eb9ec25a22454b85db1ccf8ddece3a0cc7e1ac915"
+    },
+    {
+      "id": "PH-02",
+      "path": "assets/illustrations/PH-02.png",
+      "sha256": "30804301cf6a455f133135d48757394965bdf7a7b3fc1ac073806c7eeb158cc3"
+    },
+    {
+      "id": "PH-03",
+      "path": "assets/illustrations/PH-03.png",
+      "sha256": "b2a63e4e4316f0ad55ea3d669ff9966150a9f6521b472f4225287c8ce370aaad"
+    },
+    {
+      "id": "PH-04",
+      "path": "assets/illustrations/PH-04.png",
+      "sha256": "88e7ca4dcea699782f98c0ed53f218b2aa90bbdd7ecc6400b68e8b454c357583"
+    },
+    {
+      "id": "ANAT-01",
+      "path": "assets/illustrations/ANAT-01.png",
+      "sha256": "88172bc25edb7174a0239e6985f22a7cbed1093536b0173f5a03d171f2b90289"
+    },
+    {
+      "id": "CHEM-01",
+      "path": "assets/illustrations/CHEM-01.png",
+      "sha256": "145330497463bc06e7c39cb860f6c97330ef358cdfae7ed519690c26ac70a26f"
+    },
+    {
+      "id": "CELL-01",
+      "path": "assets/illustrations/CELL-01.png",
+      "sha256": "23f2bd374f2dca8356b226b8c536aaf981a90db00a52391b416493e86e4d16db"
+    },
+    {
+      "id": "CELL-02",
+      "path": "assets/illustrations/CELL-02.png",
+      "sha256": "ffe18fab462e6d9c1feac4593d084af17d5a99ab137aa2f369854e5976e7b20d"
+    },
+    {
+      "id": "MET-01",
+      "path": "assets/illustrations/MET-01.png",
+      "sha256": "0b3585f53547946d0a39037ed477380626397cb2345c9b28ab7c5f16c6e4ac1c"
+    },
+    {
+      "id": "CELL-03",
+      "path": "assets/illustrations/CELL-03.png",
+      "sha256": "cfc4dbaad1389ee362198139f440218c22147671814a021b49844aca115a159c"
+    },
+    {
+      "id": "TISS-01",
+      "path": "assets/illustrations/TISS-01.png",
+      "sha256": "d9fd92732bf743396a56ff3d08c30868e923c748b4cfd6170f0f02f2e53b2be6"
+    },
+    {
+      "id": "REG-01",
+      "path": "assets/illustrations/REG-01.png",
+      "sha256": "ea9957b480caa9decb7ae90a21ec7a9fff97c1003cb834f7a01f602a7f8cc0ee"
+    },
+    {
+      "id": "FLUID-01",
+      "path": "assets/illustrations/FLUID-01.png",
+      "sha256": "182e3237df8f0f1a98455734c75be236ced3c3aa6955dbcf13bbe0fedcd34045"
+    },
+    {
+      "id": "FLUID-02",
+      "path": "assets/illustrations/FLUID-02.png",
+      "sha256": "e39f6e23c417361a4f646343e8ad6759e0d4606e30fe5ca5a548567013fbccba"
+    },
+    {
+      "id": "FLUID-03",
+      "path": "assets/illustrations/FLUID-03.png",
+      "sha256": "92c0ba745c9b5c4e99b6a16f4dad0b88d633a702291abf3c9c7d7befe1500785"
+    },
+    {
+      "id": "ELEC-01",
+      "path": "assets/illustrations/ELEC-01.png",
+      "sha256": "e94dcba8b02fd34581206166b3efd91d2649554552e4f70b5874b8d631db6761"
+    },
+    {
+      "id": "ACID-01",
+      "path": "assets/illustrations/ACID-01.png",
+      "sha256": "13afa693089d12f6b8c855b4de3125cee605ad032071ef39cae4d54f04d2b3a2"
+    },
+    {
+      "id": "NERV-01",
+      "path": "assets/illustrations/NERV-01.png",
+      "sha256": "ee02dccc74a009ee7eb301aff22f275e30cc5afc5d5277ae9b9d6824a9c2a852"
+    },
+    {
+      "id": "NERV-02",
+      "path": "assets/illustrations/NERV-02.png",
+      "sha256": "2861cb14f3e21227131fd914ec1b76154972c6c6f7bfa8931532848599bf2e64"
+    },
+    {
+      "id": "NERV-03",
+      "path": "assets/illustrations/NERV-03.png",
+      "sha256": "79e6af92894c85edfc54b9e7eae9f8432a641c07148cf084573ce62dc826709b"
+    },
+    {
+      "id": "CARD-01",
+      "path": "assets/illustrations/CARD-01.png",
+      "sha256": "cc68a46676e6897619068d0b01329133315e98350778f512bd87a6080c5cc144"
+    },
+    {
+      "id": "CARD-01B",
+      "path": "assets/illustrations/CARD-01B.png",
+      "sha256": "ad3a93e525a62b6bf7c6d99b1e3b4e3c5b194b5a6c680d56c3f39d553dba27d9"
+    },
+    {
+      "id": "CARD-02",
+      "path": "assets/illustrations/CARD-02.png",
+      "sha256": "7bce7ff97b45c2551000ec1dd5542cf9ee1bb453e7ec5c8718523ccbcf750622"
+    },
+    {
+      "id": "AIR-01",
+      "path": "assets/illustrations/AIR-01.png",
+      "sha256": "0a1e1857b413d74c75d30accf32973c4195aa67bcb88061b34123a083a447367"
+    },
+    {
+      "id": "AIR-02",
+      "path": "assets/illustrations/AIR-02.png",
+      "sha256": "ff2f0acf703f08896817da8b1f5ee347d68fe08f5d09e42eef1ea06d203f6182"
+    },
+    {
+      "id": "AIR-03",
+      "path": "assets/illustrations/AIR-03.png",
+      "sha256": "99b1689c405580c10a2c2c9ce54fc709f89f40b7bbc234b54e288a9b0f601abf"
+    },
+    {
+      "id": "AIR-04",
+      "path": "assets/illustrations/AIR-04.png",
+      "sha256": "5c827813525503500398789547b146b6cef7eb356523b503ad5b1e43583cc017"
+    },
+    {
+      "id": "AIR-06",
+      "path": "assets/illustrations/AIR-06.png",
+      "sha256": "6a38b0f637f320d0c31b84b0c9830ee2deb92dcec5ed6188c9971df6b003e4d8"
+    },
+    {
+      "id": "AIR-05",
+      "path": "assets/illustrations/AIR-05.png",
+      "sha256": "01701f772f25bd8ca5b6fb05d879bfdc2b75f9e0cd467ce08a89593ce5b3f355"
+    },
+    {
+      "id": "GI-01",
+      "path": "assets/illustrations/GI-01.png",
+      "sha256": "b3d0ab3c387cef17ae3bcdfdeaa1f13feea543164f9f75b9e1c676d5249c3a31"
+    },
+    {
+      "id": "REN-01",
+      "path": "assets/illustrations/REN-01.png",
+      "sha256": "ba585379267e650d05bea3082cb9a454817369712333f345fa0c7dec9ad49f48"
+    },
+    {
+      "id": "REN-01B",
+      "path": "assets/illustrations/REN-01B.png",
+      "sha256": "8201a221fd761a3fa325579e7aa71744d22f2a3b8807bd8bd5a2ff0a96e39c05"
+    },
+    {
+      "id": "REN-02",
+      "path": "assets/illustrations/REN-02.png",
+      "sha256": "dafa12639aa533155649c3b00ad9b8339f7c4c25a46ad413b0beb75351f3f317"
+    },
+    {
+      "id": "ENDO-01",
+      "path": "assets/illustrations/ENDO-01.png",
+      "sha256": "ce03e47886dae2ebbee876106dcb20feeff025ac889c94af5a2ccd55bdbcc322"
+    },
+    {
+      "id": "REPRO-01",
+      "path": "assets/illustrations/REPRO-01.png",
+      "sha256": "6344acaff0833cd607208b797dd4355036ecaaee6df75cc70c8b5dda9cb0ea0d"
+    },
+    {
+      "id": "REPRO-02",
+      "path": "assets/illustrations/REPRO-02.png",
+      "sha256": "424b93c30d93429252cba40f91d1532eb02c1c324fa70dc9313c84240e3539c6"
+    },
+    {
+      "id": "MSK-01",
+      "path": "assets/illustrations/MSK-01.png",
+      "sha256": "8781f76d07e0ba842f242e79d1f4f55b2686838d83919d4da27f89f4b52f001c"
+    },
+    {
+      "id": "SENS-01",
+      "path": "assets/illustrations/SENS-01.png",
+      "sha256": "5f327eff3502bafaea8c493d67d7868fbe8f9898cc9672895bd4ed5ea6630e19"
+    },
+    {
+      "id": "IMM-01",
+      "path": "assets/illustrations/IMM-01.png",
+      "sha256": "0364a0c6bcd6c9d86a8f27d7dc8fc5e9cf5548c8dccd68e320fad8ec1aece54a"
+    },
+    {
+      "id": "IMM-02",
+      "path": "assets/illustrations/IMM-02.png",
+      "sha256": "79c8643d7b135d9cfa5e0cfa07b033f6e37457172b8c778ab5398af72b155ee2"
+    },
+    {
+      "id": "IMM-05",
+      "path": "assets/illustrations/IMM-05.png",
+      "sha256": "e1f89574ba8cbce750903b2a33aab73665bd0e17e054e4c4e263dbb55192fa39"
+    },
+    {
+      "id": "IMM-03",
+      "path": "assets/illustrations/IMM-03.png",
+      "sha256": "1f5e4575acae25d3412b33924cc168274f5daaa0b684874524a2bf139c498945"
+    },
+    {
+      "id": "IMM-04",
+      "path": "assets/illustrations/IMM-04.png",
+      "sha256": "782d7f7a048f8eb4f0ef3ddf03973dc1fd0e56b06ab44e983f028695591e58ac"
+    },
+    {
+      "id": "IMM-06",
+      "path": "assets/illustrations/IMM-06.png",
+      "sha256": "69fd695aebc7b2756533a5a80ef2f24df265106ef868fbc8334428cdd726f95e"
+    },
+    {
+      "id": "AGE-01",
+      "path": "assets/illustrations/AGE-01.png",
+      "sha256": "972c96956e3c1d0da799976d9f2f8892527aada933e705d2d06eceaa216029df"
+    },
+    {
+      "id": "AGE-02",
+      "path": "assets/illustrations/AGE-02.png",
+      "sha256": "5791c4539edaaea90047bca259dc10565fd1f9bdb4800377322c12c69fadcb07"
+    },
+    {
+      "id": "ASSESS-01",
+      "path": "assets/illustrations/ASSESS-01.png",
+      "sha256": "42d6722922f434dde81a0202f50770f491f8af0661954642e5673a45b9bc27c6"
+    },
+    {
+      "id": "ASSESS-03",
+      "path": "assets/illustrations/ASSESS-03.png",
+      "sha256": "2617423ce6cbbc9fe2869b6c3a0d3d0697985d48cb5fb179a192a47159778d66"
+    },
+    {
+      "id": "ASSESS-05",
+      "path": "assets/illustrations/ASSESS-05.png",
+      "sha256": "e70c9d30851cb81aac85ee921b378e5a3e100ec4f6c5f8d61d536492c7cd4bd9"
+    },
+    {
+      "id": "ASSESS-06",
+      "path": "assets/illustrations/ASSESS-06.png",
+      "sha256": "4dd40083aa5e7ddf09943a76860b1fb11fad03928488a703e44081301326eb3b"
+    },
+    {
+      "id": "ASSESS-07",
+      "path": "assets/illustrations/ASSESS-07.png",
+      "sha256": "aea375a9024d880f55e5b5e031e80ce6286294a8cdef7906a549524572f11856"
+    },
+    {
+      "id": "ASSESS-08",
+      "path": "assets/illustrations/ASSESS-08.png",
+      "sha256": "e1af97c52fcdeec36195126dcbd198b90a32f9c0aff6338a9f52a19651928e2d"
+    },
+    {
+      "id": "MON-01",
+      "path": "assets/illustrations/MON-01.png",
+      "sha256": "a4c9c6a6a7aebec16684376b7ebea00ec97481ae348e15df80f7a56bfaa20e45"
+    },
+    {
+      "id": "MON-02",
+      "path": "assets/illustrations/MON-02.png",
+      "sha256": "af4510e0e690fe5ce38ae50b3e4d3ec7f8c975cead24e12932657c87850070c6"
+    },
+    {
+      "id": "MON-03",
+      "path": "assets/illustrations/MON-03.png",
+      "sha256": "c9a27a4d0147a370543662845db59d8bf156c2e152de006e70876f9d468e3049"
+    },
+    {
+      "id": "ECG-LEADS-01",
+      "path": "assets/illustrations/ECG-LEADS-01.png",
+      "sha256": "b92327635a0b10562f126c87b0a572250d216af4f36e0e234645ef9f75921c1f"
+    },
+    {
+      "id": "MON-06",
+      "path": "assets/illustrations/MON-06.png",
+      "sha256": "a3893a32d4c146d1bb71d20140af62d5c19799e8c40311e0ab9933130ba832d7"
+    },
+    {
+      "id": "MDA-MON-01",
+      "path": "assets/illustrations/MDA-MON-01.png",
+      "sha256": "a7b8823374d66f28dcb422b1b5e0d1c5f7c23ca5c07cc3e774171bb7ed3c2594"
+    },
+    {
+      "id": "MON-05",
+      "path": "assets/illustrations/MON-05.png",
+      "sha256": "bc24d9e59f50561ce2c33a6acd7eb72ad6b825bd0520540d8f92f02081a200bc"
+    },
+    {
+      "id": "DEC-01",
+      "path": "assets/illustrations/DEC-01.png",
+      "sha256": "fa940d594c979dc3667b2070abd259aeb3513fdbd5a110eba5b7a06ca600d973"
+    },
+    {
+      "id": "CLIN-02",
+      "path": "assets/illustrations/CLIN-02.png",
+      "sha256": "d041a00da92459eb463d75933ef62501a67f4365634de540037336554fc9cd37"
+    },
+    {
+      "id": "PK-01",
+      "path": "assets/illustrations/PK-01.png",
+      "sha256": "aafc36a17a98c1b738a6d07130af04e670b25efe903bad1807a7ae6a92d4c170"
+    },
+    {
+      "id": "PD-01",
+      "path": "assets/illustrations/PD-01.png",
+      "sha256": "0120c732cbc830f2be753af0db0b28150e3fe2edab712409c0f09904fd48e1a6"
+    },
+    {
+      "id": "MEDCALC-01",
+      "path": "assets/illustrations/MEDCALC-01.png",
+      "sha256": "9997fcf1d70e0cd496f33e4c39487c45928fa07351cfcad385b8a95484519c90"
+    },
+    {
+      "id": "MEDCALC-02",
+      "path": "assets/illustrations/MEDCALC-02.png",
+      "sha256": "a2b2fa9bb51bb4284ada9f6dbf6e2fc5a221a286ce981dedf11aea3c4831e753"
+    },
+    {
+      "id": "MEDCALC-03",
+      "path": "assets/illustrations/MEDCALC-03.png",
+      "sha256": "3ffca5d22bee26d98d505c28a726021ccaf414bb29037fce570af685d38e3f78"
+    },
+    {
+      "id": "MEDCALC-05",
+      "path": "assets/illustrations/MEDCALC-05.png",
+      "sha256": "04300d88c245dfc9029f10b2c9fcc1b186766b9cfd3310d72b3389c7961a4f8e"
+    },
+    {
+      "id": "MEDCALC-04",
+      "path": "assets/illustrations/MEDCALC-04.png",
+      "sha256": "4dfb6af62aeca4828f86f197dbd48348c82fa53345796f7c351b9090d04a82d4"
+    },
+    {
+      "id": "IV-01",
+      "path": "assets/illustrations/IV-01.png",
+      "sha256": "41bc224cdaa356bd6943f5dcd67cf056754a73d04bf2a6726810a9c1f602636c"
+    },
+    {
+      "id": "IV-02",
+      "path": "assets/illustrations/IV-02.png",
+      "sha256": "64273ba4c33a8a3446bebe53bf6ec03005bb03fc3d192b2d7c360a8a61a24d3d"
+    },
+    {
+      "id": "IV-05",
+      "path": "assets/illustrations/IV-05.png",
+      "sha256": "e61542669ff4302a35b2f4b1d7bc173cabd88efda96a5b8ff22060f72efddeec"
+    },
+    {
+      "id": "IV-03",
+      "path": "assets/illustrations/IV-03.png",
+      "sha256": "189db0dc21bd65694bea590d2597ca66371c0d8031b4863757c59323e8fe80ee"
+    },
+    {
+      "id": "IV-04",
+      "path": "assets/illustrations/IV-04.png",
+      "sha256": "da40790f09f78482c3ce5e8cd6b12161f87e59280756d65f92a1335775c82637"
+    },
+    {
+      "id": "IV-06",
+      "path": "assets/illustrations/IV-06.png",
+      "sha256": "85e959b146dcfb990a4a7fd407e5cce4c23b890b4db5a24670ccc2d614c9afa4"
+    },
+    {
+      "id": "MED-EP-01",
+      "path": "assets/illustrations/MED-EP-01.png",
+      "sha256": "97ee357c186aa9afba821e9f548455bdcee18da32eac36146acfa15015ff64d0"
+    },
+    {
+      "id": "MED-NLX-01",
+      "path": "assets/illustrations/MED-NLX-01.png",
+      "sha256": "cc7b86a876b745e56938ef36bc48f0ee30d018a32c7418e809ff4d405cd1a5e7"
+    },
+    {
+      "id": "RESP-03",
+      "path": "assets/illustrations/RESP-03.png",
+      "sha256": "0af4d6adebed407713a8f26a86cd7b6b4e90f73da57a4aa152696531d257086e"
+    },
+    {
+      "id": "RESP-01",
+      "path": "assets/illustrations/RESP-01.png",
+      "sha256": "395212875a0febdc0d92cfe8ea709b8a78b42b680a8678f23983ce7269678606"
+    },
+    {
+      "id": "RESP-02",
+      "path": "assets/illustrations/RESP-02.png",
+      "sha256": "c62e2e4ccf438ad8b52a8bd718610e347ea29aea4cd8dea3951da39cbe0f629a"
+    },
+    {
+      "id": "AIRWAY-01",
+      "path": "assets/illustrations/AIRWAY-01.png",
+      "sha256": "09d3af9292bb38a32b3105c19d9f343a73f147e353d41e6692d6fb9bb83f0da4"
+    },
+    {
+      "id": "VENT-01",
+      "path": "assets/illustrations/VENT-01.png",
+      "sha256": "d2e97955dcf419e85ac86fa2da5a17ce91efa6f878590260bb40f3372264c86e"
+    },
+    {
+      "id": "VENT-04",
+      "path": "assets/illustrations/VENT-04.png",
+      "sha256": "74e6e4fee48124dc280529624ead6431b95adefd786f042c9d61aa40fb5bed6c"
+    },
+    {
+      "id": "VENT-05",
+      "path": "assets/illustrations/VENT-05.png",
+      "sha256": "773e0f3892aeb1d462b697d91c84372bb4c60d3ad0394fd9e8030b8b42a7401f"
+    },
+    {
+      "id": "VENT-07",
+      "path": "assets/illustrations/VENT-07.png",
+      "sha256": "5890b68a624ca526081b64527c58b97cf6d011b7645cf85cf3e30ab1f99b8fee"
+    },
+    {
+      "id": "CAPNO-02",
+      "path": "assets/illustrations/CAPNO-02.png",
+      "sha256": "bdf427c93b4e22e631fb5e4c2fdce51f0091bc7d3947adc3b164bfe123aaf23d"
+    },
+    {
+      "id": "VENT-02",
+      "path": "assets/illustrations/VENT-02.png",
+      "sha256": "b6baa964d527b3f9ee2081f9761585b134e3056ba44101ca49b80d4e008589be"
+    },
+    {
+      "id": "RESP-ASTHMA-01",
+      "path": "assets/illustrations/RESP-ASTHMA-01.png",
+      "sha256": "da85e00ab6af499efd722a38505ac2eb96ca937830f337f0a0a146427b2d70de"
+    },
+    {
+      "id": "RESP-UPPER-01",
+      "path": "assets/illustrations/RESP-UPPER-01.png",
+      "sha256": "16e06ad31174267a9cd4ca8915f87c8225c527bc07ed71d0fff4830a8cd6c10c"
+    },
+    {
+      "id": "RESP-EDEMA-01",
+      "path": "assets/illustrations/RESP-EDEMA-01.png",
+      "sha256": "b122988e4d25f7a992d23f366d8a0ed48c2bde46205a64cac07c7144de3f0b07"
+    },
+    {
+      "id": "RESP-PE-01",
+      "path": "assets/illustrations/RESP-PE-01.png",
+      "sha256": "7f8d4fd78fca082019a3c8d40a0415563ebd1a8e26fd340aa32015de9319e7e1"
+    },
+    {
+      "id": "RESP-PTX-01",
+      "path": "assets/illustrations/RESP-PTX-01.png",
+      "sha256": "15bf1bfd33e0b84d92cf71c62108b02b02e784274dc7668360ab5faba429a0f5"
+    },
+    {
+      "id": "RESP-BPD-01",
+      "path": "assets/illustrations/RESP-BPD-01.png",
+      "sha256": "b95ddb1237f9906e0a500d794e2a02880bda5dc0f557ef6c1186745f52840080"
+    },
+    {
+      "id": "ECG-AP-01",
+      "path": "assets/illustrations/ECG-AP-01.png",
+      "sha256": "4c4817dad5631e6840eefaf687e74ba4b1f0cd452dc8d27ebc9df02f3290c2cc"
+    },
+    {
+      "id": "ECG-COND-01",
+      "path": "assets/illustrations/ECG-COND-01.png",
+      "sha256": "537a5bdd42f1ef2ec9bd72ab2a7bdd2c780ac550f97eb8250ec659d64b1a4dd5"
+    },
+    {
+      "id": "ECG-AXIS-01",
+      "path": "assets/illustrations/ECG-AXIS-01.png",
+      "sha256": "a3e0c6dd7550caf1ad4824b376e97401c562eb3ab1d1a1931ba6905c34ad32b3"
+    },
+    {
+      "id": "ECG-WAVE-01",
+      "path": "assets/illustrations/ECG-WAVE-01.png",
+      "sha256": "06e1ea164e590e0aa63be08139eaa19a1025d835f18f51f284d2b59a7f799366"
+    },
+    {
+      "id": "ECG-PACE-01",
+      "path": "assets/illustrations/ECG-PACE-01.png",
+      "sha256": "44a38a0bc109baf4a23f4efdc38ab64ad93dc2dfe20a217f9e9732f15796f972"
+    },
+    {
+      "id": "ECG-SYNC-01",
+      "path": "assets/illustrations/ECG-SYNC-01.png",
+      "sha256": "f87bca2bbfeeb3e6c1bd21894fe6a0739d99d8a4bfeeab9f6f7733ae4ba2c1bb"
+    },
+    {
+      "id": "ECG-ISCHEMIA-01",
+      "path": "assets/illustrations/ECG-ISCHEMIA-01.png",
+      "sha256": "8f30bb5fe05736f16dd325ead8bae5f662c61bd4b782ba1848567dc47267da8a"
+    },
+    {
+      "id": "ECG-SUP-01",
+      "path": "assets/illustrations/ECG-SUP-01.png",
+      "sha256": "cf4447c720e5a532ba506c4b9819783a40683ced0b6a50ead1abe67d61ee7f8a"
+    },
+    {
+      "id": "CARD-AORTA-01",
+      "path": "assets/illustrations/CARD-AORTA-01.png",
+      "sha256": "a9723cfdd48db611ee85d86b8cfae7bba73bc50c3bdd9d02f40d991616f2b366"
+    },
+    {
+      "id": "NEURO-01",
+      "path": "assets/illustrations/NEURO-01.png",
+      "sha256": "2b5cb6e538d5ae9a00be1095d96d8943777f5e37a35b6c80e4446903154cdec0"
+    },
+    {
+      "id": "NEURO-02",
+      "path": "assets/illustrations/NEURO-02.png",
+      "sha256": "80f5c7561ca238cb06ace9d8013870cd38a979fc50d23d81a3016d7fb8d808b8"
+    },
+    {
+      "id": "NEURO-03",
+      "path": "assets/illustrations/NEURO-03.png",
+      "sha256": "0b25eff8aa3faf5217de57b947b2339a43a15c96e5409d5d69706edd6ebf6e2e"
+    },
+    {
+      "id": "NEURO-04",
+      "path": "assets/illustrations/NEURO-04.png",
+      "sha256": "850a9efb4aa35cba9994a98794c2a1d1aed59724c8b646c0c28183c731417e12"
+    },
+    {
+      "id": "ENDO-DKA-01",
+      "path": "assets/illustrations/ENDO-DKA-01.png",
+      "sha256": "237abdf743e6bc0ad03f1e05f5c7d4ff55813b30513ec9811566efe4458d7620"
+    },
+    {
+      "id": "RENAL-01",
+      "path": "assets/illustrations/RENAL-01.png",
+      "sha256": "09a04b34010de4d1953bf642f969754dc6449330cc8d9e42d2685cba7891bc46"
+    },
+    {
+      "id": "RENAL-02",
+      "path": "assets/illustrations/RENAL-02.png",
+      "sha256": "586e319505736045efcf44abe3c89dfab5382846aa79cb1d7df6f5452223ce85"
+    },
+    {
+      "id": "RENAL-03",
+      "path": "assets/illustrations/RENAL-03.png",
+      "sha256": "cdbe0c3ee2ab426b79cf23de01f03ae9a82a2e04bf8f88dfded763690ddc9d16"
+    },
+    {
+      "id": "ALLERGY-01",
+      "path": "assets/illustrations/ALLERGY-01.png",
+      "sha256": "131dfb82fe30cbe2cbf8940a219ba121390f927f4c746deede54d6869fa70625"
+    },
+    {
+      "id": "SEPSIS-01",
+      "path": "assets/illustrations/SEPSIS-01.png",
+      "sha256": "de405910a71991c7fbf5f9a2b34ca2fcfb52752f122ed322bf5b0372d58ffc44"
+    },
+    {
+      "id": "BEHAV-01",
+      "path": "assets/illustrations/BEHAV-01.png",
+      "sha256": "19ba43a66030f8b938f548a3fe0dd0219a370afe5f90b27ea6ff5d5294bb5f99"
+    },
+    {
+      "id": "MSK-43-01",
+      "path": "assets/illustrations/MSK-43-01.png",
+      "sha256": "fd6efafd30d058fce7263fa5dafc9ef46e867a4eae3e11533a72920de8e265ba"
+    },
+    {
+      "id": "ENT-43-02",
+      "path": "assets/illustrations/ENT-43-02.png",
+      "sha256": "72ad8f8c2a9dbdee40c2773aeed1831c6da81a6db11ee1f10e2013a93c775e13"
+    },
+    {
+      "id": "ENT-43-03",
+      "path": "assets/illustrations/ENT-43-03.png",
+      "sha256": "03b8365c945b2813beef5eef8281e020f6a0ca70c46df745c7c74ac7596ea6b6"
+    },
+    {
+      "id": "45-1",
+      "path": "assets/illustrations/45-1.png",
+      "sha256": "9022936ff430335234a275fc5bd1e01fbbdd83f2aff660f71cd577d41be8ff1f"
+    },
+    {
+      "id": "45-2",
+      "path": "assets/illustrations/45-2.png",
+      "sha256": "720dcebdd770abc8b96ffac4e67d91e425186eaa116da717c9334dd41cc8d44e"
+    },
+    {
+      "id": "46-1",
+      "path": "assets/illustrations/46-1.png",
+      "sha256": "eda59268cb14650da6e47fb8c8049928a74090405bde511c16fba17cf0767aa7"
+    },
+    {
+      "id": "46-2",
+      "path": "assets/illustrations/46-2.png",
+      "sha256": "301f0ceae98e9f7218c56eacc05fc5f511b4d78aedccaf3281d84d3c719e5abd"
+    },
+    {
+      "id": "46-3",
+      "path": "assets/illustrations/46-3.png",
+      "sha256": "3ad8ad5c295f61450dd29799a6857a1e04fedfae5bb956df081c88f13547d930"
+    },
+    {
+      "id": "46-4",
+      "path": "assets/illustrations/46-4.png",
+      "sha256": "815773cecb7d03e613770ebe3d4701766534f035d081a3e22c6cf9180d4a6190"
+    },
+    {
+      "id": "46-5",
+      "path": "assets/illustrations/46-5.png",
+      "sha256": "e3dacc3cb5ca6c8e815750ccab9e77142486eab8950f16b5f66db72bd8026382"
+    },
+    {
+      "id": "47-1",
+      "path": "assets/illustrations/47-1.png",
+      "sha256": "c97b29c72a82ea99072ad264ff3eb3e42dab59531b80aac4d0a715e2fab40346"
+    },
+    {
+      "id": "48-1",
+      "path": "assets/illustrations/48-1.png",
+      "sha256": "d0b0adb02d6bc97f0f971edd57fb62144ea9cee183280f06ce4ba18c09792979"
+    },
+    {
+      "id": "48-2",
+      "path": "assets/illustrations/48-2.png",
+      "sha256": "f2d22233fe544226cbd9503ee71e03ac1a881c7442dc60cdb3b40a7912916883"
+    },
+    {
+      "id": "48-3",
+      "path": "assets/illustrations/48-3.png",
+      "sha256": "b54d896d1abefa1bfa435e0b7b28a6bdf5cccc0bc91ac79999ba8d0d0046701d"
+    },
+    {
+      "id": "49-1",
+      "path": "assets/illustrations/49-1.png",
+      "sha256": "3662740a43ba150e9ca4e2f5499829a375211ac47de3c0dde3bb8d97962050ea"
+    },
+    {
+      "id": "49-2",
+      "path": "assets/illustrations/49-2.png",
+      "sha256": "d836f01932b45f49202a1cc6d886ec50ef4c884ebd83c4d229ec5662c2a3a2e1"
+    },
+    {
+      "id": "49-4",
+      "path": "assets/illustrations/49-4.png",
+      "sha256": "67055795378a0e18f6a0e8186c8758223d36bb9fc05cc5045eab02129a099f4d"
+    },
+    {
+      "id": "49-3",
+      "path": "assets/illustrations/49-3.png",
+      "sha256": "5bcf1546df5218695c3c000fdbc19bde13f3be8a1f6e6b07eff38c31c6e7b80d"
+    },
+    {
+      "id": "50-1",
+      "path": "assets/illustrations/50-1.png",
+      "sha256": "c46e6ce024e64fe2ae6788cd1fea67d545f19b045e89adc70674f612303270b6"
+    },
+    {
+      "id": "50-2",
+      "path": "assets/illustrations/50-2.png",
+      "sha256": "969eae7eaeb13543a99164701bcd7f7674fe30bc034f9746372d38a5cf0517f2"
+    },
+    {
+      "id": "50-3",
+      "path": "assets/illustrations/50-3.png",
+      "sha256": "28f0daa6ce8f6cf0dc4a8ca2ce66f1bf180197d171572522c52a4c9a8d0385c0"
+    },
+    {
+      "id": "51-1",
+      "path": "assets/illustrations/51-1.png",
+      "sha256": "14292f2736b905539319f5b4a1ea43011ef568541a313faa68f5fcb339527597"
+    },
+    {
+      "id": "52-1",
+      "path": "assets/illustrations/52-1.png",
+      "sha256": "2c596938518d53cf528b4b8b92e80a593c03a63d4bc79db0b404a2f022ed91dd"
+    },
+    {
+      "id": "52-2",
+      "path": "assets/illustrations/52-2.png",
+      "sha256": "8c87378fb1ea51a2b761980f8d623fcb1c46e98c7c4559d68350e00735022d1e"
+    },
+    {
+      "id": "52-3",
+      "path": "assets/illustrations/52-3.png",
+      "sha256": "17299e7962f29e972b3fdaeddfabad613e71120fd67cd7f1a1c628e0acef2c2e"
+    },
+    {
+      "id": "53-1",
+      "path": "assets/illustrations/53-1.png",
+      "sha256": "ca0dab388b3cb0b347cf3d8cc7859aab54a93906b43ec32957885c03a4a1b078"
+    },
+    {
+      "id": "53-2",
+      "path": "assets/illustrations/53-2.png",
+      "sha256": "c30cbad07b8515875830feb1576a13108204677dd8a8d394a8469eb7eeeaa30a"
+    },
+    {
+      "id": "55-1",
+      "path": "assets/illustrations/55-1.png",
+      "sha256": "aa7af85774f5a4cacb330a04222bd1da3b80c00390b937ae26b5f481ccdce510"
+    },
+    {
+      "id": "56-A1",
+      "path": "assets/illustrations/56-A1.png",
+      "sha256": "725cfc392f69729c56283359821a96b428c667188e7fd5b609a189db78dd17fa"
+    },
+    {
+      "id": "56-A2",
+      "path": "assets/illustrations/56-A2.png",
+      "sha256": "d2a46fcc9f3c9d4be804ff378c3a84ba1cac3f17febd8801f2f7c104dac9cfbb"
+    },
+    {
+      "id": "56-B",
+      "path": "assets/illustrations/56-B.png",
+      "sha256": "ea18ae0fe8702057a7cd59920ed7422c5dc782d9f6c0ef075dd0276389de86fa"
+    },
+    {
+      "id": "57-1",
+      "path": "assets/illustrations/57-1.png",
+      "sha256": "eb41a2322e84541da84b2356b4db308be20fce9f798a5455d444e73128eb8361"
+    },
+    {
+      "id": "58-1",
+      "path": "assets/illustrations/58-1.png",
+      "sha256": "8a43ae354b2c3c5093335cff87308fe33917a08ddca04716cd47e2edfc4f76a4"
+    },
+    {
+      "id": "58-2",
+      "path": "assets/illustrations/58-2.png",
+      "sha256": "b663f3fcbebfc48c3bcd23253170b44bd8d90eff58a80f0f542f304af4f2fb06"
+    },
+    {
+      "id": "58-3",
+      "path": "assets/illustrations/58-3.png",
+      "sha256": "df43e626c0d38a3d1fcf7cee2ec956a3b3b20dc97b2d25fa69ebb7e73cdacf85"
+    },
+    {
+      "id": "59-1",
+      "path": "assets/illustrations/59-1.png",
+      "sha256": "1e96bcee6e2fa4d56b2027d2e1d86f6583809ba3c3066568580469779d8ece78"
+    },
+    {
+      "id": "59-2",
+      "path": "assets/illustrations/59-2.png",
+      "sha256": "8d6850b17e03a8b0350c2bd849a2a63349a88cee8309419e61780e558f98fc76"
+    },
+    {
+      "id": "60-1",
+      "path": "assets/illustrations/60-1.png",
+      "sha256": "8dcfc3e2207f76d4ecfb83e89e6dbe46c1574c0f8bd70eee7f6e9c01cf225374"
+    },
+    {
+      "id": "61-1",
+      "path": "assets/illustrations/61-1.png",
+      "sha256": "b881d36d4663321653fb1fe6d55fd186e4aaf902c25409ec81bdbdf67f79b2aa"
+    },
+    {
+      "id": "62-1",
+      "path": "assets/illustrations/62-1.png",
+      "sha256": "c3fc3e6d5dcdfd87b893562232a35d5b6b1e7909faa7b884b5843f96a689522b"
+    },
+    {
+      "id": "62-2",
+      "path": "assets/illustrations/62-2.png",
+      "sha256": "d318e0e29c2ca049770c20a1beb1378a30c58913391da11dc5ff217af282ef04"
+    },
+    {
+      "id": "D01",
+      "path": "textbook/ecg_atlas/D01.png",
+      "sha256": "98ef2cf04a3971eeb3407b54288fb113c0c0e53e0c80add79e1565fe6b5a8f02"
+    },
+    {
+      "id": "D02",
+      "path": "textbook/ecg_atlas/D02.png",
+      "sha256": "2b444c86ca75217e1debeeab77fa6b60e1ed408f426b79e322e71926e15e3667"
+    },
+    {
+      "id": "D03",
+      "path": "textbook/ecg_atlas/D03.png",
+      "sha256": "b93250873bdc183fa6236224d14ab09fd69dd0f7f381d6aafdcfa148f39b90b1"
+    },
+    {
+      "id": "D04",
+      "path": "textbook/ecg_atlas/D04.png",
+      "sha256": "ab157a4e72b51b72347a9fed68c3aef18e14c50369c948e631201077e6440b6f"
+    },
+    {
+      "id": "D05",
+      "path": "textbook/ecg_atlas/D05.png",
+      "sha256": "d999d8f7a6f826b87d76bc8a7b9fb3da2fe037281da8102d4296423337904544"
+    },
+    {
+      "id": "D06",
+      "path": "textbook/ecg_atlas/D06.png",
+      "sha256": "5b8eb44b5ba92746d8ca1e7bcd38466e9c7e89a8a281cdec6524c76f050d9dcd"
+    },
+    {
+      "id": "D07",
+      "path": "textbook/ecg_atlas/D07.png",
+      "sha256": "696202f7d55cf44705460b9545e9537374f9fafe33c74e1660b8e7ba197ffbd3"
+    },
+    {
+      "id": "D08",
+      "path": "textbook/ecg_atlas/D08.png",
+      "sha256": "103463d2b2f14a9990a4349de7886934979c049991f1348746a65eeb9c00b449"
+    },
+    {
+      "id": "D09",
+      "path": "textbook/ecg_atlas/D09.png",
+      "sha256": "477deff70c3f5914aac48e69fd5c0555b6c43b291b061f8d8da2b1dd564dcf01"
+    },
+    {
+      "id": "D10",
+      "path": "textbook/ecg_atlas/D10.png",
+      "sha256": "047a6a23768ca8962b2d2f5ed267fb1182b842c91ffe0788073f1f36c08c7191"
+    },
+    {
+      "id": "D11",
+      "path": "textbook/ecg_atlas/D11.png",
+      "sha256": "0f42bb531c3ec4ee168b65747aaf039d70a8d11d67fca844c8ea6ee567612b55"
+    },
+    {
+      "id": "D12",
+      "path": "textbook/ecg_atlas/D12.png",
+      "sha256": "24251b9c43aedd3f9cece19442ac2ffe1936074c0d1cc2e01ec4e01ef247edb9"
+    },
+    {
+      "id": "D13",
+      "path": "textbook/ecg_atlas/D13.png",
+      "sha256": "658e6cd9c7d5c410e603df518d58304ad623e69e01e2a7fbbc0645d9fa2917de"
+    },
+    {
+      "id": "D14",
+      "path": "textbook/ecg_atlas/D14.png",
+      "sha256": "b7902b4c8c2d936289e9f834eb0d6587d76d61a6506e5d42e4ac6cfc97a1b474"
+    },
+    {
+      "id": "D15",
+      "path": "textbook/ecg_atlas/D15.png",
+      "sha256": "b6c67acc3ad4f4455d8c58bb099c1b15f11cea10351e470287650e608aa9b2b3"
+    },
+    {
+      "id": "D16",
+      "path": "textbook/ecg_atlas/D16.png",
+      "sha256": "aa670381888fd63ffba6cdb868420adf3edc006affba12e10cb446b1fedbdd72"
+    },
+    {
+      "id": "D17",
+      "path": "textbook/ecg_atlas/D17.png",
+      "sha256": "daa9150cd524fa2fe52877311ed5db1d038435eefd3874592a544ad41da09742"
+    },
+    {
+      "id": "D18",
+      "path": "textbook/ecg_atlas/D18.png",
+      "sha256": "a54468e2f5a0c1a4e39b4b275fdff090992e3cd3b508077d980ff02d30d4ba89"
+    },
+    {
+      "id": "D19",
+      "path": "textbook/ecg_atlas/D19.png",
+      "sha256": "aa98784c7275c6455f9835338d951e091b7bdb3ebd78aa19d92b3bb215fdfa31"
+    },
+    {
+      "id": "D20",
+      "path": "textbook/ecg_atlas/D20.png",
+      "sha256": "229949829399e750f202321368092261af0ab76a6b9a0f1ac7cb097d35fcf71e"
+    },
+    {
+      "id": "D21",
+      "path": "textbook/ecg_atlas/D21.png",
+      "sha256": "2e7466b68e0e79950410f99bcb6032f61b417b67a87a9131e911cd6f617434e0"
+    },
+    {
+      "id": "D22",
+      "path": "textbook/ecg_atlas/D22.png",
+      "sha256": "53a8ef41b87cb70bb979c643223bda76cba2ddf8cb51f455ea9a649b0ffd3adc"
+    },
+    {
+      "id": "D23",
+      "path": "textbook/ecg_atlas/D23.png",
+      "sha256": "a0069c06ff757f7b74ad4bc5180462f5d10b11d9e115caf5416fcec2550561e3"
+    },
+    {
+      "id": "D24",
+      "path": "textbook/ecg_atlas/D24.png",
+      "sha256": "4292335f692130c6abd0f4d1028f11dbe4bf27dd0f1d0fdf8603bab5716f89f4"
+    },
+    {
+      "id": "D25",
+      "path": "textbook/ecg_atlas/D25.png",
+      "sha256": "a119691fa9e51a5498be55ecaffa7999acdddd03ad145628cedfecd431d653aa"
+    },
+    {
+      "id": "D26",
+      "path": "textbook/ecg_atlas/D26.png",
+      "sha256": "36c9d7d497a96c767f78a4ba1629b0289c10ea95d35e4c41aea6374d19fa8796"
+    },
+    {
+      "id": "D27",
+      "path": "textbook/ecg_atlas/D27.png",
+      "sha256": "c8113d50f053e7f7b951e25f17210469b66bb55abbd83f47cdddc9e73921397e"
+    },
+    {
+      "id": "D28",
+      "path": "textbook/ecg_atlas/D28.png",
+      "sha256": "030ee8aefe5ab6195ba454eec796cc5f2e3d675e05e9f122d57bd1113be3b14a"
+    },
+    {
+      "id": "D29",
+      "path": "textbook/ecg_atlas/D29.png",
+      "sha256": "0860eb3579fc0a8edf0449f180214c97d0335eab504fc123a6298b2a6ae017a7"
+    },
+    {
+      "id": "D30",
+      "path": "textbook/ecg_atlas/D30.png",
+      "sha256": "d8061358ed175dcc93532dd300a7e511781b93d2fdc7f1603ad930a6059dbe67"
+    }
+  ],
+  "pdf": {
+    "filename": "Paramedic_Textbook_HE_Draft_0.03_Israeli_ALS.pdf",
+    "sha256": "d11d922140f408a8e444e9719acb82968fb7c656a8161d8e3c49ff3267d10b59",
+    "size_bytes": 58813023,
+    "pages": 1653
+  }
+}

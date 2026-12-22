@@ -14,7 +14,37 @@ The [curriculum audit](draft-0.03-curriculum-review.md) reconciles all 1,062 bas
 
 ## PDF checks
 
-The final PDF is undergoing independent export verification. Results of the completed exact-artifact audit will be recorded here before publication.
+The final export is 1,653 pages, containing 905,385 words of editable manuscript, 163 chapter illustrations, and 30 calibrated ECG exercises. The [exact release manifest](draft-0.03-manifest.json) records the 213 manuscript and illustration identities and the PDF SHA-256 `d11d922140f408a8e444e9719acb82968fb7c656a8161d8e3c49ff3267d10b59`.
+
+### Structural, navigation and artwork checks
+
+| Check | Final result |
+|---|---:|
+| Physical pages | 1,653 |
+| Exact chapter and appendix text regions | 71 with zero detected alphanumeric or critical-symbol deficits |
+| Named destinations | 972/972 |
+| Outline entries | 809/809 |
+| Printed contents and figure-index numbers checked by publication verifier | 730/730 |
+| Independently matched front navigation rows | 700/700 |
+| Internal link annotations (including footers) | 8,898 valid |
+| External link annotations | 10,800 valid |
+| Embedded chapter and ECG images, exact pixels | 193/193 |
+| Artwork source/license and author/title records | 64/64 |
+| ECG physical grid calibration | 30/30, 1 mm grid |
+| Distinct MDA source-link URLs | 241/241 |
+| MDA source-citation occurrences within correct reader regions | 1,478/1,478 |
+
+The publication verifier detected no out-of-range named destinations, broken internal navigation, text replacement characters, critical-symbol loss, page-bound violations, missing images, unexpected raster images or empty text pages. The separate global reviewer examined all link annotations and figure locations, including credited author/title labels and source/licensing links. The manual's page-specific links are present in the correct reader regions. Their locators reconcile to the supplied source edition. The source registry records external guideline access limitations.
+
+### Visual and RTL numerical verification
+
+The first integrated PDF was quarantined after independent source reconciliation found duplicated local adaptations in two chapters. Both chapters were rebuilt against the frozen prior-edition manuscript and independently accepted again, while 60 unaffected chapter candidates retained their accepted text. The corrected second export was independently examined in its entirety. The audit inspected all 1,653 overview pages, 781 detailed page selections (some overlap), and the 11 wide pages at higher resolution; the source-linked passages, captions, tables, chapter openings, figure index and source credits were examined.
+
+Independent physical numerical review identified ambiguous number/unit or age/threshold associations in six passages. The source-equivalent clarifications in §§32.8, 35.2, 49.2, 58.3, Appendix D D26 and Appendix E E-68 were reviewed and approved before the final export. The third export retained the pagination of the corrected second export. Exact independent raster comparison confirmed 1,629 of 1,653 complete pages were pixel-identical (including footers, at 550-pixel portrait and 1,320-pixel landscape widths), including all 11 landscape pages. All 24 changed page interiors were freshly reviewed, with high-resolution inspections of the six corrected numerical passages. A further independent physical audit found a fentanyl route association ambiguity in Appendix E E-33. The fourth and final export clarifies the separate IV/IM and IN dose and repeat instructions and the MDA pain-pathway versus ACS dose-reduction criteria. All 1,652 unaffected pages were independently confirmed pixel-identical to the reviewed third export; page 1,566 was independently reviewed at high resolution. The figure index fits within the 17-page front matter. Valid sparse chapter-end pages contain chapter references or illustrations.
+
+The independent final numerical audit reconciled 7,638 whole-book expression occurrences, with 7,624 directly matched in logical text extraction. All 14 extraction residuals match the previously verified baseline including expression, region and occurrence count. The 68 earlier physical numerical-expression groups were independently rechecked. The directed final audit located all 595 revised numerical source blocks on 418 pages, encompassing 3,794 expression groups. Of these, 3,639 matched automated physical checks and 155 conservative flags were adjudicated by rendered-page inspection and exact reference-render equivalence. All 20 low-confidence localization windows attained complete token coverage across adjacent pages.
+
+The whole-book conservative same-line physical matcher reported 1,800 residuals, including 1,704 shared baseline residuals and 96 increased residuals across 87 groups. The independent Hebrew-unit check reported 172 residual occurrences, 142 shared baseline residuals and 30 increased occurrences across 27 groups. Every increase maps to a directed source-block visual check. These heuristic residuals include line wraps, intervening directionally mixed text and extraction behavior. All 102 unaffected previously adjudicated pages were confirmed exact pixel-identical at 180 dpi from the third to final export. Page 1,566 was freshly inspected. The final audit identified no unresolved material numerical association, lost text, clipped figure, or navigation defect. All source/clinical scope issues that require professional adjudication remain documented below.
 
 ## Source discrepancies and issues requiring professional clarification
 
