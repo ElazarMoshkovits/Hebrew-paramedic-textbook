@@ -95,6 +95,8 @@
 
 ### 6.3 יחידות, ריכוזים, מים, יונים, מולקולות ו־pH
 
+**יישום במד״א (ALS, אפריל 2024).** החישובים בסעיף זה הם דוגמאות מתמטיות בלבד. כללי מד״א להכנת תרופות דורשים שהמכין יציג את התרופה והכמות, יאמת עם נותן ההוראה את ההכנה והמיהול, ויסמן מזרק שאינו ניתן מיד. הסמכות להכין תרופה והסמכות לתת אותה אינן זהות אצל כל איש צוות. בביצוע חישוב לפי פרוטוקול מד״א מוודאים את יחידת המינון, ריכוז התכשיר בפועל, דרך המתן וההרשאה לפני הכנה ומתן. ראו פרקים 20–22 ונספח התרופות. [מד״א ALS 2024, עמ׳ 245–247](https://www.mdais.org/media/5033/als-2024.pdf#page=245).
+
 חומר (Matter) בנוי מיסודות (Elements), שכל אחד מהם מאופיין במספר פרוטונים קבוע. אטום (Atom) כולל גרעין ובו פרוטונים בעלי מטען חיובי ולרוב גם נייטרונים חסרי מטען, וכן אלקטרונים בעלי מטען שלילי הנמצאים מחוץ לגרעין. גרעין מימן־1, לדוגמה, מכיל פרוטון אחד ללא נייטרון. כאשר אטומים מתקשרים ביניהם, הם יכולים ליצור מולקולות (Molecules). לדוגמה, מולקולת מים מורכבת משני אטומי מימן ואטום חמצן, H2O. תרכובת (Compound) מורכבת מיותר מיסוד אחד המחובר כימית.
 
 קשר קוולנטי, או קשר שיתופי (Covalent Bond), כולל שיתוף של אלקטרונים בין אטומים. בקשר יוני (Ionic Bond) קיימת משיכה חשמלית בין חלקיקים בעלי מטענים מנוגדים, כמו Na+ ו־Cl− בגביש מלח. קשרי מימן (Hydrogen Bonds) נוצרים בין קבוצות כימיות מתאימות, ומשפיעים בין היתר על תכונות המים ועל המבנה המרחבי של מולקולות גדולות. קשרים כימיים משתנים בתגובות, ובגוף מתרחשים תהליכי בנייה (Synthesis) ופירוק (Decomposition).
@@ -247,6 +249,7 @@
 - IUPAC Gold Book, pH and atomic number (נבדק בדצמבר 2026). [pH](https://goldbook.iupac.org/terms/view/P04524/plain), [מספר אטומי](https://goldbook.iupac.org/terms/view/A00499).
 - FDA, Pulse Oximeters (נבדק בדצמבר 2026). [מדידת ריווי חמצן](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters).
 - OpenStax, Anatomy and Physiology 2e (2022), [3.1 Cell Membrane](https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane).
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 7 — תאים, רקמות, אנרגיה והומאוסטזיס
 
@@ -327,6 +330,8 @@
 ייצור אנרגיה תקין תלוי באספקת חומרי גלם ובהתאמה בין אספקה לדרישה. במאמץ, בחום, בזיהום ובפגיעה חמורה קצב חילוף החומרים עשוי לגדול. הורמוני דחק (Stress Hormones) כגון אדרנלין (Epinephrine) וקורטיזול (Cortisol) משנים את זמינות דלקי הגוף. הגוף מפרק גליקוגן בכבד ומשחרר גלוקוז, מעודד ייצור גלוקוז בכבד ומגייס שומנים כמקור אנרגיה. בזמן מחלה קשה עשויה להופיע תנגודת לאינסולין (Insulin Resistance). לכן גלוקוז בדם עשוי לעלות גם אצל מטופל שלא אובחן עם סוכרת. עם זאת, צום, שימוש בתרופות מסוימות והפרעה בתפקוד איברים עלולים לגרום דווקא להיפוגליקמיה (Hypoglycemia). יש למדוד ולפרש את ממצאי המטופל; אי אפשר לנחש את רמת הסוכר על סמך העובדה שהוא חולה או במצב דחק.
 
 ### 7.4 חסך חמצן, לקטט, כשל תאי, פגיעה ומוות
+
+**יישום במד״א (ALS, אפריל 2024).** תת־זילוח (Hypoperfusion) לפי אוגדן מד״א מזוהה על פי מכלול קליני, לרבות הערכת הכרה, דופק, לחץ דם, צבע העור ומילוי נימי. השגת מדד לקטט אינה תנאי לזיהוי סכנה או להפעלת פרוטוקול ירידה בפרפוזיה או טראומה. ההסבר על יצירת ATP ולקטט בפרק מתאר מנגנון פיזיולוגי; דרך הטיפול והיעדים נקבעים לפי סיבת התת־זילוח והפרוטוקול הייעודי. [מד״א ALS 2024, עמ׳ 78–79](https://www.mdais.org/media/5033/als-2024.pdf#page=78). [מד״א ALS 2024, עמ׳ 119–120](https://www.mdais.org/media/5033/als-2024.pdf#page=119).
 
 כדי להבין את מצוקת התא משתמשים בשלושה מושגים שונים. חמצון הדם מושפע מאוורור הריאות ומחילוף הגזים; זילוח, או פרפוזיה (Perfusion), הוא מעבר דם דרך רקמה; וניצול החמצן תלוי במנגנוני התא. היפוקסמיה (Hypoxemia) היא ירידה חריגה בלחץ החלקי של חמצן בדם העורקי, לעיתים עם ירידה בריווי ההמוגלובין. היפוקסיה (Hypoxia) היא זמינות לא מספקת של חמצן לרקמות. איסכמיה (Ischemia) היא פגיעה באספקת הדם לרקמה, הגורמת גם למחסור במצעי אנרגיה ולירידה בפינוי תוצרי חילוף החומרים. תת־זילוח, או היפופרפוזיה (Hypoperfusion), פירושו זילוח בלתי מספיק.
 
@@ -519,6 +524,7 @@
 - Mookerjee et al., 2017, Quantifying intracellular rates of glycolytic and oxidative ATP production and consumption. [אומדן ייצור ATP](https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/); Nass et al., 2019, Acute metabolic effects of tonic-clonic seizures, Results. [לקטט לאחר פרכוס](https://doi.org/10.1002/epi4.12364).
 - NIH MedlinePlus Genetics, Glucose-6-phosphate dehydrogenase deficiency, Description and Causes. [חסר G6PD](https://medlineplus.gov/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/); NIDDK, Definition & Facts for Hemochromatosis. [הצטברות ברזל תורשתית](https://www.niddk.nih.gov/health-information/liver-disease/hemochromatosis/definition-facts); CDC, Family Health History and Cancer (22 בספטמבר 2025). [היסטוריה משפחתית וסרטן](https://www.cdc.gov/cancer/risk-factors/family-health-history.html).
 - Chandel NS, Glycolysis (2021), [השוואת תפוקת ATP בגליקוליזה ובזרחון חמצוני](https://pmc.ncbi.nlm.nih.gov/articles/PMC8091952/).
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 8 — מים, אלקטרוליטים ומאזן חומצה־בסיס
 
@@ -585,6 +591,8 @@
 בצקת יכולה להיות מקומית או מפושטת. בצקת ריאות (Pulmonary Edema) עשויה להפריע לחילוף הגזים ואינה מתבטאת בהכרח בבצקת בולטת ברגליים. מטופל עם בצקת כללית יכול להיות בעל נפח דם אפקטיבי נמוך לזילוח איברים, לדוגמה כאשר חוסר תפקוד של הלב או דליפת נוזלים לרקמות פוגעים במחזור הדם. עצם קיומה של בצקת אינו מורה לצוות באופן אוטומטי להוסיף נוזל או להוציא נוזל. נדרשת הערכה של מנגנון המחלה, ובמיוחד נשימה, מחזור הדם וזילוח.
 
 ### 8.2 נתרן, אשלגן, סידן, מגנזיום, כלוריד ופוספט — תפקידים והשפעות קליניות
+
+**יישום במד״א (ALS, אפריל 2024).** הטיפול המערכתי בהפרעות אלקטרוליטים המתואר להלן הוא ידע פתופיזיולוגי, לרבות טיפול הניתן בבית חולים או במערכות אחרות. באוגדן מד״א ההתוויה לתכשירים כגון סידן גלוקונט וסודיום ביקרבונט מתייחסת למצבים מוגדרים בפרוטוקול (למשל גורמים הפיכים במהלך החייאה או חשד לתסמונת מעיכה). מנגנון פעולה מועיל של אינסולין או תרופה אחרת אינו מקנה היתר למתנה בשטח. מזהים סימני סכנה, מבצעים ניטור ומקבלים החלטת טיפול לפי הפרוטוקול וההרשאה. אין לתרגם המלצת נפרולוגיה בבית חולים ישירות לפרוטוקול ALS. [מד״א ALS 2024, עמ׳ 38–40](https://www.mdais.org/media/5033/als-2024.pdf#page=38). [מד״א ALS 2024, עמ׳ 125–126](https://www.mdais.org/media/5033/als-2024.pdf#page=125).
 
 אלקטרוליטים (Electrolytes) הם מומסים הנוצרים כיונים בעלי מטען חשמלי וחשובים להרכב הנוזלים, לפעילות העצבית והשרירית ולהעברת אותות. בפרק 6 למדנו כיצד להתייחס לערכיות וליחידות mEq/L ו־mmol/L; יון חד־ערכי כמו נתרן או אשלגן מתואר באותו ערך מספרי בשתי יחידות אלה, ואילו עבור יון דו־ערכי יש להתייחס לערכיות.
 
@@ -837,6 +845,7 @@
 - OpenStax, Anatomy and Physiology 2e, [§20.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system), [§25.9](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-9-regulation-of-fluid-volume-and-composition), ויסות לחץ ונפח, ADH, ANP, RAAS ו־PTH.
 - National Academies, Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005), [Water, Life Stage Groups](https://www.nationalacademies.org/read/10925/chapter/6); American Academy of Pediatrics, [Drinks to Prevent Dehydration in a Vomiting Child](https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Drinks-to-Prevent-Dehydration-in-a-Vomiting-Child.aspx); ESPEN Practical Guideline: Clinical Nutrition and Hydration in Geriatrics (2022), [מנגנוני התייבשות בגיל מבוגר](https://www.clinicalnutritionjournal.com/article/S0261-5614%2822%2900034-6/fulltext).
 - American Thoracic Society, Interpretation of ABGs (נבדק בדצמבר 2026). [הערכת פיצוי והפרעות מעורבות](https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs).
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 9 — אנטומיה ופיזיולוגיה של מערכת העצבים
 
@@ -963,6 +972,8 @@
 
 ### 9.6 זרימת דם למוח ולחץ תוך־גולגולתי
 
+**יישום במד״א (ALS, אפריל 2024).** במד״א אוגדן 2024 מגדיר דגשי חמצון, זילוח ואוורור לנפגע עם חבלת ראש ושינוי במצב ההכרה. הערכים טיפוליים תלויי הקשר ולכן מופיעים בפרק 47 לצד ההבחנה בין יעד מד״א ובין ההנחיות הבין־לאומיות. אין לגזור יעדים מתוך עקומה איכותית של לחץ ונפח או ערך פיזיולוגי תקין. מדידה והערכה חוזרת חשובות גם כשהממצא הראשוני שמור. [מד״א ALS 2024, עמ׳ 119–120](https://www.mdais.org/media/5033/als-2024.pdf#page=119).
+
 המוח צורך אספקת אנרגיה באופן רציף. זרימת דם במוח (Cerebral Blood Flow — CBF) מספקת חמצן וגלוקוז ומאפשרת סילוק תוצרים. אספקת הדם העורקית מגיעה בעיקר משתי קבוצות של כלי דם: עורקי התרדמה הפנימיים (Internal Carotid Arteries) והעורקים החולייתיים (Vertebral Arteries), המתחברים בין השאר לעורק הבסיס (Basilar Artery). חיבורים עורקיים בבסיס המוח, המכונים מעגל ויליס (Circle of Willis), עשויים לאפשר זרימה חלופית, אך מבנה המעגל ויעילות זרימת הדם החלופית משתנים בין אנשים.
 
 בתוך גולגולת של אדם בוגר, הנפח הזמין מוגבל. רקמת המוח, הדם ונוזל מוחי־שדרתי ממלאים את החלל. לפי עקרון מונרו־קלי (Monro-Kellie Doctrine), אם אחד הנפחים גדל, על האחרים להשתנות כדי להגביל את העלייה בלחץ. בתחילה ניתן לפצות במידה מסוימת על עלייה בנפח, למשל על ידי שינוי בכמות נוזל או דם ורידי בגולגולת. כאשר הרזרבה נגמרת, גם תוספת קטנה לנפח יכולה להוביל לעלייה משמעותית בלחץ התוך־גולגולתי (Intracranial Pressure — ICP). העיקרון מותאם באופן שונה בגולגולת של תינוק, שבו מרפסים ותפרים עדיין פתוחים.
@@ -1072,6 +1083,7 @@
 - OpenStax, Anatomy and Physiology 2e (2022), [12.2 Nervous Tissue](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue), [13.3 Circulation and the Central Nervous System](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system), [14.2 Central Processing](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing), [14.3 Motor Responses](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses), [16.4 Sensory and Motor Exams](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams).
 - IASP, Terminology, Pain and Neuropathic Pain (נבדק בדצמבר 2026). [הגדרות כאב](https://www.iasp-pain.org/resources/terminology/).
 - DailyMed/FDA, Lidocaine Hydrochloride Injection, USP, סעיף 12.1, מנגנון הפעולה (נבדק בדצמבר 2026). [מנגנון ההרדמה המקומית](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3b2dd84e-cee8-4e58-d494-395a65a353a0&type=display).
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 10 — אנטומיה ופיזיולוגיה של הדם ומערכת מחזור הדם
 
@@ -1162,6 +1174,8 @@
 בעת הערכת הטיפול, על הפרמדיק לשאול כיצד ההתערבות עשויה לשנות את הקצב, המילוי, הכיווציות והטונוס בכלי הדם. למשל, העלאת כמות הנוזל בכלי הדם יכולה לשפר מילוי במטופל עם חסר נפח, אך להחמיר גודש בחלק מהמטופלים עם אי־ספיקת לב (Heart Failure — HF). הבחירה הקלינית תלויה בסוג ההפרעה, בממצאים, בהתוויה ובפרוטוקול. לאחר כל שינוי מעריכים מחדש.
 
 ### 10.4 לחץ דם, תנגודת כלי דם, זילוח ומיקרו־סירקולציה
+
+**יישום במד״א (ALS, אפריל 2024).** במד״א מעריכים חשד לירידה בפרפוזיה לפי המצב הקליני והמגמות, לרבות הכרה, דפקים, צבע וחום העור, לחץ דם ומילוי נימי. לחץ דם שמור בשלב הפיצוי אינו שולל תת־זילוח. היעד הטיפולי בפרוטוקול דימום או חבלה עם פגיעה מוחית אינו נגזר מהנוסחה לחישוב MAP בלבד; ראו פרקים 32, 45 ו־47 לערכי היעד ולבחירת ההתערבות המתאימה לאוגדן מד״א. [מד״א ALS 2024, עמ׳ 78–79](https://www.mdais.org/media/5033/als-2024.pdf#page=78). [מד״א ALS 2024, עמ׳ 116–120](https://www.mdais.org/media/5033/als-2024.pdf#page=116).
 
 קיים הבדל בין לחץ, זרימה ונפח. לחץ הדם (Blood Pressure — BP) נוצר בעקבות פעולת הלב והתנגדות לזרימת הדם דרך כלי הדם. לחץ הדם הסיסטולי (Systolic Blood Pressure — SBP) הוא הלחץ העורקי המרבי במחזור הפעימה, ולחץ דם דיאסטולי (Diastolic Blood Pressure — DBP) הוא הלחץ העורקי הנמוך ביותר במחזור הפעימה.
 
@@ -1344,6 +1358,7 @@
 - American Heart Association, 2025 Guidelines for CPR and ECC, Part 9, Adult Advanced Life Support; Wide-Complex and Narrow-Complex Tachycardia with Pulse, Polymorphic Ventricular Tachycardia. [הנחיות](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/).
 - American College of Surgeons, Best Practices Guidelines: Transfusion in Trauma (November 2026), עמ׳ 8, prehospital hemorrhage and transfusion context. [הנחיות](https://www.facs.org/media/4y2arm2q/acs-tqp-best-practices-for-transfusion.pdf#page=8).
 - NICE, Head injury: assessment and early management, NG232 (2023), 1.2 and 1.5.13; risk factors and antithrombotic treatment. [הנחיות](https://www.nice.org.uk/guidance/ng232/chapter/recommendations).
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 11 — אנטומיה ופיזיולוגיה של מערכת הנשימה
 
@@ -1452,6 +1467,8 @@
 קוצר נשימה, או דיספנאה (Dyspnea), הוא תחושת המטופל של קושי לנשום. תחושת הקושי אינה מדידה ישירה של חמצון או של אוורור. פרמדיק מעריך את הסביבה והיסטוריית החשיפה, נתיב אוויר, תנועת בית החזה, קולות הנשימה, סימני פרפוזיה, מצב הכרה ונתוני ניטור. הבדל בין כניסת אוויר לשתי הריאות, תסמינים המופיעים בפתאומיות, חום, כאב בחזה, טראומה או היסטוריה של מחלת לב וריאה יכולים לכוון לבירור מתאים. ההחלטה על תמיכה בחמצון, פתיחת נתיב אוויר, סיוע באוורור או טיפול בגורם תלויה בממצאים, בפרוטוקולים ובהרשאה. לאחר כל התערבות יש להעריך מחדש את מצב המטופל ואת השינוי בממצאים. פרקים 24–27 מרחיבים על הערכת המטופל הנשימתי וטיפול בו.
 
 ### 11.4 הובלת חמצן ופחמן דו־חמצני ועקומת הדיסוציאציה
+
+**יישום במד״א (ALS, אפריל 2024).** יעד חמצון (Oxygenation Target) ויעד אוורור (Ventilation Target) בהנחיות מד״א משתנים לפי המצב הקליני — לדוגמה, לאחר חזרת דופק במבוגר לעומת החמרת COPD או פגיעה מוחית טראומטית. אף שטווח פיזיולוגי מסייע בפרשנות המדד, הוא אינו יעד יחיד לכל מטופל המקבל חמצן או הנשמה. מתחילים במענה לאיום על החיים, מתאימים את הסיוע לפי הפרוטוקול הרלוונטי ונעזרים במגמות סטורציה וקפנוגרפיה. לערכי היעד לפי מצבים מסוימים ראו את פרקי הנשימה, ההחייאה והטראומה. [מד״א ALS 2024, עמ׳ 34](https://www.mdais.org/media/5033/als-2024.pdf#page=34). [מד״א ALS 2024, עמ׳ 39–40](https://www.mdais.org/media/5033/als-2024.pdf#page=39). [מד״א ALS 2024, עמ׳ 55–62](https://www.mdais.org/media/5033/als-2024.pdf#page=55). [מד״א ALS 2024, עמ׳ 78–79](https://www.mdais.org/media/5033/als-2024.pdf#page=78). [מד״א ALS 2024, עמ׳ 119](https://www.mdais.org/media/5033/als-2024.pdf#page=119).
 
 רוב החמצן בדם נישא כשהוא קשור להמוגלובין (Hemoglobin — Hb) בכדוריות הדם האדומות; חלק קטן ממנו מומס בפלזמה. המוגלובין מכיל ארבעה אתרי קישור לחמצן. קשירת מולקולת חמצן אחת מסייעת לקשירת המולקולות הבאות במנגנון של קואופרטיביות (Cooperative Binding), ושחרור אחת מהן מסייע לשחרור נוספות. כאשר האוויר בנאדיות עשיר בחמצן והמחסום והזילוח מתאימים, הלחץ החלקי של החמצן בדם מאפשר קישור נרחב להמוגלובין. ברקמות, הלחץ החלקי יורד בעקבות צריכת החמצן, והחמצן משתחרר.
 
@@ -1651,6 +1668,7 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 - AHA 2025, [Part 11 Post-Cardiac Arrest Care](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care), Ventilation, פער בין EtCO2 ל־PaCO2. CDC/ATSDR, Aniline Medical Management Guidelines (מסמך ארכיון), Health Effects and Emergency Department Management, [מתהמוגלובינמיה](https://wwwn.cdc.gov/TSp/MMG/MMGDetails.aspx?mmgid=448&toxid=79).
 - Robinson et al. (2000), מחקר מנגנון אגירת CO2 ב־COPD, [תת־אוורור וחלוקה מחדש של הזילוח הריאתי](https://pubmed.ncbi.nlm.nih.gov/10806149/). Hamilton et al. (1988), [רפלקס מתיחת הריאה במבוגר בזמן ערנות ושינה](https://www.sciencedirect.com/science/article/pii/003456878890062X); Bodegård (1969), [התפתחות הרפלקס בתינוקות](https://onlinelibrary.wiley.com/doi/10.1111/j.1651-2227.1969.tb04763.x).
 - Royal Children’s Hospital, Clinical Practice Guideline, [Assessment of Severity of Respiratory Conditions](https://www.rch.org.au/clinicalguide/guideline_index/assessment_of_severity_of_respiratory_conditions/), הערכת מאמץ, הכרה וסימני כשל נשימתי בילדים.
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 12 — מערכת העיכול, הכליות, המערכת האנדוקרינית ומערכת הרבייה
 
@@ -1840,6 +1858,8 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 
 ### 12.5 ויסות גלוקוז, אינסולין, גלוקגון ותגובת דחק
 
+**יישום במד״א (ALS, אפריל 2024).** באוגדן מד״א לשינוי במצב ההכרה מוגדרת היפוגליקמיה לצורך מסלול הטיפול במבוגר ובילד כמדידת גלוקוז נמוכה מ־60 mg/dL עם תסמינים מתאימים. הגדרות ADA בהמשך הסעיף הן הגדרות קליניות של היפוגליקמיה ואינן שקולות לסף ההתערבות המקומי. באוגדן מד״א מופיע שימוש בגלוקוז בתכשיר ובדרך המתן המתאימים למצב; הוא אינו מונה גלוקגון כחלופה כללית בפרוטוקולים אלה. גלוקגון בהמשך הסעיף נלמד כהורמון וכאפשרות רפואית במערכות מורשות אחרות. מתייחסים למצב ההכרה ולבטיחות הבליעה, מעריכים מחדש לאחר טיפול ומיישמים את המינונים וגדרי ההרשאה שבפרקים 35 ו־53. במקרה של משאבת אינסולין פועלים לפי הוראת הפרוטוקול המתאים ואין להסיק סמכות לשינוי הגדרות טיפול קבוע מעבר לכך. [מד״א ALS 2024, עמ׳ 86–87](https://www.mdais.org/media/5033/als-2024.pdf#page=86). [מד״א ALS 2024, עמ׳ 111–112](https://www.mdais.org/media/5033/als-2024.pdf#page=111).
+
 גלוקוז (Glucose) הוא מצע אנרגיה מרכזי. תאי המוח תלויים בזמינות רציפה של מצעי אנרגיה; בתנאים רגילים גלוקוז הוא מקור מרכזי שלהם. הכבד מספק גלוקוז בעת הצורך, בעזרת פירוק גליקוגן (Glycogenolysis) ויצירת גלוקוז (Gluconeogenesis). הכליות משתתפות גם ביצירת גלוקוז, במיוחד בנסיבות מטבוליות מסוימות. תאי שריר השלד יכולים להשתמש בגליקוגן המקומי ליצירת אנרגיה, אך אינם משחררים ממנו גלוקוז חופשי לדם במידה דומה לכבד.
 
 באיי לנגרהנס בלבלב נמצאים תאים אנדוקריניים מסוגים שונים.
@@ -2014,6 +2034,7 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 
 - American Thyroid Association, [2014 Guidelines for the Treatment of Hypothyroidism, §21](https://journals.sagepub.com/doi/10.1089/thy.2014.0028), משבר תת־פעילות תריס חמור; 2016 Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis, Table 6 and thyroid storm recommendations. [סערת תריס](https://journals.sagepub.com/doi/10.1089/thy.2016.0229); [תת־פעילות מולדת](https://www.thyroid.org/congenital-hypothyroidism/).
 - Harno et al., POMC: The Physiological Power of Hormone Processing, Physiological Reviews 2018. [אנדורפינים ופפטידים](https://journals.physiology.org/doi/10.1152/physrev.00024.2017). Canadian Stroke Best Practices, Acute Stroke Management [§4.6.2 הערכת בליעה במצב חריף](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management); Swallowing, Nutrition and Oral Care, §6.1. [בדיקת בטיחות בליעה](https://www.strokebestpractices.ca/recommendations/stroke-rehabilitation-delivery/6-swallowing-nutrition-and-oral-care).
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 13 — העור, מערכת השלד והשרירים ואיברי החישה
 
@@ -2114,6 +2135,8 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 מדוע בכל זאת אפשר למשש דופק מתחת למדור פגוע? כאשר דימום או בצקת מצטברים בתוך מעטפת רקמת חיבור בעלת יכולת התרחבות מוגבלת, עולה הלחץ המופעל על כלי הדם הזעירים בתוך המדור. זרימת הדם בנימים המזינים עצבים ושרירים עלולה להיפגע מוקדם, בזמן שעדיין עובר דם בעורק גדול יותר ומורגשות פעימותיו הדיסטליות. לכן התפקוד המוטורי והתחושתי, הכאב ומגמת הממצאים חשובים להערכה יחד עם הדופק. הפרמדיק אינו נדרש להוכיח את מנגנון הלחץ באמצעות מדידה פולשנית בשטח כדי לזהות חשד ולהפנות את המטופל בדחיפות לפי העקרונות שתוארו.
 
 ### 13.3 שריר שלד, שריר חלק ושריר הלב — כיווץ ותנועה
+
+**יישום במד״א (ALS, אפריל 2024).** יישום הידע על תנועה, שבר, כלי דם ושריר במד״א מותאם לפרוטוקולי טראומה וקיבוע. בזיהוי פגיעה בגפה מעריכים גם דימום, זילוח ותחושה דיסטליים, ושוקלים קיבוע וטיפול בכאב במסגרת ההרשאה. בפגיעה רב־מערכתית המאיימת על החיים אין לעכב פינוי לצורך פעולות שניתן להשלים בהמשך לפי הפרוטוקול. הערכה זו משרתת טיפול, ולא מעניקה הסמכה לביצוע תמרון שאינו מורשה. [מד״א ALS 2024, עמ׳ 116–121](https://www.mdais.org/media/5033/als-2024.pdf#page=116). [מד״א ALS 2024, עמ׳ 137–139](https://www.mdais.org/media/5033/als-2024.pdf#page=137).
 
 שריר ממיר אנרגיה כימית לכוח. כיווץ עשוי לקצר שריר, לשמר את אורכו כנגד עומס או לגרום להתארכות מבוקרת בזמן שהשריר מפיק כוח. הכוח משמש הן להנעת איברים והן לייצובם. שרירים בסוגי רקמה שונים חולקים חלבוני כיווץ, אך מגיבים לאותות ומווסתים את כוחם בדרכים שונות.
 
@@ -2341,6 +2364,7 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 - American Academy of Ophthalmology, [Ophthalmology On-Call Toolkit, 2026, Chemical Burn Clinical Decision Aid, PDF p.10](https://aao.org/Assets/07759e33-edcb-4ddd-be3a-3a0d812c83da/639125531434400000/ophthalmology-on-call-toolkit-pdf?inline=1#page=10), [Chemical Injury — EMS and First Responders, Combined Open Globe Precautions (2026)](https://eyewiki.aao.org/Chemical_%28Alkali_and_Acid%29_Injury_of_the_Conjunctiva_and_Cornea), [Pre-Ophthalmologist Management of Eye Trauma (2026)](https://eyewiki.aao.org/Pre-Ophthalmologist_Management_of_Eye_Trauma), הבחנה בין התזה רגילה לפציעה פתוחה עם זיהום כימי.
 - AHA, [Management of Central Retinal Artery Occlusion (2021), Top Things to Know](https://professional.heart.org/en/science-news/management-of-central-retinal-artery-occlusion/top-things-to-know); AHA/ASA, [2026 Guideline for Early Management of Acute Ischemic Stroke §§2.3–2.4](https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000513?download=true#page=11), זיהוי ופינוי דחופים.
 - British Orthopaedic Association, [BOAST, Diagnosis and Management of Compartment Syndrome of the Extremities (updated July 2025), standards 2–9](https://www.boa.ac.uk/resource/boast-10-pdf.html); [AAOS ACS guideline (2025), p.41, serial examination](https://www.aaos.org/globalassets/quality-and-practice-resources/acute-compartment-syndrome/2025-acs-rapid-update/acs-cpg-2025.pdf#page=41). CDC Yellow Book 2026, [Heat and Cold Illness in Travelers, Box 3.2.1](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html), קירור מיידי במכת חום.
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 14 — מערכת החיסון, דלקת וזיהום
 
@@ -2432,6 +2456,8 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 
 ### 14.3 דלקת, חום, רגישות־יתר ותגובה מערכתית
 
+**יישום במד״א (ALS, אפריל 2024).** בחשד לתגובה אנפילקטית מד״א מציג מסלולים נפרדים למבוגר ולילד, ובהם אדרנלין בהזרקה תוך־שרירית במינון מותאם לפרוטוקול. הידע על קולטנים וכלי דם מסביר את ההצדקה לטיפול, אך תיאורי תכשירים או מנות ממקורות בין־לאומיים אינם מחליפים את הפרוטוקול המקומי. אין להסיק מהרחבת הסימפונות או ממנגנון אנפילקסיס שניתן לדחות טיפול קו ראשון עד להופעת פריחה. הערכת נתיב האוויר, הנשימה והזילוח וקבלת אישור כשנדרש נמשכות בזמן הטיפול (ראו פרקים 39 ו־53). [מד״א ALS 2024, עמ׳ 66–67](https://www.mdais.org/media/5033/als-2024.pdf#page=66). [מד״א ALS 2024, עמ׳ 113–114](https://www.mdais.org/media/5033/als-2024.pdf#page=113).
+
 דלקת (Inflammation) היא תגובה של רקמות וכלי דם לנזק, למחולל או לגירוי מזיק. היא מכוונת להגבלת הגורם המזיק, לפינוי תאים שנפגעו ולהתחלת תיקון. היא יכולה להתפתח בעקבות זיהום, אך גם לאחר פציעה, נמק בגלל איסכמיה, כווייה, חשיפה כימית או מחלה חיסונית. דלקת מקומית מתבטאת לעיתים באודם, חום מקומי, נפיחות, כאב ופגיעה בתפקוד. כל סימן משקף רכיב בתגובה, אולם לא כל הסימנים מופיעים בכל מטופל.
 
 תאים קולטים אותות הנוצרים מנזק לרקמות או ממחוללים. תאי מאסט, מקרופאגים ותאים נוספים משחררים חומרים המכוונים את התגובה. ציטוקינים (Cytokines) הם חלבוני איתות המאפשרים לתאים להשפיע על התנהגות תאים אחרים. כמוקינים (Chemokines) הם קבוצת מתווכים המסייעים בכיוון תנועת תאים לאזור הנזק. הפעולה של המתווכים תלויה בסוגם, בכמותם, בשלב המחלה ובמצב הרקמה.
@@ -2470,6 +2496,8 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 שתי דוגמאות ממחישות את משמעות ההקשר: אדם עם זיהום חשוד בעור עשוי להציג חום ודופק מהיר ועדיין לדבר כרגיל ולהציג מדדים נוספים ללא הידרדרות ניכרת. נדרשת אצלו הערכה רפואית, לרבות בירור סיכון להחמרה. אם אצל מטופל עם זיהום חשוד מופיעים גם בלבול חדש, נשימה בלתי מספקת או עדות לפגיעה בזילוח, חומרת התמונה שונה ועולה החשד לפגיעה בתפקוד איברים עקב אלח דם. לעומת זאת, חום ודופק מהיר בלבד אינם מעידים בוודאות על אלח דם. השוואת ההכרה והתפקוד למצב הבסיס והערכת מגמת המדדים עוזרות לפרמדיק לזהות פגיעה מערכתית מוקדם ולפעול לפי הפרוטוקול, גם בהיעדר אבחנה מעבדתית.
 
 ### 14.4 זיהום, עמידות לאנטיביוטיקה, מניעה ומחלות מתפתחות
+
+**יישום במד״א (ALS, אפריל 2024).** מנגנוני ההדבקה בסעיף זה מסייעים לזהות סיכון. מבחינה תפעולית, במקרה של חשיפת איש צוות במד״א יש לפנות למסלול החשיפות, לדווח למוקד ולקבל הערכה וטיפול מונע לפי הוראות הגורמים המקצועיים. אין להסיק מרשימת מחוללי מחלה או מסימנים אצל המטופל שניתן לבחור באופן עצמאי טיפול מונע לנחשף. ראו פרק 2. [מד״א ALS 2024, עמ׳ 195–200](https://www.mdais.org/media/5033/als-2024.pdf#page=195).
 
 זיהום יכול להיות מקומי או לערב את הגוף כולו. זיהום ברקמה עלול לגרום להרס תאים, לכאב, להצטברות נוזלים ולשינוי בתפקוד האיבר. אבצס (Abscess) הוא אוסף ממוקד של מוגלה, העשוי להיות מלווה בסימנים מקומיים או מערכתיים. בקטרמיה (Bacteremia) מתארת נוכחות חיידקים בדם. היא יכולה להיות חולפת או להיות חלק מזיהום חמור, אך בקטרמיה אינה בהכרח אלח דם. אלח דם יכול להתרחש גם כאשר לא נתגלו חיידקים בדם או כאשר גורם הזיהום אינו חיידק. המונח הישן ספטיסמיה (Septicemia) שימש בהקשרים שונים ואינו תחליף מדויק להגדרה המודרנית של אלח דם.
 
@@ -2665,6 +2693,7 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 - Janeway et al., Immunobiology 5e (2001), [Immunologists’ Toolbox, Immunogenicity and Haptens](https://www.ncbi.nlm.nih.gov/sites/books/NBK10755/), [The Course of the Adaptive Response to Infection](https://www.ncbi.nlm.nih.gov/sites/books/NBK27125/); National Academies, Progress in Vaccine Development, [Mucosal Immune System Organization](https://www.ncbi.nlm.nih.gov/sites/books/NBK233325/?report=reader), דוגמאות לנוגדנים ולנדידת לימפוציטים. OpenStax, [Microbiology §17.2 Chemical Defenses](https://openstax.org/books/microbiology/pages/17-2-chemical-defenses) ו־[§17.3 Cellular Defenses](https://openstax.org/books/microbiology/pages/17-3-cellular-defenses), מתווכי דלקת ותאים.
 
 - מחקרים פיזיולוגיים ואימונולוגיים על מתווכים: [Two Polymorphic Forms of Human Histamine Methyltransferase (2001)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4030376/), Introduction; [Identification of Interferon-Gamma as a Macrophage-Activating Lymphokine (1983)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2187114/), [Macrophage Migration Inhibitory Factor (1994)](https://pubmed.ncbi.nlm.nih.gov/8195715/), [Eotaxin-2 (1997)](https://pubmed.ncbi.nlm.nih.gov/9365122/), [CXCL8 and Neutrophil Recruitment (2024)](https://www.jci.org/articles/view/180984/version/1), [Mechanisms of Hypersensitivity (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7120502/), מתווכים וסיווגם ההיסטורי.
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
 
 ## פרק 15 — התפתחות האדם לאורך החיים והזדקנות
 
@@ -2680,6 +2709,8 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 צוות מוזעק לשני מטופלים ביום אחד. הראשון תינוק בן שבעה חודשים, שהוריו אומרים כי הוא אינו יוצר קשר עין או מתעניין בצעצועים כהרגלו. השני אדם בן 84, שבתו מציינת כי מאז הבוקר התקשה להתרכז בשיחה וללכת ללא עזרה, אף שאתמול תפקד בעצמו. אצל שניהם השינוי בהתנהגות חשוב להערכת המצב. ערכי דופק ולחץ דם מספקים רק חלק מהמידע. הכרת שלב החיים, התפקוד הקודם והיכולת להסתגל למחלה תסייע לזהות מצבים דחופים אצל כל אחד מהם.
 
 ### 15.1 יילודים, תינוקות, פעוטות, ילדים ומתבגרים — שינוי גופני ותפקודי
+
+**יישום במד״א (ALS, אפריל 2024).** לצד ההגדרות ההתפתחותיות והחינוכיות בפרק, בפרוטוקול דום לב בתינוקות ובילדים של מד״א 2024 ילד בוגר לאחר הופעת סימני מין משניים נידון לפי פרוטוקול דום לב במבוגר. ההנחיה לילדים מציינת שימוש בסרגל ברסלאו (Broselow Tape) עד משקל 35 ק״ג לצורך הערכת משקל, גודל ציוד וחישובים. בפרוטוקול הייעודי לטיפול מיידי ביילוד קיימת מסגרת שונה להחייאת המעבר לאחר הלידה. ההגדרות הן לפי סוג הפרוטוקול, ואין להשתמש בגיל התפתחותי או במונח ילד בהנחיה אחרת כתחליף להגדרת מד״א. [מד״א ALS 2024, עמ׳ 35–36](https://www.mdais.org/media/5033/als-2024.pdf#page=35). [מד״א ALS 2024, עמ׳ 41–42](https://www.mdais.org/media/5033/als-2024.pdf#page=41).
 
 התפתחות לאורך החיים (Lifespan Development) כוללת גדילה של הגוף, הבשלת מערכות, שינוי ביכולות החשיבה והתקשורת והתפתחות היחסים החברתיים. שלבי ההתפתחות הם מסגרת להוראה; גיל כרונולוגי (Chronological Age), מצב רפואי, גיל היריון בלידה, התפתחות בפועל וסביבת החיים משפיעים כל אחד על ההערכה. לעיתים קיימת שונות גדולה גם בין ילדים בני אותו גיל.
 
@@ -2766,6 +2797,8 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 בדוגמה מדומה, פעוט ערני המתנגד לבדיקה ומגיב להורה, אך נושם במאמץ עם שקיעות ניכרות, מציג ממצאים מדאיגים במרכיב הנשימה. אם בהמשך הילד מפסיק להתנגד, נראה ישנוני ומאמץ הנשימה פוחת אף שנשימותיו אינן יעילות, השינוי במרכיבי המראה ומאמץ הנשימה עלול להעיד על הידרדרות. אין לתרגם שקט פתאומי לשיפור בלי לבדוק תגובתיות, תנועת בית החזה, יכולת אוורור וממצאי ההערכה הראשונית. המשולש מתאר את ההתרשמות ותלותה בגיל, ולא קובע לבדו אבחנה או שולל מחלה מסוכנת גם כאשר שלושת המרכיבים נראים תקינים. יש להתחיל טיפול באיומים מיידיים לפי הנוהל ולחזור על ההערכה במהלך הטיפול והפינוי. ראו [Horeczko ואחרים, מחקר יישום משולש ההערכה בילדים](https://pmc.ncbi.nlm.nih.gov/articles/PMC4318552/).
 
 ### 15.3 אבני דרך התפתחותיות ומדדים חיוניים לפי גיל
+
+**יישום במד״א (ALS, אפריל 2024).** מדדים תלויי גיל משמשים להתרשמות מהילד. ערכי הייחוס הפיזיולוגיים בהמשך אינם בהכרח גבולות התערבות בפרוטוקול מד״א. לדוגמה, פרוטוקול ברדיקרדיה בילדים מכוון להערכה של זילוח, ולא לתיקון מספר הדופק בלבד. בהחייאת ילדים נדרש שימוש בגודל ציוד ובמשקל מתאימים, והאוגדן מפנה לסרגל ברסלאו במסגרת מגבלות השימוש שלו. אם קיים משקל אמין וההנחיה דורשת חישוב תלוי משקל, מחשבים ובודקים את היחידות ואת התקרה בהתאם לפרוטוקול המתאים. [מד״א ALS 2024, עמ׳ 36](https://www.mdais.org/media/5033/als-2024.pdf#page=36). [מד״א ALS 2024, עמ׳ 39–40](https://www.mdais.org/media/5033/als-2024.pdf#page=39). [מד״א ALS 2024, עמ׳ 102–107](https://www.mdais.org/media/5033/als-2024.pdf#page=102).
 
 #### התפתחות, מעקב והערכת שינוי
 
@@ -2983,3 +3016,4 @@ PIO2 הוא הלחץ החלקי של החמצן באוויר הנשאף (Inspire
 
 - Dalhousie University, Rockwood et al., [Clinical Frailty Scale, Guidance for Use (2020)](https://cdn.dal.ca/content/dam/dalhousie/pdf/sites/gmr/CFS-Guidance-for-Use_2020Apr06_EN.pdf#page=1), [Top Tips, version 2.0 (2020)](https://cdn.dal.ca/content/dam/dalhousie/pdf/sites/gmr/CFS-Top-Tips_2020Jun05_EN_A4.pdf#page=1); גיל, תפקוד בסיס ותחולת הכלי. Wilson et al., [Proportion of Cognitive Loss Attributable to Terminal Decline (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7011688/). NICE NG126, [Ectopic Pregnancy and Miscarriage, §1.4, symptoms and immediate referral](https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=12).
 - Infectious Diseases Society of America (IDSA), [Asymptomatic Bacteriuria Guideline (2019), older adults](https://www.idsociety.org/globalassets/idsa/practice-guidelines/2019-asymptomatic-bacteriuria.pdf#page=12), [Clinical explanation of limitations of urine odor](https://www.idsociety.org/news--publications-new/articles/2019/BACTERIA-IN-URINE-DOESNT-ALWAYS-INDICATE-INFECTION/); [European Society for Developmental, Perinatal and Paediatric Pharmacology and conect4children White Paper (2021), Kidney Function](https://pmc.ncbi.nlm.nih.gov/articles/PMC9787161/).
+- מגן דוד אדום, אגף רפואה, [אוגדן מקצועי לעבודת צוות ALS, אפריל 2024](https://www.mdais.org/media/5033/als-2024.pdf). יישום מקומי — ראו ההפניות לעמודים בכל סעיף.
