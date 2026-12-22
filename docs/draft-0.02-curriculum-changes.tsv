@@ -1,0 +1,52 @@
+change_kind	change_id	existing_section	primary_relevant_requirement_ids	rationale
+text	1.7	1.7	EMS-004;IG-G004	PDSA and rates with appropriate denominators teach quality improvement and patient safety.
+text	2.3	2.3	EMS-056;EMS-206	Wet contact time and manufacturer's directions clarify infection control/decontamination.
+text	3.1	3.1	EMS-038;EMS-048	Understanding and appreciation in decision-specific capacity support consent/refusal and advocacy.
+text	4.5	4.5	EMS-028;IG-G009	Handoff action ownership, timeline and synthesis operationalize team communication.
+text	5.11	5.11	EMS-023;IG-G005	Confidence-interval example improves appraisal of clinical research.
+text	7.6	7.6	EMS-050;EMS-052	Evaporative loss and other heat exchange pathways teach normal regulation and stress physiology.
+text	9.6	9.6	EMS-050;EMS-052	Qualitative intracranial pressure–volume compliance expands CNS regulatory and pathological mechanisms.
+text	10.2	10.2	EMS-050;EMS-052;IG-G018;IG-G059	Worked EF/SV/CO comparison teaches cardiac physiology and hemodynamic reasoning.
+text	13.3	13.3	EMS-050;IG-G017	Concentric, eccentric and isometric contraction clarify muscle function.
+text	15.2	15.2	EMS-053;IG-G031	PAT trend/age examples apply pediatric physiology and developmental baseline.
+text	18.1	18.1	EMS-135;EMS-139;SK-099	Oscillometric MAP estimation and limitations teach noninvasive automated BP measurement theory.
+text	18.4	18.4	EMS-140;SK-034	Limb-electrode reversal example strengthens acquisition and safe technical verification.
+text	20.2	20.2	EMS-078;IG-G035	Concentration-time curve concepts clarify pharmacokinetic measures and their limitations.
+text	21.1	21.1	EMS-071;IG-G036	Concentration-dependent dose-rate example supports safe medication administration.
+text	22.5	22.5	EMS-070;SK-064	Device-specific safety and infusion monitoring supplement pharmacologic and vascular-access theory.
+text	24.4	24.4	EMS-104;EMS-256;IG-G042	Version-specific oxygenation guidance source verification supports respiratory failure.
+text	26.5	26.5	EMS-115;SK-010	Volumetric capnogram and waveform interpretation clarify ventilation assessment.
+text	27.1	27.1	EMS-258;IG-G068	Oxygenation versus ventilatory support and COPD hypercapnia deepen lower-airway disease management.
+text	31.4	31.4	EMS-158;EMS-163	Dissection anatomy and malperfusion support aneurysm/dissection/vascular pathophysiology.
+text	33.9	33.9	EMS-275;IG-G075	Chest compression fraction and interruption timing extend integrated resuscitation quality concepts.
+text	35.2	35.2	EMS-174;IG-G057	DKA osmotic/volume mechanisms and associated metabolic illustration support diabetic emergencies.
+text	36.6	36.6	IG-G054	Acute-on-chronic mesenteric ischemia recognition deepens historical GI disease assessment at paramedic depth.
+text	40.8	40.8	IG-G056	Malaria source correction clarifies individualized fluid assessment in infectious illness.
+text	43.3	43.3	EMS-171;IG-G074	Post-tonsillectomy bleeding timing and occult swallowing support postoperative upper-airway hemorrhage recognition.
+text	44.2	44.2	IG-G077;IG-G089	Impulse/stopping-time example expands trauma mechanisms and patient-specific severity reasoning.
+text	45.1	45.1	EMS-300;IG-G078	Pulse pressure and shock index trend integrate bleeding and shock mechanisms.
+text	46.2	46.2	EMS-312;IG-G079	Pulmonary contusion shunt physiology supports respiratory evaluation and trauma response.
+text	47.2	47.2	EMS-339;IG-G085	Extra- versus intra-axial compartment classification clarifies TBI mechanism, anatomy and transfer.
+text	48.2	48.2	EMS-296;EMS-298;IG-G080	Delayed peritoneal findings from bowel injury or perfusion loss explain occult abdominal injury.
+text	49.2	49.2	EMS-349;IG-G082	Changes after immobilization support neurovascular assessment and compartment-pressure recognition.
+text	50.3	50.3	EMS-318;IG-G088	Sweating without adequate evaporation supports heat illness evaluation.
+text	52.7	52.7	EMS-363;IG-G091;IG-G092	Neonatal scalp spaces and expanding bleeding illustrate neonatal assessment/recognition.
+text	53.1	53.1	EMS-053;IG-G095	Relationship between cardiac output and falling heart rate in a pediatric model illustrates age-specific physiology.
+text	54.2	54.2	EMS-361;IG-G100	Chronic cognition versus new arousal and attention change illustrates geriatric illness.
+text	55.2	55.2	EMS-394;EMS-396	Tracheostomy versus laryngectomy anatomy and cuff effects address device-dependent airway assessment.
+text	56.2	56.2	EMS-371;EMS-373	Maternal arterial CO2 example explains pregnancy physiology and pregnancy assessment.
+text	57.3	57.3	EMS-406;SK-104	Oxygen reserve recomputation after flow change supports transport planning and equipment safety.
+text	58.3	58.3	EMS-417;IG-G111	Secondary contamination scenario illustrates hazards and transfer safety, formal training still pending.
+text	61.7	61.7	EMS-442;EMS-443	Corrects an existing learning-assessment example without altering performance criteria or clinical instructions.
+illustration	CELL-01	7.1	EMS-050;IG-G015	Bilingual structure key facilitates identification of cell components; exact source art retained.
+illustration	REG-01	7.6	EMS-050;EMS-052	Accurate heat-exchange directions explain the homeostatic feedback context.
+illustration	CARD-01	10.1	EMS-050;IG-G018	Labeled heart anatomy supports chamber, septum, valve and blood-flow identification.
+illustration	NERV-03	9.6	EMS-050;EMS-052	Qualitative pressure-volume relationship reinforces neurophysiology and reduced intracranial reserve.
+illustration	AGE-02	15.2	EMS-053;IG-G031	Three observable PAT domains strengthen pediatric life-stage assessment.
+illustration	PK-01	20.2	EMS-078;IG-G035	Corrected theoretical curve distinguishes peak, time and exposure.
+illustration	CAPNO-02	26.5	EMS-115;SK-010	Licensed labeled capnography illustration supports interpretation and theoretical equipment competence.
+illustration	ENDO-DKA-01	35.2	EMS-174;IG-G057	Source physiology panel with corrected pathway interpretation supports diabetic emergency reasoning.
+illustration	CARD-AORTA-01	31.4	EMS-158;EMS-163	Aortic dissection types and flow channel anatomy support vascular disorder differentiation.
+illustration	47-1	47.2	EMS-339;IG-G085	Four hemorrhage compartments strengthen brain-injury anatomy.
+illustration	52-3	52.7	EMS-363;IG-G091;IG-G092	Scalp tissue/hematoma boundaries clarify causes of neonatal scalp swelling and bleeding.
+illustration	55-1	55.2	EMS-394;EMS-396	Side-by-side airway anatomical comparison aids technology-dependent patient recognition.
