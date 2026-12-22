@@ -28,7 +28,7 @@ The verifier checks named destinations, links, printed contents numbers, text ch
 To verify the unmodified current draft source and a downloaded PDF against the recorded release hashes:
 
 ```bash
-python tools/check_release.py --pdf /path/to/Paramedic_Textbook_HE_Draft_0.02.pdf
+python tools/check_release.py --pdf /path/to/Paramedic_Textbook_HE_Draft_0.03_Israeli_ALS.pdf
 ```
 
 The draft manifest records an immutable release snapshot. Update it for a new accepted release, after relevant medical, editorial and publication checks. During ordinary manuscript editing the build can run without the frozen-source check.

@@ -333,7 +333,7 @@ class Book:
             raise ValueError((file.name,i,k,t.content[:80]))
         self.insert_figures()
     def cover_and_toc(self):
-        self.body.extend([p('רפואת חירום טרום־אשפוזית','CoverKicker'),p('ספר לימוד לפרמדיקים','CoverTitle'),p('PARAMEDIC TEXTBOOK','CoverEn'),p('מדעי היסוד • הערכת מטופל • טיפול מתקדם • קבלת החלטות קלינית','CoverSub'),p('11 חלקים  |  62 פרקים  |  9 נספחים','CoverStats'),p(esc(bidi_text(self.edition)),'CoverEdition'),p('דצמבר 2026','CoverDate'),p('הספר מיועד להכשרה וללמידה. השימוש הקליני כפוף להרשאה, לנוהל המקומי ולפיקוח רפואי. נדרשים אימות מקצועי אנושי של התוכן והאיורים, אימות מיומנויות בפיקוח והתאמה לתחום העיסוק המקומי.','CoverNotice'),p('התוכן והאיורים המקוריים ברישיון '+link('https://creativecommons.org/licenses/by-sa/4.0/',esc(bidi_text('CC BY-SA 4.0')))+'. המקורות החיצוניים נשמרים ברישיונותיהם. '+link('https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook','מקור הספר וגרסאותיו')+'.','CoverNotice'),p(link('#toc','מעבר לתוכן העניינים'),'CoverLink')])
+        self.body.extend([p('רפואת חירום טרום־אשפוזית','CoverKicker'),p('ספר לימוד לפרמדיקים','CoverTitle'),p('PARAMEDIC TEXTBOOK','CoverEn'),p('מדעי היסוד • הערכת מטופל • טיפול מתקדם • קבלת החלטות קלינית','CoverSub'),p('11 חלקים  |  62 פרקים  |  9 נספחים','CoverStats'),p(esc(bidi_text(self.edition)),'CoverEdition'),p('דצמבר 2026','CoverDate'),p('הספר מיועד להכשרה וללמידה. היישום הישראלי מוצג על בסיס '+link('https://www.mdais.org/media/5033/als-2024.pdf',esc(bidi_text('אוגדן מד״א ALS, אפריל 2024')))+'. זו מהדורה לימודית עצמאית. השימוש הקליני כפוף להנחיות המעודכנות, להרשאה ולפיקוח רפואי; נדרש אימות מקצועי אנושי של התוכן והמיומנויות.','CoverNotice'),p('התוכן והאיורים המקוריים ברישיון '+link('https://creativecommons.org/licenses/by-sa/4.0/',esc(bidi_text('CC BY-SA 4.0')))+'. המקורות החיצוניים נשמרים ברישיונותיהם. '+link('https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook','מקור הספר וגרסאותיו')+'.','CoverNotice'),p(link('#toc','מעבר לתוכן העניינים'),'CoverLink')])
         self.body.append(f'<text:h text:style-name="TOCTitle" text:outline-level="1">{bookmark("toc")}תוכן העניינים</text:h>')
         self.body.append(p('לחצו על שם החלק, הפרק או הסעיף כדי לעבור ישירות לתוכן. ניתן להשתמש גם בסימניות במסמך.','TOCIntro'))
         for f,(_,entries) in self.parsed.items():
@@ -467,7 +467,7 @@ def main():
     parser.add_argument('--sample', action='store_true')
     parser.add_argument('--no-new-figures', action='store_true')
     parser.add_argument('--output', type=Path, default=ROOT/'build'/'textbook.odt')
-    parser.add_argument('--edition', default=f'מהדורה לימודית מאוירת, טיוטה {VERSION}')
+    parser.add_argument('--edition', default=f'מהדורה לימודית מותאמת לישראל, טיוטה {VERSION}')
     parser.add_argument('--verify-source', action='store_true', help='Require the exact current release manuscript and illustration hashes.')
     args = parser.parse_args()
     files = sorted(TEXT.glob('Part_*.md')) + sorted(TEXT.glob('Appendix_*.md'))

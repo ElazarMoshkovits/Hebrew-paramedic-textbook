@@ -2119,3 +2119,9 @@ Access reviewed December 22, 2026. The sources below support specific revised ex
 - NASEMSO December 2026 prehospital transfusion guideline. Official listing verified, direct download returned HTTP 403. The precise new recommendations await full-text review. [Official guideline listing](https://nasemso.org/content.aspx?club_id=157064&module_id=701974&page_id=22).
 
 See the [verified change register](draft-0.02-changes.tsv) and [illustration credits](../assets/illustrations/ATTRIBUTION.md) for exact edition-specific changes and third-party image sources.
+
+## Israeli ALS clinical source — draft 0.03
+
+**Magen David Adom in Israel, Medical Division, ALS professional handbook (April 2024).** The official source is the [325-page April 2024 ALS manual](https://www.mdais.org/media/5033/als-2024.pdf). Review used the attached PDF, 4,010,559 bytes, SHA-256 `174a041e312d027bf641141d86a474b47e91fbb10fc9fe3b0ad7b87ce150a6a1`. The official site and attached cover identify the same edition and 325 pages. Detailed page-specific references and factual teaching adaptations appear in the reader. The [local protocol traceability matrix](mda-als-2024-traceability.tsv) connects the complete source topic inventory to the educational content. The original source is copyrighted by MDA. The project publishes original educational wording and diagrams, with source citations.
+
+The manual specifies the clinical authority and physician-approval mechanism applicable to its own MDA teams at the publication date. Review of recent MDA circulars, approved current devices, local medical oversight and licensed clinical, pharmacy and legal signoff remains necessary. Documented differences between protocol diagrams and medication cards are identified in the verification summary.

@@ -203,7 +203,7 @@ class Converter:
    else:raise ValueError('Top-level unsupported '+e.tag)
    i+=1
   if cover or region:out.append('</section>')
-  file=self.folder/f'{group}.html';file.write_text('<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>ספר לימוד לפרמדיקים</title><style>'+CSS+('body{line-height:1.25;} .List1{margin-bottom:0.07cm;} .List2,.List3{margin-bottom:0.08cm;}' if group=='app_C' else '')+'</style></head><body>'+''.join(out)+'</body></html>',encoding='utf-8');return file
+  file=self.folder/f'{group}.html';file.write_text('<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>ספר לימוד לפרמדיקים</title><style>'+CSS+('body{line-height:1.25;} .List1{margin-bottom:0.07cm;} .List2,.List3{margin-bottom:0.08cm;}' if group=='app_C' else '#figure_index ~ .TOCSection {margin-top:0.025cm;margin-bottom:0.015cm;line-height:1.14;}' if group=='front' else '')+'</style></head><body>'+''.join(out)+'</body></html>',encoding='utf-8');return file
  def write(self,only=None,pages={}):
   for group in self.chunks:
    if only and group not in only:continue

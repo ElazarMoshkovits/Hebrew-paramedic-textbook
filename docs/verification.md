@@ -1,53 +1,51 @@
-# Draft 0.02 verification and open professional review requirements
+# Draft 0.03 verification and open professional review requirements
 
-December 22, 2026. Draft 0.02 contains 858,333 words of Hebrew educational material, 11 parts, 62 chapters, 455 numbered sections, nine appendices, 161 chapter illustrations and 30 calibrated synthetic ECG exercise images. The [exact release manifest](draft-0.02-manifest.json) records the independently checked PDF and 211 exact manuscript and illustration files. Final PDF SHA-256 `6c78bf5d92982172cf7f0928bf0c67e425f8ea1ad977f64463e87a29197fd4cd`.
+December 22, 2026. Draft 0.03 is the Israeli ALS educational edition of the Hebrew paramedic textbook. The clinical adaptation uses the [Magen David Adom ALS professional handbook, April 2024](https://www.mdais.org/media/5033/als-2024.pdf), supplied as a 325-page PDF (SHA-256 `174a041e312d027bf641141d86a474b47e91fbb10fc9fe3b0ad7b87ce150a6a1`).
 
-## Educational and medical review
+## Medical and editorial review
 
-All 455 numbered sections, the nine appendices, the 153 baseline chapter illustrations and the 30 ECG exercise images were reviewed. Explanations and editorial precision were improved in 39 numbered sections across 38 chapters and all nine appendices. Four existing illustration panels were revised and eight were added. The revision contains 5,075 additional words after bibliography corrections.
+All 62 chapters and 455 numbered sections were reviewed for local relevance. The independent educational source review covered 308 localized section revisions, all nine appendices, and 19 new Israeli clinical case explanations. Bilingual clinical terms, condition-specific local treatment, clinical authorization, consultation and documentation, local equipment, destination selection and scope are identified throughout. Independent nonauthor review examined added medical content against the supplied manual, including visual flowcharts and authorization symbols. Clinical and editorial findings were corrected and exact revised texts reviewed before integration. All 161 original chapter illustrations were reviewed; two original teaching illustrations were added and one original triage illustration replaced. Relevant captions were corrected. The 30 ECG exercise images retain their physical grid calibration and separate educational interpretation.
 
-Separate nonauthor reviewers checked the precise revised chapter and appendix passages against authoritative references, checked numerical examples, and accepted the exact manuscript and illustration hashes. Medical terminology and learning objectives were reconciled with the full reader. The clinical review builds on draft 0.01's previously verified content, with targeted rereading of relevant surrounding text and references. The [verified change register](draft-0.02-changes.tsv) records accepted changes and evidence. The revised source registry includes specific source locators and access status.
+The [verified change register](draft-0.03-changes.tsv) identifies source-backed changes and exact revision hashes. The [reference registry](references.md) records the source edition, source access and earlier international references. Medication education retains non-MDA examples as identified international comparisons and adds nine local medication cards. The local clinical statements have dated page-specific citations.
 
-The full GOLD 2027 report (v1.1) and WHO September 2026 malaria guideline were newly available for complete-source inspection. Appropriate source-specific oxygen, ventilatory and fluid-management clarifications are included. Access limitations for two other newly released guidelines remain documented below.
+## Curriculum and source coverage
 
-## Curriculum review
-
-All 1,062 baseline requirement identifiers and all 24 additional MUCC requirements were independently reconciled against the actual reader. Three source/reader-locator fields were refined, and the relevance of all 39 changed sections and 12 changed/new illustrations was checked against existing requirements. All 62 chapters, 455 numbered section headings and 421 learning objectives are represented in Appendix H. The matrix preserves supervised competency, local authorization, legal applicability and institutional validation statuses. See the [curriculum audit](draft-0.02-curriculum-review.md), [baseline crosswalk](curriculum-traceability.tsv), [MUCC crosswalk](mucc-traceability.tsv) and [change-specific mappings](draft-0.02-curriculum-changes.tsv).
+The [curriculum audit](draft-0.03-curriculum-review.md) reconciles all 1,062 baseline requirements, the 24 additional MUCC criteria, 62 chapters, 455 sections and 421 indexed learning objectives. The original curriculum records and supervised competency statuses remain intact. The [MDA ALS traceability matrix](mda-als-2024-traceability.tsv) maps 130 topics: 128 have available instructional content and source-linked reader coverage, spanning 303 instructional pages. PDF pp321–322 lack usable instructional content for the two listed equipment topics.
 
 ## PDF checks
 
-The final export underwent independent global structure, source-citation, illustration, visual editorial and numerical verification. The first export was inspected and revised to consolidate two repeated references, remove repeated caption section locators while retaining clickable destinations, and keep consecutive headings with their landscape tables. The corrected edition was re-exported and independently checked again.
+The final PDF is undergoing independent export verification. Results of the completed exact-artifact audit will be recorded here before publication.
 
-| Check | Result |
-|---|---:|
-| Physical pages | 1,577 |
-| Manuscript text reconciliation | 71 chapter/appendix regions; zero detected alphanumeric or critical-symbol deficits |
-| Named destinations | 961/961 |
-| Outline entries | 800/800 |
-| Printed contents/figure-index references | 728/728 |
-| Internal navigation links excluding footers | 7,128/7,128 |
-| External link annotations | 4,713/4,713 |
-| Clickable numbered footers | 1,576/1,576 |
-| Illustration pixel checks | 191/191 |
-| ECG physical grid calibration | 30/30 |
-| Artwork source/license pairs | 64/64 |
-| Source-citation occurrences | 3,143/3,143 |
-| Whole-book technical numerical patterns | 7,042 expected; 7,028 literal extracted matches and 14 physically adjudicated extraction limitations |
-| Prior physical numerical expression groups | 68/68 |
-| Revised source blocks located and visually examined | 99/99 |
-| Revised numerical expression groups | 602/602 (450 automated physical matches, 152 visually adjudicated) |
+## Source discrepancies and issues requiring professional clarification
 
-The 14 expression-extraction limitations correspond exactly to the prior verified edition and were adjudicated against physical glyph order. The final re-export retained 106 of 108 revised-passage rendered bands byte-for-byte; the two revised bibliography bands were inspected anew. All 51 rendered bands covering the 68 previous physical expression groups match the independently examined first draft 0.02 export. The final visual artwork check compared 156 identical figure-page interiors, freshly reviewed nine changed figure-page interiors, confirmed all 191 image placements, and rechecked the changed credit crop against the previous 53 identical credit crops. No material unresolved medical expression, image clipping, lost text or broken internal navigation was identified in the final export. The final visual auditor rechecked all 99 source blocks across 119 target pages, using 67 freshly inspected pages and 84 pixel-identical previously examined page interiors, with overlap between those sets. Across 82 PDF regions, 71 retained identical body-character multisets and all 11 planned changes reconciled exactly. Valid sparse chapter-end bibliography and exercise pages follow the consistent chapter-pagination scheme.
+The following differences in the 2024 publication, and between the publication and the international educational material, are explicitly identified in the reader. The required action is to confirm the applicable current local clinical instruction through qualified medical oversight.
 
-The prior draft and its [verification summary](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.01/docs/verification.md) remain available by release tag. Original project content is CC BY-SA 4.0. See the [artwork catalog and source-license records](../assets/illustrations/catalog.json) and [illustration attribution](../assets/illustrations/ATTRIBUTION.md).
+| Issue | Source pages | Reader context |
+|---|---|---|
+| Pediatric post-arrest EtCO₂ target differs between the flowchart (35–45 mmHg) and explanatory text (35–40 mmHg). | [39–40](https://www.mdais.org/media/5033/als-2024.pdf#page=39) | Chapter 33, Chapter 53, Appendix B |
+| Double sequential external defibrillation timing is printed with an unusual millisecond value. Confirm device compatibility and actual procedure. | [31](https://www.mdais.org/media/5033/als-2024.pdf#page=31) | Chapter 33; the timing ambiguity is not used as an operational instruction |
+| Adult endotracheal epinephrine dilution differs between the arrest diagrams and drug card. | [30](https://www.mdais.org/media/5033/als-2024.pdf#page=30), [32](https://www.mdais.org/media/5033/als-2024.pdf#page=32), [281](https://www.mdais.org/media/5033/als-2024.pdf#page=281) | Chapter 33 and Appendix E |
+| Pediatric amiodarone repeat timing and infusion duration need reconciliation. The pediatric algorithm uses broader WPW and known iodine-sensitivity wording than the adult rhythm guidance; applicability and allergy terminology require confirmation. | [103–106](https://www.mdais.org/media/5033/als-2024.pdf#page=103) | Chapters 29, 53 and Appendix E |
+| Pediatric bradycardia epinephrine endotracheal dose and drug card IV/IO maximum are route-specific, and require verification when interpreting the limits. | [107](https://www.mdais.org/media/5033/als-2024.pdf#page=107), [282](https://www.mdais.org/media/5033/als-2024.pdf#page=282) | Chapters 29, 33, 53 and Appendix E |
+| Pediatric dextrose concentration and recheck timing vary by clinical pathway (arrest, seizure, altered consciousness); neonatal cycle and age context require confirmation. | [37–42](https://www.mdais.org/media/5033/als-2024.pdf#page=37), [109–111](https://www.mdais.org/media/5033/als-2024.pdf#page=109), [296](https://www.mdais.org/media/5033/als-2024.pdf#page=296) | Chapters 33–35, 52–53 and Appendix E |
+| Pediatric severe-asthma threshold for a 20 kg patient has boundary ambiguity in the MDA algorithm. | [100](https://www.mdais.org/media/5033/als-2024.pdf#page=100) | Chapter 27 |
+| Pediatric tachycardia age bands overlap at stated cutoff ages. | [103](https://www.mdais.org/media/5033/als-2024.pdf#page=103) | Chapter 29 |
+| Pediatric freeze-dried plasma (FDP) volume and repeat wording differ in the trauma and procedure sections; the product mixing medium needs verification against the approved product and instructions. | [119–120](https://www.mdais.org/media/5033/als-2024.pdf#page=119), [268–269](https://www.mdais.org/media/5033/als-2024.pdf#page=268) | Chapters 22, 38, 45, 53 and Appendix E / clinical preparation context |
+| Calcium gluconate administration time for crush-related hyperkalemia differs between the crush protocol and medication card. | [126](https://www.mdais.org/media/5033/als-2024.pdf#page=126), [317](https://www.mdais.org/media/5033/als-2024.pdf#page=317) | Chapters 35, 43, 50 and Appendix E |
+| Chemical burn irrigation exception uses terminology that requires product-specific hazard confirmation. | [133](https://www.mdais.org/media/5033/als-2024.pdf#page=133) | Chapter 50 |
+| Pain documentation quality indicator uses different GCS eligibility boundaries in the overview and detailed criteria. | [230](https://www.mdais.org/media/5033/als-2024.pdf#page=230), [234](https://www.mdais.org/media/5033/als-2024.pdf#page=234) | Chapters 1, 5 and 18; assessment documentation |
+| Percutaneous occupational exposure wound-care instructions differ from WHO/ILO HealthWISE wording. Immediate assessment and urgent reporting are emphasized, and current occupational health instructions require confirmation. | [198](https://www.mdais.org/media/5033/als-2024.pdf#page=198) | Chapter 2 |
+| Israeli emergency bandage and electric suction topics are listed but lack usable source lesson content. | [319](https://www.mdais.org/media/5033/als-2024.pdf#page=319), [321–322](https://www.mdais.org/media/5033/als-2024.pdf#page=321) | Existing educational skills, Chapter 25 and trauma hemorrhage care; current exact device-specific procedure verification pending |
 
 ## Remaining professional review requirements
 
-The draft is for education. Qualified external validation is pending before use as a clinical training authority, operational protocol or accredited professional publication.
+The draft is an educational source reconciliation and internal medical/editorial review. Qualified external validation is pending before use as a clinical training authority, operational protocol or accredited professional publication.
 
-- Medical director, qualified specialty clinician and clinical pharmacist review of all therapeutic regimens, pediatric and pregnancy doses, contraindications, device procedures, ECG interpretations, references and alternative management pathways.
-- Qualified paramedic educator review of explanations, learning objectives, case rationales and assessment exercises.
-- Applicable jurisdictional scope, legal requirements and approved local clinical protocols, including device permissions, medication formularies, consent/refusal, reporting, privacy and destination decisions.
-- Supervised clinical and field experience, hands-on practical competence, and institutional approval/accreditation. Written teaching and checklists describe requirements; actual performance and authorization must be established by qualified programs.
-- Full-text review of the November 2026 ISPAD pediatric hypoglycemia update and December 2026 NASEMSO prehospital transfusion guideline. The publisher requires a subscription for the ISPAD article body, and the official NASEMSO direct download returned HTTP 403. Current summaries and prior verified guidance are cited with the corresponding access limitations. See the [reference registry](references.md#newly-released-guideline-access).
-- Continued qualified Hebrew medical editorial review and clinical review of explanatory artwork. Changes to accepted text, references, examples, algorithms, equations or artwork require renewed review of affected passages.
+- MDA medical director and specialty clinicians, with a qualified clinical pharmacist, should confirm current local updates, dose/route/concentration/interval/maximum, age and weight thresholds, contraindications, consultation requirements, local device use, transport pathways, medication stock and the source ambiguities above.
+- A qualified Israeli paramedic educator should validate clinical and skill-station teaching, Hebrew and bilingual terminology, cases, questions, answers and the application of local versus international sources.
+- Applicable Israeli law, consent/refusal, patient privacy and reporting, team-level scope, local authorization, jurisdictional transfer and other institution-specific legal provisions require current qualified validation.
+- Supervised clinical and field experience, performance of hands-on practical skills, institutional approval and accreditation must be established through qualified programs.
+- Full-text review of the November 2026 ISPAD pediatric hypoglycemia update and December 2026 NASEMSO prehospital transfusion guideline remains pending as documented in [international source access](references.md#newly-released-guideline-access). The cited local source edition was available in full except the two device lesson pages noted above.
+- Material changes to accepted medical text, dose examples, algorithms, references and artwork require renewed nonauthor review. All artwork/third-party credits and source links are maintained in the [catalog](../assets/illustrations/catalog.json) and [attribution file](../assets/illustrations/ATTRIBUTION.md).
+
+The earlier [draft 0.02 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.02/docs/verification.md) is preserved by release tag.
