@@ -542,16 +542,16 @@
     {
       "id": "CARD-01B",
       "path": "assets/illustrations/CARD-01B.png",
-      "sha256": "ad3a93e525a62b6bf7c6d99b1e3b4e3c5b194b5a6c680d56c3f39d553dba27d9",
+      "sha256": "f2cd472962840afd1ef4aff3550d0f5ac5f5813bdcf9fbd7e5c911af376b694d",
       "license": "CC BY-SA 4.0",
       "source_records": [],
       "chapter": 10,
       "section": "10.1",
-      "title_he": "שכבות דופן הלב ומחזור מכני",
-      "title_en": "Heart wall layers and cardiac cycle",
-      "caption_he": "חתך מושגי של שכבות דופן הלב מן החלל החוצה: אנדוקרד, מיוקרד ואפיקרד. בדיאסטולה חדרי הלב מתמלאים ובסיסטולה החדרים מתכווצים ופולטים. כיווני זרימה תלויים במפלי לחץ ובמצב המסתמים.",
-      "review_action": "retain",
-      "composition": "Original project illustration"
+      "title_he": "שכבות דופן הלב ומחזור חדרי הלב",
+      "title_en": "Heart wall layers and ventricular cycle",
+      "caption_he": "חתך מושגי של דופן הלב לצד ארבעת שלבי מחזור החדר. במילוי מסתמי AV פתוחים והסהרוניים סגורים; בשני השלבים האיזוולומיים כל המסתמים סגורים והנפח קבוע; בפליטה מסתמי AV סגורים והסהרוניים פתוחים. הפרשי הלחצים מניעים את פתיחת המסתמים וסגירתם. סגירת מסתמי AV קשורה לקול S1 וסגירת הסהרוניים לקול S2. ראו סעיף 10.2 והמקור הפיזיולוגי OpenStax, Anatomy and Physiology 2e, §19.3.",
+      "review_action": "replace",
+      "composition": "Original project diagram; independent depiction of the wall and four phases, valve states, pressure-volume trends and S1/S2. Factual source: OpenStax, Anatomy and Physiology 2e, §19.3, https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle. No external visual artwork reused. CC BY-SA 4.0."
     },
     {
       "id": "CARD-02",
@@ -2977,6 +2977,64 @@
       "caption_he": "דוגמה לשימוש עצמי או בהדרכה. רישום פערים, בחירת תיקון ותרגול חוזר אינם תחזית מעבר בבחינת הסמכה רשמית.",
       "review_action": "retain",
       "composition": "Original project illustration"
+    },
+    {
+      "id": "SHOCK-MECH-01",
+      "path": "assets/illustrations/SHOCK-MECH-01.png",
+      "sha256": "b3f9037f7ef68483a1f1632f3703a65dd7c204d8425eef9f6c17a57c1c2f9ca3",
+      "license": "CC BY-SA 4.0",
+      "source_records": [],
+      "chapter": 32,
+      "section": "32.3",
+      "title_he": "ארבעה מנגנונים של הלם",
+      "title_en": "Four mechanisms of shock",
+      "caption_he": "השוואה מושגית בין הלם תת־נפחי, קרדיוגני, חסימתי וחלוקתי. פגיעה בנפח, במשאבה, בזרימה או בפיזור הדם עשויה להקטין את אספקת החמצן. המנגנונים עשויים להשתלב, והממצאים הקליניים והתגובה לטיפול מנחים את האבחנה והטיפול.",
+      "review_action": "new",
+      "composition": "Original reservoir, pump, obstructed conduit and widened conduit schematic; mechanism-oriented explanatory illustration with no dosing or protocol flow copied. Original project artwork, CC BY-SA 4.0. Factual sources: https://www.mdais.org/media/5033/als-2024.pdf#page=78; https://www.mdais.org/media/5033/als-2024.pdf#page=79",
+      "factual_sources": [
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=78",
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=79"
+      ]
+    },
+    {
+      "id": "CPR-QUALITY-01",
+      "path": "assets/illustrations/CPR-QUALITY-01.png",
+      "sha256": "b7b40f1ebcbd312d7451ce15c17932f86ac897f2d75419e512e880d73fea329d",
+      "license": "CC BY-SA 4.0",
+      "source_records": [],
+      "chapter": 33,
+      "section": "33.2",
+      "title_he": "לחיצות, שחרור וזרימת דם בהחייאה",
+      "title_en": "Compression, recoil and perfusion during CPR",
+      "caption_he": "איור מושגי של דחיסת בית החזה ושחרורו. הלחיצה יוצרת לחץ המאפשר זרימה חלקית, ושחרור מלא מאפשר מילוי מחדש. איכות העיסוי תלויה גם בקצב, עומק, מיקום, צמצום הפסקות והימנעות מהישענות. אין בתרשים מיקום אנטומי לביצוע פעולה.",
+      "review_action": "new",
+      "composition": "Original cross-sectional conceptual teaching diagram, not anatomical placement or waveforms; simplified physiology and CPR quality supported by MDA and AHA. Original project artwork, CC BY-SA 4.0. Factual sources: https://www.mdais.org/media/5033/als-2024.pdf#page=27; https://www.mdais.org/media/5033/als-2024.pdf#page=28; https://www.mdais.org/media/5033/als-2024.pdf#page=35; https://www.mdais.org/media/5033/als-2024.pdf#page=36; https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+      "factual_sources": [
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=27",
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=28",
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=35",
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=36",
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ]
+    },
+    {
+      "id": "HEMO-THERAPY-01",
+      "path": "assets/illustrations/HEMO-THERAPY-01.png",
+      "sha256": "3341334661c87287c1371b7dcd02de327afdb1bfa9ab930e0e7419a795187c5b",
+      "license": "CC BY-SA 4.0",
+      "source_records": [],
+      "chapter": 38,
+      "section": "38.3",
+      "title_he": "המוסטזיס ומטרות פעולה של תרופות",
+      "title_en": "Hemostasis and distinct drug targets",
+      "caption_he": "המוסטזיס ראשוני יוצר פקק טסיות; יצירת פיברין מייצבת אותו; פיברינוליזה מפרקת פיברין. אספירין, הפרין וחומצה טרנקסמית משפיעים על מטרות שונות בתהליך. מטרות אלה אינן הוראות למתן תרופות יחד.",
+      "review_action": "new",
+      "composition": "Original conceptual drawings of platelets, fibrin mesh and fragmenting fibrin; separate medication targets, no dosing and no copied MDA artwork. Original project artwork, CC BY-SA 4.0. Factual sources: https://www.mdais.org/media/5033/als-2024.pdf#page=291; https://www.mdais.org/media/5033/als-2024.pdf#page=299; https://www.mdais.org/media/5033/als-2024.pdf#page=300",
+      "factual_sources": [
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=291",
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=299",
+        "https://www.mdais.org/media/5033/als-2024.pdf#page=300"
+      ]
     }
   ],
   "ecg_atlas": [
