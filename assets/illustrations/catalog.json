@@ -2377,16 +2377,16 @@
     {
       "id": "46-5",
       "path": "assets/illustrations/46-5.png",
-      "sha256": "e3dacc3cb5ca6c8e815750ccab9e77142486eab8950f16b5f66db72bd8026382",
+      "sha256": "209043ae124f2b0f9f7afb338453b35012a4eb6495bcc0e9ff3d196b636ec103",
       "license": "CC BY-SA 4.0",
       "source_records": [],
       "chapter": 46,
       "section": "46.7",
-      "title_he": "נקודות ציון בבית החזה וסיכוני חדירה",
-      "title_en": "Chest landmarks and penetration risks",
-      "caption_he": "הבדלים אנטומיים בין מודלים; ציוני דרך לצורך הכרה בלבד. הדגמת חבילה בין־צלעית ומבנים סמוכים ללא אתר ניקור, אורך מחט אחיד או הוראת ביצוע. אתרים, ערכה וקוטר צנתר להליך בישראל לפי מיומנות מד״א ALS 2024 עמ׳ 260, ראו סעיף 46.7. התרשים מלמד סיכונים אנטומיים בלבד.",
-      "review_action": "retain",
-      "composition": "Original project illustration"
+      "title_he": "ציוני דרך אנטומיים בבית החזה",
+      "title_en": "Chest wall landmarks and intercostal spaces",
+      "caption_he": "זיהוי סכמטי של מרווח בין־צלעי שני בקו אמצע עצם הבריח, ומרווחים 4–5 בקו בית השחי הקדמי כפי שנקבעו במיומנות מד״א ALS 2024 (עמ׳ 260). כלי הדם והעצב סמוכים לשפת הצלע. התרשים אינו מגדיר עומק או אורך מחט; התערבות מחייבת זיהוי אנטומי מעשי, התאמת התקן, התוויה והכשרה, ראו סעיף 46.7. מקור עובדתי: אוגדן מד״א ALS 2024, עמ׳ 260.",
+      "review_action": "replace",
+      "composition": "Original project educational anatomical diagram; factual source MDA ALS 2024 p.260; no reproduced source artwork"
     },
     {
       "id": "47-1",
