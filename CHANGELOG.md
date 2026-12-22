@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.04 — 2026-12-22
+
+Independent clinical, educational, curriculum and visual refinement of the Israeli ALS edition.
+
+- Review all 62 chapters, 455 numbered sections, nine appendices, 87 drug cards, 163 existing chapter illustrations and 30 retained synthetic ECG exercises. Revise 63 numbered sections in 38 chapters and 18 medication cards.
+- Clarify pediatric bradycardia CPR sequencing, oxygen and ventilation targets, dextrose pathway distinctions, calcium gluconate source discrepancies (indications, contraindications and administration timing), tourniquet conversion, neonatal response and transport decisions. Resolve independent medical and editorial findings before accepting revised files.
+- Add original diagrams for shock, chest-compression physiology and hemostasis medication targets. Redesign cardiac-cycle and local chest wall landmark graphics. Preserve third-party credits, catalog identity and all ECG exercises.
+- Reconcile 1,062 baseline curriculum requirements, 24 MUCC criteria, 421 learning objectives and the 130-topic MDA traceability matrix. Maintain the two unavailable MDA source lessons and qualified-review requirements explicitly.
+- Extend the bilingual glossary and index, clinical templates, competency exercises, pediatric reference table and ECG and drug calculation explanations.
+- Add 6,909 words relative to draft 0.03. Resolve three clinical numerical-association findings and two appendix locator findings in the physical RTL export; verify the corrected 1,666-page illustrated PDF.
+
+See the [verified change register](docs/draft-0.04-changes.tsv), [review coverage](docs/draft-0.04-review-coverage.tsv), [curriculum audit](docs/draft-0.04-curriculum-review.md), and [verification and professional review requirements](docs/verification.md).
+
 ## 0.03 — 2026-12-22
 
 Israeli ALS educational edition based on the April 2024 Magen David Adom professional handbook.

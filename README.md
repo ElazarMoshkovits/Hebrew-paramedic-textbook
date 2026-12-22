@@ -1,13 +1,14 @@
 # ספר לימוד לפרמדיקים | Hebrew Paramedic Textbook
 
-**Draft 0.03 — Israeli ALS educational edition — December 22, 2026**
+**Draft 0.04 — Israeli ALS educational edition — December 22, 2026**
 
-An open educational textbook in Hebrew for paramedic students, with U.S. national EMS education standards retained as the academic curriculum and an Israeli clinical application based on the April 2024 [Magen David Adom ALS professional handbook](https://www.mdais.org/media/5033/als-2024.pdf). Draft 0.03 reviews all 62 chapters and 455 numbered sections for local applicability, adapts 308 numbered sections and updates all nine appendices, with bilingual medical terminology, 163 chapter illustrations and 30 synthetic calibrated ECG exercises. International educational guidance is identified by its own source and date; Israeli protocol facts and authorizations are specifically identified as MDA April 2024.
+An open educational textbook in Hebrew for paramedic students, with U.S. national EMS education standards retained as the academic curriculum and an Israeli clinical application based on the April 2024 [Magen David Adom ALS professional handbook](https://www.mdais.org/media/5033/als-2024.pdf). Draft 0.04 continues the independently reviewed Israeli ALS edition, reviewing all 62 chapters, 455 numbered sections, nine appendices, 87 medication cards and the complete illustration inventory. It improves explanations, clinical scenarios, source-specific medication and procedure context, bilingual medical terminology and artwork, with 166 chapter illustrations and 30 synthetic calibrated ECG exercises. International educational guidance is identified by its own source and date; Israeli protocol facts and authorizations are specifically identified as MDA April 2024.
 
 ## Read and download
 
-- [Download the illustrated Israeli ALS edition (draft 0.03)](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.03/Paramedic_Textbook_HE_Draft_0.03_Israeli_ALS.pdf)
-- [Release notes and verification information](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/tag/v0.03)
+- [Download the illustrated Israeli ALS edition (draft 0.04)](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.04/Paramedic_Textbook_HE_Draft_0.04_Israeli_ALS.pdf)
+- [Release notes and verification information](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/tag/v0.04)
+- [Previous draft 0.03 PDF](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.03/Paramedic_Textbook_HE_Draft_0.03_Israeli_ALS.pdf)
 - [Previous draft 0.02 PDF](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.02/Paramedic_Textbook_HE_Draft_0.02.pdf)
 - [Previous draft 0.01 PDF](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.01/Paramedic_Textbook_HE_Refined_Explanations.pdf)
 - [Hebrew table of contents](supporting/Table_of_Contents_HE.md)
@@ -30,7 +31,7 @@ The approved PDF is distributed as a release asset so future PDF editions can be
 
 ## Curriculum and verification
 
-The [curriculum traceability matrix](docs/curriculum-traceability.tsv) maps 1,062 baseline education, scope, institutional and historical requirement identities to the reader; [24 supplemental MUCC criteria](docs/mucc-traceability.tsv) are tracked separately. See the [reference registry](docs/references.md), [verification summary and professional review requirements](docs/verification.md), and [exact draft manifest](docs/draft-0.03-manifest.json). The [draft 0.03 change register](docs/draft-0.03-changes.tsv) records verified source changes, evidence and revision hashes. The [Israeli ALS protocol traceability matrix](docs/mda-als-2024-traceability.tsv) maps 130 source topics to reader sections, including two source topics lacking instructional content in the supplied PDF. See the [independent curriculum and local source audit](docs/draft-0.03-curriculum-review.md).
+The [curriculum traceability matrix](docs/curriculum-traceability.tsv) maps 1,062 baseline education, scope, institutional and historical requirement identities to the reader; [24 supplemental MUCC criteria](docs/mucc-traceability.tsv) are tracked separately. See the [reference registry](docs/references.md), [verification summary and professional review requirements](docs/verification.md), and [exact draft manifest](docs/draft-0.04-manifest.json). The [draft 0.04 change register](docs/draft-0.04-changes.tsv) records verified source changes, evidence and revision hashes. The [section, medication and illustration review coverage](docs/draft-0.04-review-coverage.tsv) provides dispositions linked to exact inputs. The [Israeli ALS protocol traceability matrix](docs/mda-als-2024-traceability.tsv) maps 130 source topics to reader sections, including two source topics lacking instructional content in the supplied PDF. See the [independent curriculum and local source audit](docs/draft-0.04-curriculum-review.md).
 
 ## Contributing and building
 
