@@ -179,7 +179,7 @@
 | ורידון | Venule | — | — | 10 |
 | ושט | Esophagus | — | — | 12 |
 | זיהום דרכי שתן | Urinary tract infection | UTI | — | 37/40 |
-| זילוח | Perfusion | — | פרפוזיה | 6–11 |
+| זילוח | Perfusion | — | פרפוזיה | 6–11/18.7/32.1 |
 | זמינות ביולוגית | Bioavailability | — | — | 20 |
 | זמן מחצית חיים | Half-life | — | — | 20 |
 | זמן מילוי קפילרי | Capillary refill time | CRT | מילוי נימי | 17/53 |
@@ -397,6 +397,7 @@
 | פעפוע | Diffusion | — | דיפוזיה | 7–8 |
 | פציעה פתוחה של גלגל העין | Open globe injury | — | פגיעה פתוחה בגלגל העין | 43/47/50 |
 | פקעית כליה | Glomerulus | — | גלומרולוס | 12 |
+| פקקת | Thrombosis | — | היווצרות קריש בכלי דם או בחלל הלב | 10/31.4 |
 | פריקה | Dislocation | — | — | 49 |
 | פרכוס | Seizure | — | — | 34 |
 | פרמדיק | Paramedic | — | — | 1 |
@@ -431,7 +432,7 @@
 | קרום התא | Cell membrane | — | ממברנה | 7 |
 | קרומי המוח | Meninges | — | — | 9 |
 | קרופ | Croup | — | דלקת נתיב עליון אופיינית בילדים | 27/53 |
-| קריש דם | Thrombus | — | תרומבוס | 10 |
+| קריש דם | Thrombus | — | תרומבוס בכלי דם או בלב | 10/31.4 |
 | קרישה תוך־כלית מפושטת | Disseminated intravascular coagulation | DIC | — | 38/56 |
 | קרנית | Cornea | — | — | 13/50 |
 | רגישות | Sensitivity | — | — | 5.2 |
@@ -490,7 +491,7 @@
 | תמס שריר | Rhabdomyolysis | — | רבדומיוליזיס | 13/37/49 |
 | תנגודת כלי דם ריאתיים | Pulmonary vascular resistance | PVR | — | 11 |
 | תנגודת כלי הדם המערכתית | Systemic vascular resistance | SVR | ההתנגדות לזרימת דם במחזור המערכתי | 6–11 |
-| תסחיף | Embolus | — | אמבולוס | 10/31 |
+| תסחיף | Embolus | — | אמבולוס | 10/27.4/31.4 |
 | תסחיף גז עורקי | Arterial gas embolism | AGE | — | 50 |
 | תסחיף מי שפיר | Amniotic fluid embolism | AFE | — | 56 |
 | תסחיף ריאתי | Pulmonary embolism | PE | — | 27/31/32 |
@@ -519,6 +520,7 @@
 - אוטם שריר הלב מבטא פגיעה חריפה בשריר הלב עם עדות לאיסכמיה; דום לב הוא הפסקת מחזור יעיל. אוטם עלול להוביל לדום לב, אך אלה מצבים שונים.
 - חיבור באק״ג הוא כיוון או הפרש פוטנציאלים שנמדדים; אלקטרודה היא מרכיב פיזי על הגוף.
 - לחץ דופק (Pulse Pressure — PP) הוא ההפרש בין הלחץ הסיסטולי לדיאסטולי. לחץ עורקי ממוצע (Mean Arterial Pressure — MAP) מתאר את הלחץ הממוצע לאורך מחזור הלב. תפוקת הלב (Cardiac Output — CO) היא נפח הדם שהלב מזרים ביחידת זמן. אלה מדדים שונים, ולכן לחץ דם שנשמר אינו לבדו הוכחה לתפוקת לב ולזילוח רקמות מספקים. ראו פרק 10 ונספח ג. 
+- פקקת (Thrombosis) היא היווצרות קריש בתוך כלי דם או בחלל הלב; הקריש שנוצר נקרא תרומבוס (Thrombus). תסחיף (Embolus) הוא חומר שנישא בזרם הדם, לדוגמה חלק מקריש שהתנתק, ולעיתים גם בועת גז. חסימה עקב תסחיף נקראת Embolism. קריש בווריד עמוק עלול בחלקו להתנתק ולהגיע דרך הלב הימני לעורקי הריאה. פקקת ותסחיף קשורים זה לזה, אך מיקום היווצרות הקריש ומיקום החסימה אינם בהכרח זהים. ראו 31.4 ו־27.4.
 - ראשי התיבות CO משמשים לתפוקת לב או לפחמן חד־חמצני בהקשרים שונים; PR הוא מרווח באק״ג או דרך מתן רקטלית. VT מציין טכיקרדיה חדרית או נפח נשימה; RR קצב נשימה או יחס סיכונים במחקר; PPV הנשמה בלחץ חיובי או ערך מנבא חיובי; CP שיתוק מוחין או פרמדיק בקהילה. SpO₂ הוא אומדן ריווי היקפי באמצעות אוקסימטר, SaO₂ ריווי עורקי. PEA הוא פעילות חשמלית ללא דופק.
 
-מקורות המינוח וההסברים: טקסט הפרקים ומקורותיהם, [OpenStax Anatomy and Physiology 2e, §20.2 — Blood Flow, Blood Pressure, and Resistance](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance), [OpenStax §19.4 — Cardiac Physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology), [ESICM Guidelines on Circulatory Shock and Hemodynamic Monitoring 2025, definition](https://doi.org/10.1007/s00134-025-08137-z), [OpenStax §18.5 — Hemostasis](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis), [American Thoracic Society, Interpretation of ABGs](https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs), [AHA Adult ALS 2025](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support), [משרד הבריאות — טיפול נמרץ לב](https://www.gov.il/he/departments/topics/the_intensive_care_unit/govil-landing-page), [שבץ מוחי](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/stroke/), [תזונה וסוכרת בגיל המבוגר](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/), [רעלת היריון](https://me.health.gov.il/parenting/family-planning/healthy-pregnancy/risks-complications/preeclampsia/), [מיון יולדות](https://me.health.gov.il/parenting/family-planning/pregnancy-monitoring/obstetric-er/). עדכון אחרון דצמבר 2026. 
+מקורות המינוח וההסברים: טקסט הפרקים ומקורותיהם, [OpenStax Anatomy and Physiology 2e, §20.2 — Blood Flow, Blood Pressure, and Resistance](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance), [OpenStax §19.4 — Cardiac Physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology), [ESICM Guidelines on Circulatory Shock and Hemodynamic Monitoring 2025, definition](https://doi.org/10.1007/s00134-025-08137-z), [OpenStax §18.5 — Hemostasis](https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis), [American Thoracic Society, Interpretation of ABGs](https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs), [AHA Adult ALS 2025](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support), [משרד הבריאות — טיפול נמרץ לב](https://www.gov.il/he/departments/topics/the_intensive_care_unit/govil-landing-page), [שבץ מוחי](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/stroke/), [תזונה וסוכרת בגיל המבוגר](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/), [רעלת היריון](https://me.health.gov.il/parenting/family-planning/healthy-pregnancy/risks-complications/preeclampsia/), [מיון יולדות](https://me.health.gov.il/parenting/family-planning/pregnancy-monitoring/obstetric-er/). [NCI/NCBI MedGen, Thrombosis](https://www.ncbi.nlm.nih.gov/medgen/21160), [NIH/NHLBI, Pulmonary Embolism](https://www.nhlbi.nih.gov/health/pulmonary-embolism). עדכון אחרון דצמבר 2026. 

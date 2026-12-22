@@ -91,9 +91,11 @@ D10W בקצב 3.3 mL/kg/h: GIR=100×3.3/60=5.5 mg/kg/min. ביילוד 3 kg, ק�
 | VA=(VT−VD)×RR | (500−150)×12=4,200 mL/min בהנחת VD קבוע |
 | DO₂=CO×CaO₂×10 | 5L/min×20mL/dL×10 dL/L = 1,000 mL O₂/min |
 
+**מדוע אוורור לדקה ואוורור נאדיתי שונים.** חשבו שני דפוסי נשימה בתרגיל תיאורטי, כאשר נפח החלל המת קבוע ושווה ל־150 mL. בדפוס א נפח נשימה 500 mL וקצב 12/min, ובדפוס ב נפח נשימה 250 mL וקצב 24/min. בשניהם אוורור הדקה הוא 6 L/min. אולם בדפוס א האוורור הנאדיתי הוא 4.2 L/min ובדפוס ב הוא 2.4 L/min. בכל נשימה חלק מן הנפח ממלא מחדש את החלל המת, ולכן נשימות רדודות ומהירות יכולות לספק פחות אוויר לחילופי גזים גם כאשר אוורור הדקה זהה. החישוב מניח חלל מת קבוע; במטופל אמיתי הוא עשוי להשתנות. אלה ערכי תרגול, ולא יעדי הנשמה. ראו פרק 11.
+
 תכולת חמצן בדם עורקי (Arterial Oxygen Content — CaO₂), בקירוב:
 CaO₂=1.34×Hb(g/dL)×SaO₂ כשבר +0.003×PaO₂(mmHg).
-דוגמה Hb=12, SaO₂=0.95, PaO₂=80: החלק הקשור להמוגלובין 15.276 mL/dL, מומס 0.24, סך≈15.52 mL/dL. אם CO=4 L/min אז DO₂≈621 mL O₂/min. ריווי חמצן תקין יחסית יכול ללוות אספקת חמצן מופחתת בגלל Hb או CO. כאשר מופיעות יחידות שונות חייבים להמיר באופן עקיב. חישוב זה גס, מאזן החמצן הרקמתי בפועל כולל צריכה, מיצוי וזילוח אזורי.
+דוגמה Hb=12, SaO₂=0.95, PaO₂=80: החלק הקשור להמוגלובין 15.276 mL/dL, מומס 0.24, סך≈15.52 mL/dL. אם CO=4 L/min אז DO₂≈621 mL O₂/min. ריווי חמצן תקין יחסית יכול ללוות אספקת חמצן מופחתת בגלל Hb או CO. כאשר ריווי מוצג באחוזים, ממירים אותו לשבר לפני הצבה בנוסחה: ריווי של 95% הוא 0.95. הצבת 95 במקום 0.95 מגדילה את האיבר הקשור להמוגלובין פי מאה ואינה תוצאה פיזיולוגית. כאשר מופיעות יחידות שונות חייבים להמיר באופן עקיב. חישוב זה גס, מאזן החמצן הרקמתי בפועל כולל צריכה, מיצוי וזילוח אזורי.
 
 MAP בקירוב מניח משך דיַאסטולה גדול מן הסיסטולה בקצב רגיל. בקצבים קיצוניים, לחץ לא יציב או מדידה בלתי אמינה, אין להמיר באופן עיוור. SI הוא סמן בהקשר ולא הוכחת הלם או הוראה לנוזל. לחץ זילוח מוחי דורש הערכת ICP מוסדית; אין לאמוד אותו בשדה על ידי ניחוש ICP. EF הוא מדד נפחי ולא בהכרח תפוקת לב מספקת.
 
@@ -150,4 +152,4 @@ MAP בקירוב מניח משך דיַאסטולה גדול מן הסיסטול
 11. 3×15×10=450mL/min.
 12. 0.36/√0.36=0.60s (600ms). נוסחה עלולה להטות בקצב מהיר.
 
-מקורות: נוסחאות פיזיולוגיות וחישובי תרופות בפרקים 6, 8, 10–11, 18, 21–23, 28, 45, 50, 52, 60. [OpenStax Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e); [American Burn Association resuscitation guideline 2024](https://pubmed.ncbi.nlm.nih.gov/38051821/); [CPS Neonatal Hypoglycemia](https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose); [AHA ECG standards](https://www.ahajournals.org/doi/pdf/10.1161/circ.104.25.3169#page=3); [ISMP, List of Error-Prone Abbreviations, Symbols, and Dose Designations, 2024](https://www.ismp.org/system/files/resources/2024-04/ISMP_ErrorProneAbbreviation_List.pdf). 
+מקורות: נוסחאות פיזיולוגיות וחישובי תרופות בפרקים 6, 8, 10–11, 18, 21–23, 28, 45, 50, 52, 60. [OpenStax Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e); [OpenStax §22.3 — חלל מת ונפחי נשימה](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing); [American Burn Association resuscitation guideline 2024](https://pubmed.ncbi.nlm.nih.gov/38051821/); [CPS Neonatal Hypoglycemia](https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose); [AHA ECG standards](https://www.ahajournals.org/doi/pdf/10.1161/circ.104.25.3169#page=3); [ISMP, List of Error-Prone Abbreviations, Symbols, and Dose Designations, 2024](https://www.ismp.org/system/files/resources/2024-04/ISMP_ErrorProneAbbreviation_List.pdf). 
