@@ -103,6 +103,8 @@
 
 במקרים אמיתיים קיימים שלבי פיזור, מאגרי רקמה, מטבוליטים וקינטיקה שאינה ליניארית. משך השפעה קלינית אינו בהכרח מחצית החיים, למשל כאשר התרופה מתרחקת במהירות מאתר פעולה או מטבוליט ממשיך לפעול. אין להשתמש בחישוב זה כדי להעריך זמן בטוח לפינוי או לקבוע מנה חוזרת בשטח. כאשר השפעת תרופה טרם התפתחה, מתן מנה נוספת מוקדם מדי עלול לגרום להצטברות השפעה לאחר מכן. בודקים את זמן המתן, הדרך, הריכוז, היעדים והתגובה, ומקפידים על מרווחים ומינון מצטבר מותרים לפי התכשיר והפרוטוקול.
 
+**איך קוראים עקומת ריכוז–זמן (Concentration–Time Curve).** הריכוז המרבי שנמדד לאחר מתן נקרא Cmax, והזמן מן המתן ועד לאותו ריכוז מרבי נקרא Tmax. השטח שמתחת לעקומה (Area Under the Curve — AUC) מתאר חשיפה מערכתית מצטברת לאורך הזמן הנמדד. למשל, שני תכשירים שמכילים אותה כמות חומר פעיל עשויים לייצר שיאי ריכוז שונים אם קצב שחרור החומר והספיגה שונים. גם שיאים דומים אינם מוכיחים שמשך החשיפה והמענה הקליני זהים. באיור PK-01 מודגשת המדידה בריכוז בדם, ולא עוצמת התגובה. שלבי ADME יכולים לחפוף בזמן. תרופה יכולה לעבור מן הדם אל הרקמות, לחזור מהן, לעבור חילוף חומרים ולהתפנות בעוד הספיגה עדיין נמשכת. ההחלטה על מנה חוזרת מחייבת הערכת תגובה ובדיקת ההוראה הספציפית, ולא ניחוש שיא ההשפעה על פי צורת הגרף המדומה. [FDA, BA Guidance, §III.A.9, עמ׳ 9]
+
 ### 20.3 פרמקודינמיקה — קולטנים, אגוניסטים, אנטגוניסטים ויחס מנה–תגובה
 
 פרמקודינמיקה (Pharmacodynamics — PD) עוסקת בהשפעת התרופה על הגוף ובקשר בין ריכוזה באתר הפעולה לבין התגובה. הכרת מנגנון הפעולה (Mechanism of Action) מאפשרת לחזות תוצאות רצויות ותוצאות מזיקות אפשריות, למשל כאשר תרופה משפיעה על קולטנים באיברים שונים. תרופות עשויות להיקשר לקולטנים, לשנות פעילות אנזים או תעלת יונים, לשנות מעבר חומרים או להגיב כימית באופן ישיר.
@@ -374,6 +376,8 @@
 
 #### מקורות
 
+- FDA, [Bioavailability Studies Submitted in NDAs or INDs – General Considerations, April 2022](https://www.fda.gov/files/guidance%20documents/published/BA-guidance.pdf#page=12), §III.A.9, עמ׳ 9, מדדי Cmax, Tmax ו־AUC; [Exposure-Response Relationships, April 2003](https://www.fda.gov/media/71277/download#page=17), מדדי חשיפה וקשרם לתגובה.
+
 - NHTSA, National EMS Education Standards (2021, amended February 24, 2025), עמ׳ 33, [עקרונות הפרמקולוגיה](https://www.ems.gov/assets/EMS_Education_Standards_2021_Updated2_24_25forEO.pdf); NHTSA, Paramedic Instructional Guidelines (2009), עמ׳ 78–84, [מקור פדרלי](https://www.ems.gov/assets/Paramedic_Instructional_Guidelines.pdf), [עותק ממשלתי](https://emsa.ca.gov/wp-content/uploads/sites/71/2019/04/National-EMS-Education-Standards-811-077E-01-2009.pdf), והנחיות היסטוריות בירושה [EMT עמ׳ 42–43](https://www.ems.gov/assets/EMT_Instructional_Guidelines.pdf), [AEMT עמ׳ 25–29](https://www.ems.gov/assets/ADV_EMT_Instructional_Guidelines.pdf), [EMR עמ׳ 27](https://www.ems.gov/assets/EMR_Instructional_Guidelines.pdf).
 - OpenStax, Pharmacology for Nurses (2024), [§1.3 Drug Classifications and Prototypes](https://openstax.org/books/pharmacology/pages/1-3-drug-classifications-and-prototypes), [§2.1 Drug Administration and the Nursing Process](https://openstax.org/books/pharmacology/pages/2-1-drug-administration-and-the-nursing-process), [§2.2 Pharmacokinetics and Pharmacodynamics](https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics), [§2.3 Drug Administration Routes, Preparation, and Administration](https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration), ספר לימוד מדעי.
 - FDA, [Generic Drugs Questions & Answers](https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers), [Approved Drug Labeling Resources](https://www.fda.gov/drugs/laws-acts-and-rules/fdas-labeling-resources-human-prescription-drugs), [Drugs@FDA](https://www.fda.gov/drugs/drug-approvals-and-databases/about-drugsfda); NLM, [DailyMed About](https://www.dailymed.nlm.nih.gov/dailymed/about-dailymed.cfm). USP, [USP–NF reference standards](https://doi.usp.org/USPNF/USPNF_M98740_05_01.html), נבדקו בדצמבר 2026.
@@ -480,6 +484,8 @@
 5. בדיקה הפוכה: 72 mL/h × 100 mcg/mL / 60 min/h / 60 kg = 2 mcg/kg/min.
 
 היחידות מראות היכן עלולה להתרחש טעות. אם נשכחה המכפלה ב־60, המכשיר עלול להעביר רק חלק קטן מן המנה. אם נשכחה ההמרה מ־mg ל־mcg, התוצאה עלולה להיות שגויה פי 1,000. במקרה אמיתי יש לוודא גם שהקצב שנקבע בתחום המותר, שהנפח במכל מספיק לזמן הצפוי, שהתרופה מתאימה למערכת העירוי ושהמכשיר מוגדר לריכוז הנכון.
+
+**תרגול: קצב נפחי זהה בשני ריכוזים.** משאבה מעבירה בתרגיל מדומה 12 mL/h, והמכל הראשון מכיל 2 mg/mL. קצב מנת החומר המחושב הוא 24 mg/h. אם מחליפים את המכל במכל אחר שמכיל 4 mg/mL ללא שינוי בקצב הנפחי, קצב המנה הופך ל־48 mg/h. המסך עדיין מציג 12 mL/h, אך כמות החומר המועברת בשעה הוכפלה. אם תוכנת מחשוב במשאבה משתמשת בריכוז הישן, היא עלולה להציג גם קצב מנה שגוי. לכן בהחלפת מכל, משאבה או צוות מעביר משווים את התווית בפועל, הריכוז, ההוראה, היחידות, הקצב והגדרת ספריית התרופות באופן עצמאי לפי נוהל השירות. השוואה של קצב נפחי בלבד אינה בודקת את קצב מנת התרופה. המספרים בדוגמה הם לתרגול חשבון בלבד וללא התוויה או תכשיר קליני.
 
 בערכת עירוי בכוח הכבידה (Gravity Infusion) גורם הטיפות (Drop Factor) של ערכת העירוי מצוין על ידי היצרן בטיפות למיליליטר (gtt/mL). אם ההוראה ההיפותטית היא 120 mL/h והערכה המסומנת היא 20 gtt/mL, החישוב הוא:
 
@@ -719,6 +725,8 @@
 
 #### מקורות
 
+- ISMP, [Guidelines for Optimizing Safe Implementation and Use of Smart Infusion Pumps, 2020, PDF עמ׳ 6](https://www.ismp.org/system/files/resources/2020-10/ISMP176C-Smart%20Infusion%20Pumps-100620.pdf#page=6), [עמ׳ 21](https://www.ismp.org/system/files/resources/2020-10/ISMP176C-Smart%20Infusion%20Pumps-100620.pdf#page=21); FDA, [Infusion Pump Risk Reduction Strategies for Clinicians — Check](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians).
+
 - NHTSA, National EMS Education Standards (2021, amended 2025), עמ׳ 33 — Pharmacology and Medication Administration. [מסגרת ההכשרה](https://www.ems.gov/assets/EMS_Education_Standards_2021_Updated2_24_25forEO.pdf).
 - NHTSA, National EMS Scope of Practice Model (2019, 2021 changes), עמ׳ 28–29, Medication Administration — Routes, footnotes 3–5. [מודל היקף עיסוק](https://rosap.ntl.bts.gov/view/dot/56917/dot_56917_DS1.pdf).
 - NHTSA, Paramedic Instructional Guidelines (2009), עמ׳ 85–86, Medication Administration I–IV; AEMT Instructional Guidelines (2009), עמ׳ 30–31. מקורות היסטוריים לתוכן ההוראה, בהתאם לעדכונים הקליניים בפרק. [פרמדיק](https://emsa.ca.gov/wp-content/uploads/sites/71/2019/04/National-EMS-Education-Standards-811-077E-01-2009.pdf), [AEMT](https://www.ems.gov/assets/ADV_EMT_Instructional_Guidelines.pdf).
@@ -941,6 +949,8 @@
 
 אם קיים חשד לבעיה, עוקבים אחר המערכת מן השקית ועד המטופל ומוודאים את המוצר הנכון ואת הקו הנכון. שגיאה נפוצה במעבר מטופל מן מיטת בית חולים לאלונקה היא משיכה בצינור או הטיית משאבה המפעילה הפרעה. נדרשת הקצאת אחריות מוגדרת לאדם הבודק תקינות ומעדכן את יתר הצוות. בתיעוד יש לציין גם אירועי ניתוק או עצירה, שעת התחלה מחדש, שינויי קצב וכמויות בפועל.
 
+**מדוע ההתראה במשאבה עלולה להתאחר.** במכתב הבטיחות של FDA מ־17 בדצמבר 2026, המתייחס למערכות עירוי מסוימות בשימוש במשאבות בנפח גדול (Large Volume Infusion Pumps), מוסבר כי מסננים, שסתומים, חיבורי Y ופתחי הזרקה המגבילים את הזרימה עלולים לשנות את דיוק ההעברה ולהאריך את הזמן עד זיהוי חסימה. צינור ארוך, בעל נפח פנימי גדול או בעל דופן גמישה, עשוי להאריך את זמן הגעת התרופה ואת זמן זיהוי התקלה. לחץ הנבנה בחלק מן המערכות בעת חסימה עשוי להביא למנת נוזל בלתי מתוכננת כשמשתחררת החסימה. אין לשחרר חסימה או להסיר רכיב במהלך העירוי בדרך שאינה מאושרת בהוראות המכשיר. בוחרים מראש מערכת מאושרת המתאימה לצורך הקליני עם אורך ורכיבים נחוצים בלבד, בודקים לאורך העירוי את הנפח בפועל, מצב הגישה ותגובת המטופל, ופועלים לפי הוראות היצרן והנוהל אם עולה חשד לכשל. היעדר אזעקה אינו הוכחה למתן תקין. ההתראה של FDA היא לגבי שילובים מסוימים של משאבות וערכות, ויש לבדוק את הדגם, הוראותיו והודעות הבטיחות החלות עליו.
+
 ### 22.6 תרגול בהשגחה והערכת כשירות על פי סמכויות
 
 ידע תיאורטי, יכולת חישוב וביצוע פולשני הם תחומים קשורים. כשירות בגישה לכלי הדם מחייבת מעבר מהיכרות עם ציוד ותוכנית טיפול דרך אימון במודל, הדמיית מצבי לחץ, הוראות מכשיר, תרגול קליני בפיקוח והערכת מדריך. מודל הסמכויות הארצי בארצות הברית (National EMS Scope of Practice Model, 2019/2021) כולל גישה תוך־ורידית ותוך־גרמית לילד ולמבוגר ברמות AEMT ו־Paramedic, וכן פעולות נוספות בפירוט הקשור לגישה קיימת ולעירויים אצל פרמדיק. ההסמכה לשירות מסוים, התקנים, סמכות קלינית ודרישת כשירות נקבעות לפי דין, מנהל רפואי, הכשרה והנוהל המקומי. פרמדיק אינו רשאי לבצע כל פעולה הנלמדת בפרק אם אינה מאושרת בשירות. על הכשרה להכיר גם דרישות ההסמכה המתאימות למוסד, תיעוד התנסות, תרגול תרחישים והערכה אובייקטיבית.
@@ -1055,6 +1065,8 @@
 12. מעריכים התוויה אמיתית, דחיפות, זמן פינוי, מגבלות ניסיונות מקומיות, חלופות מתאימות ויכולת להמשיך טיפול מציל חיים בזמן פינוי. אין להתעכב לשם גישה שאינה נחוצה או לניסיון נוסף שאינו סביר. טעויות קריטיות הן למשל הפרת אספסיס שלא תוקנה, מחט משומשת לא מאובטחת, שימוש בקו ללא בדיקת תפקוד, פעולה ללא הרשאה, או התעלמות מסימני סיבוך. נדרשים תרגול והערכת מדריך בפעולה בפועל.
 
 #### מקורות
+
+- FDA, [Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps — Letter to Health Care Providers, December 17, 2026](https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion), Recommendations, Background והודעות מכשור לפי דגם.
 
 - NHTSA, National EMS Education Standards 2021, עדכון 2025, עמ' 33–34. [תקני חינוך](https://www.ems.gov/assets/EMS_Education_Standards_2021_Updated2_24_25forEO.pdf).
 - NHTSA, National EMS Scope of Practice Model 2019 with 2021 changes, עמ' 28–30, טבלאות IV–VI. [מודל סמכויות](https://rosap.ntl.bts.gov/view/dot/56917/dot_56917_DS1.pdf).

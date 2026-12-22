@@ -1281,16 +1281,16 @@
     {
       "id": "PK-01",
       "path": "assets/illustrations/PK-01.png",
-      "sha256": "06cc3ecb1e3671c3d5aab682ae6a1fca9223cdac7f3910efd8c2293ed95a55da",
+      "sha256": "aafc36a17a98c1b738a6d07130af04e670b25efe903bad1807a7ae6a92d4c170",
       "license": "CC BY-SA 4.0",
       "source_records": [],
       "chapter": 20,
       "section": "20.2",
       "title_he": "פרמקוקינטיקה: תהליך וזמן",
       "title_en": "Pharmacokinetics and time",
-      "caption_he": "המחשה מקורית, אידיאלית וללא יחידות. תהליכי ADME חופפים, והעקומה אינה מתארת תכשיר או מנה קליניים.",
-      "review_action": "retain",
-      "composition": "Original project illustration"
+      "caption_he": "המחשה של תהליכי ADME חופפים ועקומת ריכוז לאחר מתן מחוץ לווריד. Cmax הוא הריכוז המרבי בדוגמה; Tmax הוא הזמן שבו הוא מושג. שיא הריכוז אינו בהכרח שיא ההשפעה הקלינית. העקומה אידיאלית, ללא סף טיפולי או ערכים קליניים.",
+      "review_action": "adjust",
+      "composition": "Original project redraw. Explicit concentration axis, Cmax/Tmax, no misleading therapeutic threshold. Original explanatory ADME diagram redesigned to show overlapping processes; no third-party pixels. Clinical evidence: FDA Bioavailability guidance, section III.A.9(a) (Cmax and Tmax)."
     },
     {
       "id": "PD-01",
@@ -1601,6 +1601,32 @@
       "composition": "Original project illustration"
     },
     {
+      "id": "CAPNO-02",
+      "path": "assets/illustrations/CAPNO-02.png",
+      "sha256": "bdf427c93b4e22e631fb5e4c2fdce51f0091bc7d3947adc3b164bfe123aaf23d",
+      "license": "CC BY-SA 4.0 (original project contributions)",
+      "source_records": [
+        {
+          "title": "Capnogram.png",
+          "author": "Rschiedon (Dutch Wikipedia)",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Capnogram.png",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Capnogram.png",
+          "source_sha256": "a95e11d3d3e546fc3a652cc7c332d07fb9e11cd7f83252d53109f9ee2fa2961a",
+          "credit": "Rschiedon (Dutch Wikipedia) — Capnogram.png; CC BY-SA 3.0.",
+          "changes": "Original licensed source plot resized without cropping or changing labels; surrounding original schematic panels and bilingual interpretation added. Adaptation licensed CC BY-SA 4.0."
+        }
+      ],
+      "chapter": 26,
+      "section": "26.5",
+      "title_he": "קפנוגרפיה: קריאת צורת הגל",
+      "title_en": "Capnography waveform morphology",
+      "caption_he": "באיור העליון שלוש תבניות סכמטיות ללא קנה מידה. גל עם עלייה איטית עשוי להעיד על ריקון לא אחיד או חסימה; אובדן גל מחייב הערכה מיידית של המטופל, נתיב האוויר, הזילוח ומערכת המדידה. גרף המקור למטה מוצג ביחידות אחוז נפחי (vol%) ולא ב־mmHg; A, B ו־C מסמנים תחילת נשיפה, עלייה ופלטו, והסימון EtCO₂ מציין ערך סוף נשיפה. אין להסיק אבחנה מהצורה בלבד.",
+      "review_action": "supplement",
+      "composition": "Original licensed source plot resized without cropping or changing labels; surrounding original schematic panels and bilingual interpretation added. Adaptation licensed CC BY-SA 4.0."
+    },
+    {
       "id": "VENT-02",
       "path": "assets/illustrations/VENT-02.png",
       "sha256": "b6baa964d527b3f9ee2081f9761585b134e3056ba44101ca49b80d4e008589be",
@@ -1890,6 +1916,32 @@
       "composition": "Original project illustration"
     },
     {
+      "id": "CARD-AORTA-01",
+      "path": "assets/illustrations/CARD-AORTA-01.png",
+      "sha256": "a9723cfdd48db611ee85d86b8cfae7bba73bc50c3bdd9d02f40d991616f2b366",
+      "license": "CC BY-SA 4.0 (original project contributions)",
+      "source_records": [
+        {
+          "title": "Aortic dissection types.jpg",
+          "author": "Npatchett",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Aortic_dissection_types.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Aortic_dissection_types.jpg",
+          "source_sha256": "a6d46800489d20b9d9690d9b900d0fa8eda753a5fe8c95ff60f591f0e265b83f",
+          "credit": "Npatchett — Aortic dissection types.jpg; CC BY-SA 4.0.",
+          "changes": "Licensed source anatomy illustration fully retained and resized; original simplified vessel cross-section and bilingual explanatory labels added. Classic Stanford classification checked against ACC/AHA Aortic Disease 2022 §3.2 and figures 7–9. Adaptation CC BY-SA 4.0."
+        }
+      ],
+      "chapter": 31,
+      "section": "31.4",
+      "title_he": "בתירה (דיסקציה) של אבי העורקים — מיקום והפרעת זילוח",
+      "title_en": "Aortic dissection location and malperfusion",
+      "caption_he": "דוגמאות אנטומיות לבתירה (דיסקציה) מסוג A ומסוג B לפי סיווג Stanford, וחתך סכמטי של חלל אמיתי וחלל מדומה (True / False Lumen). סוג A מוגדר על פי מעורבות האאורטה העולה, בין אם יש התפשטות נוספת ובין אם אין; סוג B אינו כולל את האאורטה העולה. הפגיעה בזרימה לענפים עשויה להתבטא לפי האיבר המעורב; התרשים אינו דרך לקבוע אבחנה או סוג דיסקציה בשטח.",
+      "review_action": "supplement",
+      "composition": "Licensed source anatomy illustration fully retained and resized; original simplified vessel cross-section and bilingual explanatory labels added. Classic Stanford classification checked against ACC/AHA Aortic Disease 2022 §3.2 and figures 7–9. Adaptation CC BY-SA 4.0."
+    },
+    {
       "id": "NEURO-01",
       "path": "assets/illustrations/NEURO-01.png",
       "sha256": "2b5cb6e538d5ae9a00be1095d96d8943777f5e37a35b6c80e4446903154cdec0",
@@ -1964,6 +2016,32 @@
       "caption_he": "תרשים מקורי ומופשט של אזורי אספקה קליפתיים אופייניים של עורקי ACA, MCA ו־PCA. גבולות אנטומיים משתנים וחופפים; אינו אטלס לוקליזציה, ותחומי גזע המוח והמוחון אינם מוצגים. מקרא באיור האנטומי: צהוב – העורק המוחי הקדמי (ACA); אדום – האמצעי (MCA); כחול – האחורי (PCA). צבעי המקרא נבדלים בין האיורים.",
       "review_action": "supplement",
       "composition": "Unmodified component image content; rescaled and placed in a bilingual panel composition. Original schematic retained in supplemented figures."
+    },
+    {
+      "id": "ENDO-DKA-01",
+      "path": "assets/illustrations/ENDO-DKA-01.png",
+      "sha256": "237abdf743e6bc0ad03f1e05f5c7d4ff55813b30513ec9811566efe4458d7620",
+      "license": "CC BY-SA 4.0 (original project contributions)",
+      "source_records": [
+        {
+          "title": "Fig. 1 — Pathogenesis of DKA and HHS",
+          "author": "Umpierrez GE, Davis GM, ElSayed NA, et al. (Diabetologia, 2024)",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://link.springer.com/article/10.1007/s00125-024-06183-8",
+          "download_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00125-024-06183-8/MediaObjects/125_2024_6183_Fig1_HTML.png",
+          "source_sha256": "ad4f364a098fc747a48c28570eb06fa54aae8e0455ed1555a8ca6b1ff42398a8",
+          "credit": "Umpierrez GE, Davis GM, ElSayed NA, et al. (Diabetologia, 2024) — Fig. 1 — Pathogenesis of DKA and HHS; CC BY 4.0.",
+          "changes": "Original Fig. 1 preserved in full with an explicit X overlay on misleading original glycerol-to-glycogenolysis arrow; bilingual correction note explains the gluconeogenic substrate pathway. Source underlying labels remain readable. Correction evidence: primary human glycerol tracer studies https://www.jci.org/articles/view/115558 and https://pubmed.ncbi.nlm.nih.gov/7647479/. DOI 10.1007/s00125-024-06183-8; article Rights and permissions confirms CC BY 4.0 for unexcluded figures."
+        }
+      ],
+      "chapter": 35,
+      "section": "35.2",
+      "title_he": "מנגנוני חמצת קטוטית ומצב היפראוסמולרי",
+      "title_en": "Pathogenesis of DKA and HHS",
+      "caption_he": "תרשים 1 מהסכמת המומחים הבין־לאומית למבוגרים משנת 2024. חסר אינסולין בולט וקֶטוֹזִיס מטים את התמונה ל־DKA; פעילות אינסולין שיורית עם היפרגליקמיה, השתנה אוסמוטית ואובדן נפח מטים את התמונה ל־HHS. קיים רצף וחפיפה בין המצבים. NEFA הן חומצות שומן לא מאוסטרות (Non-esterified Fatty Acids). סימון X והערת התיקון שהוספנו מבהירים שהחץ המקורי מגליצרול לגליקוגנוליזה מטעה: גליצרול משמש מצע לגלוקונאוגנזה (Gluconeogenesis), ואילו גליקוגנוליזה (Glycogenolysis) היא פירוק גליקוגן. התרשים מלמד מנגנון ואינו אלגוריתם טיפול או אבחון בשטח.",
+      "review_action": "supplement",
+      "composition": "Original Fig. 1 preserved in full with an explicit X overlay on misleading original glycerol-to-glycogenolysis arrow; bilingual correction note explains the gluconeogenic substrate pathway. Source underlying labels remain readable. Correction evidence: primary human glycerol tracer studies https://www.jci.org/articles/view/115558 and https://pubmed.ncbi.nlm.nih.gov/7647479/. DOI 10.1007/s00125-024-06183-8; article Rights and permissions confirms CC BY 4.0 for unexcluded figures."
     },
     {
       "id": "RENAL-01",

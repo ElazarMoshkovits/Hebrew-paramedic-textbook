@@ -1,6 +1,6 @@
 # Illustration attribution and licenses
 
-Draft 0.02 — December 22, 2026. The 158 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
+Draft 0.02 — December 22, 2026. The 161 chapter figures and 30 synthetic, calibrated ECG exercise images are included in the editable project. Original project contributions are licensed CC BY-SA 4.0. Third-party source components retain their stated licenses. Where an image is assembled from other artwork, the project modifications are CC BY-SA 4.0 to the extent rights in those modifications exist. Refer to the source license for the underlying image and preserve all credited names and notices.
 
 All figure IDs map to the published PDF and the machine-readable [catalog](catalog.json). The underlying sources have been resized, framed, cropped, combined with teaching schematics, or rasterized as described below.
 
@@ -132,6 +132,11 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 [ECG-LEADS-01.png](ECG-LEADS-01.png). Adaptation: Unmodified component image content; rescaled and placed in a bilingual panel composition. Original schematic retained in supplemented figures.
 - [2021 ECG Placement of Electrodes.jpg](https://commons.wikimedia.org/wiki/File:2021_ECG_Placement_of_Electrodes.jpg) — OpenStax College; Anatomy & Physiology, Connexions, http://cnx.org/content/col11496/1.6/. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
+### CAPNO-02 — Capnography waveform morphology
+
+[CAPNO-02.png](CAPNO-02.png). Adaptation: Original licensed source plot resized without cropping or changing labels; surrounding original schematic panels and bilingual interpretation added. Adaptation licensed CC BY-SA 4.0.
+- [Capnogram.png](https://commons.wikimedia.org/wiki/File:Capnogram.png) — Rschiedon (Dutch Wikipedia). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Rschiedon (Dutch Wikipedia) — Capnogram.png; CC BY-SA 3.0. Original licensed source plot resized without cropping or changing labels; surrounding original schematic panels and bilingual interpretation added. Adaptation licensed CC BY-SA 4.0.
+
 ### RESP-ASTHMA-01 — Airway caliber and obstructive disease
 
 [RESP-ASTHMA-01.png](RESP-ASTHMA-01.png). Adaptation: Unmodified component image content; rescaled and placed in a bilingual panel composition. Original schematic retained in supplemented figures.
@@ -168,6 +173,11 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 [ECG-ISCHEMIA-01.png](ECG-ISCHEMIA-01.png). Adaptation: Unmodified component artwork and labels, with source SVG viewport widened to reveal clipped text. Rasterized, scaled and placed alongside original schematic.
 - [Coronary vessels, with annotated arteries.svg](https://commons.wikimedia.org/wiki/File:Coronary_vessels%2C_with_annotated_arteries.svg) — Servier Medical Art; annotations by Mikael Häggström, M.D.. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
+### CARD-AORTA-01 — Aortic dissection location and malperfusion
+
+[CARD-AORTA-01.png](CARD-AORTA-01.png). Adaptation: Licensed source anatomy illustration fully retained and resized; original simplified vessel cross-section and bilingual explanatory labels added. Classic Stanford classification checked against ACC/AHA Aortic Disease 2022 §3.2 and figures 7–9. Adaptation CC BY-SA 4.0.
+- [Aortic dissection types.jpg](https://commons.wikimedia.org/wiki/File:Aortic_dissection_types.jpg) — Npatchett. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Npatchett — Aortic dissection types.jpg; CC BY-SA 4.0. Licensed source anatomy illustration fully retained and resized; original simplified vessel cross-section and bilingual explanatory labels added. Classic Stanford classification checked against ACC/AHA Aortic Disease 2022 §3.2 and figures 7–9. Adaptation CC BY-SA 4.0.
+
 ### NEURO-02 — Ischemic versus hemorrhagic stroke
 
 [NEURO-02.png](NEURO-02.png). Adaptation: Unmodified component image content; rescaled and placed in a bilingual panel composition. Original schematic retained in supplemented figures.
@@ -177,6 +187,11 @@ All figure IDs map to the published PDF and the machine-readable [catalog](catal
 
 [NEURO-04.png](NEURO-04.png). Adaptation: Unmodified component image content; rescaled and placed in a bilingual panel composition. Original schematic retained in supplemented figures.
 - [Cerebral vascular territories.jpg](https://commons.wikimedia.org/wiki/File:Cerebral_vascular_territories.jpg) — Frank Gaillard; Patrick J. Lynch. [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+
+### ENDO-DKA-01 — Pathogenesis of DKA and HHS
+
+[ENDO-DKA-01.png](ENDO-DKA-01.png). Adaptation: Original Fig. 1 preserved in full with an explicit X overlay on misleading original glycerol-to-glycogenolysis arrow; bilingual correction note explains the gluconeogenic substrate pathway. Source underlying labels remain readable. Correction evidence: primary human glycerol tracer studies https://www.jci.org/articles/view/115558 and https://pubmed.ncbi.nlm.nih.gov/7647479/. DOI 10.1007/s00125-024-06183-8; article Rights and permissions confirms CC BY 4.0 for unexcluded figures.
+- [Fig. 1 — Pathogenesis of DKA and HHS](https://link.springer.com/article/10.1007/s00125-024-06183-8) — Umpierrez GE, Davis GM, ElSayed NA, et al. (Diabetologia, 2024). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Umpierrez GE, Davis GM, ElSayed NA, et al. (Diabetologia, 2024) — Fig. 1 — Pathogenesis of DKA and HHS; CC BY 4.0. Original Fig. 1 preserved in full with an explicit X overlay on misleading original glycerol-to-glycogenolysis arrow; bilingual correction note explains the gluconeogenic substrate pathway. Source underlying labels remain readable. Correction evidence: primary human glycerol tracer studies https://www.jci.org/articles/view/115558 and https://pubmed.ncbi.nlm.nih.gov/7647479/. DOI 10.1007/s00125-024-06183-8; article Rights and permissions confirms CC BY 4.0 for unexcluded figures.
 
 ### RENAL-01 — Nephron and AKI mechanisms
 
