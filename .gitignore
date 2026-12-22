@@ -1,0 +1,28 @@
+# Publish only the reader sources, approved artwork, public documentation and build tooling.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/LICENSES/
+!/VERSION
+!/CHANGELOG.md
+!/CONTRIBUTING.md
+!/textbook/
+!/supporting/
+!/assets/
+!/docs/
+!/tools/
+
+# The supporting registry published in docs/references.md omits local working references.
+/supporting/Master_References.md
+/supporting/Illustration_Requirements.md
+
+# Generated build artifacts, caches and local tool installations.
+**/__pycache__/
+**/*.py[cod]
+**/node_modules/
+**/.venv/
+**/.DS_Store
+**/.env
+**/.env.*
+**/*.partial

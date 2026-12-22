@@ -1,0 +1,9 @@
+{
+  "name": "hebrew-paramedic-textbook-pdf",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@sparticuz/chromium": "158.0.1",
+    "playwright": "1.62.1"
+  }
+}
