@@ -96,6 +96,12 @@ EtCO₂ בתנאי נשימה וזילוח יציבים יכול לשקף בקי
 |---|---|---|
 | חשד ל־ACS | מתן חמצן בקוצר נשימה, ירידה בזילוח או SpO₂ נמוך מ־92%; הקפדה על ערך שאינו עולה על 96% | [מד״א ALS 2024, עמ׳ 75](https://www.mdais.org/media/5033/als-2024.pdf#page=75) |
 | החמרת אסתמה במבוגר | בפרוטוקול מצוין יעד SpO₂ מעל 94% | [מד״א ALS 2024, עמ׳ 62](https://www.mdais.org/media/5033/als-2024.pdf#page=62) |
+| החמרת COPD | יעד SpO₂ סביב 94%, עם זהירות במטופלים הנוטים לצבור CO₂ | [מד״א ALS 2024, עמ׳ 64](https://www.mdais.org/media/5033/als-2024.pdf#page=64) |
+| אסתמה בילדים וסטרידור | יעד SpO₂ מעל 94% בשני המסלולים | [מד״א ALS 2024, עמ׳ 98](https://www.mdais.org/media/5033/als-2024.pdf#page=98); [מד״א ALS 2024, עמ׳ 100](https://www.mdais.org/media/5033/als-2024.pdf#page=100) |
+| אנפילקסיס במבוגר | יעד SpO₂ 94–99% | [מד״א ALS 2024, עמ׳ 66](https://www.mdais.org/media/5033/als-2024.pdf#page=66) |
+| אנפילקסיס בילדים | יעד SpO₂ מעל 90% | [מד״א ALS 2024, עמ׳ 113](https://www.mdais.org/media/5033/als-2024.pdf#page=113) |
+| ירידה בזילוח שאינה טראומטית | יעד SpO₂ 92–96% או מתן חמצן במצוקה נשימתית | [מד״א ALS 2024, עמ׳ 78](https://www.mdais.org/media/5033/als-2024.pdf#page=78) |
+| חשד לשבץ | חמצן בקוצר נשימה, ירידה בזילוח או SpO₂ נמוך מ־92%; ערך שאינו עולה על 96% | [מד״א ALS 2024, עמ׳ 80](https://www.mdais.org/media/5033/als-2024.pdf#page=80) |
 | לאחר ROSC במבוגר | SpO₂ 92–98%, EtCO₂ 35–45 mmHg, קצב הנשמה 10/min כאשר מנשימים | [מד״א ALS 2024, עמ׳ 33](https://www.mdais.org/media/5033/als-2024.pdf#page=33) |
 | לאחר ROSC בתינוקות ובילדים | SpO₂ 94–99%, קצב הנשמה 12–20/min; בתרשים EtCO₂ 35–45 mmHg, בדגשים בעמוד הבא 35–40 mmHg | [מד״א ALS 2024, עמ׳ 39–40](https://www.mdais.org/media/5033/als-2024.pdf#page=39) |
 | חבלת ראש טראומטית עם שינוי הכרה | SpO₂ מעל 90%, EtCO₂ במונשם 35–45 mmHg | [מד״א ALS 2024, עמ׳ 119](https://www.mdais.org/media/5033/als-2024.pdf#page=119) |
