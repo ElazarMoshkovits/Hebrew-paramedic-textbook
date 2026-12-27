@@ -1552,14 +1552,14 @@ Extracted from complete chapter bibliographies. Inventory records citation occur
 | https://www.mass.gov/doc/105-cmr-170-emergency-medical-services-system/download | 003 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
 | https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026-0/download#page=169 | 046 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
 | https://www.mass.gov/doc/updated-frequently-asked-questions-regarding-advisory-25-11-01/download#page=6 | 003 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf | 003 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf#page=18 | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf#page=21 | 042 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf#page=23 | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf#page=37 | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf#page=38 | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf#page=42 | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
-| https://www.mass.gov/files/documents/2026/07/28/statewide-treatment-protocols-2026-2.pdf#page=7 | 018, 048 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 003 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 042 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 023, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | 018, 048 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
 | https://www.mass.gov/lists/emergency-medical-services-statewide-treatment-protocols | 023, 042, App E | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
 | https://www.mass.gov/lists/molst-and-comfort-care-dnr-verification | 003 | www.mass.gov | Citation inventory; see chapter or appendix evidence and independent reviews |
 | https://www.mayocliniclabs.com/test-catalog/Overview/42120 | 010 | www.mayocliniclabs.com | Citation inventory; see chapter or appendix evidence and independent reviews |
@@ -2137,3 +2137,33 @@ Full-text access to the newly released ISPAD and NASEMSO guidelines was rechecke
 ## Draft 0.05 organization-neutral terminology — 2026-12-22
 
 The textbook uses “ALS בישראל 2024” only as the neutral editorial shorthand for its specified Israeli reference edition. The exact bibliographic publication remains the [Professional handbook for ALS teams, April 2024, Magen David Adom Medical Division](https://www.mdais.org/media/5033/als-2024.pdf). Its source PDF, page locators, evidence status and medical review requirements are unchanged. The [August 2025 Ministry of Health regulatory framework report](https://www.gov.il/BlobFolder/reports/regulatory-framework-emergency/he/files_publications_regulatory-framework-emergency.pdf#page=1), pp. 1–2, describes the different ambulance service operators in Israel. It supports the editorial distinction between Israeli clinical learning context and the actual service's approved protocols, qualifications and medical oversight. The handbook supplies the dated clinical reference; applicable local authorization and current procedures require qualified confirmation. The source publisher and artwork credits remain accurately attributed.
+
+## Links added by the December 27, 2026 audit
+
+Each responded when checked on that date. What was read in each source is recorded in the [audit reports](audit/).
+
+| URL | Cited at |
+|---|---|
+| https://allergy.org.au/hp/anaphylaxis/positioning | Part_01_EMS_Foundations.md:1362 |
+| https://assets.noviams.com/novi-file-uploads/smfm/Publications_and_Guidelines/Joint_Documents/ACOG_SMFM_OCC__7__Placenta_accreta_spectrum.pdf | Part_09_Special_Populations.md:2952 |
+| https://childrenshealthireland.ie/documents/761/CVAD-Implantable-Ports-.pdf | Part_04_Pharmacology.md:1127 |
+| https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7bfec3d-5222-4a26-8f99-6c2a28e14aa6 | Appendix_E_Drug_Cards.md:300 |
+| https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a | Appendix_E_Drug_Cards.md:307 |
+| https://emscimprovement.center/domains/prehospital-care/prehospital-pediatric-readiness/pprp-toolkit/patient-medication-safety/stc/ | Part_11_Clinical_Practice_and_Exams.md:2239, Part_11_Clinical_Practice_and_Exams.md:988 |
+| https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf | Part_05_Respiratory_Emergencies.md:1186, Part_05_Respiratory_Emergencies.md:1576 |
+| https://iris.who.int/server/api/core/bitstreams/d3c6488b-3ee6-41cb-960f-ddf0202cd74d/content | Part_07_Medical_Emergencies.md:3102 |
+| https://jsomonline.org/wp-content/uploads/2024/02/20181126Loos.pdf | Part_01_EMS_Foundations.md:1019 |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC10424826/ | Part_09_Special_Populations.md:2952 |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12363306/ | Appendix_E_Drug_Cards.md:322 |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC4935019/ | Part_09_Special_Populations.md:2430, Part_09_Special_Populations.md:2969 |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC5356475 | Part_09_Special_Populations.md:562 |
+| https://resus.org.uk/media/337/download | Part_02_Basic_Sciences.md:2688 |
+| https://s3.amazonaws.com/cdn.smfm.org/publications/249/download-ebfcbe27b5ecfaf4f003fc31fa64dfb5.pdf | Part_09_Special_Populations.md:2952 |
+| https://wtcs.pressbooks.pub/nursingadvancedskills/chapter/4-6-checklist-access-an-implantable-port/ | Part_04_Pharmacology.md:1127 |
+| https://www.cardiovascular.abbott/content/dam/cv/cardiovascular/patients/treatments/heartment-lvad-therapy/documents/us-heartmate-patient-guide.pdf | Part_09_Special_Populations.md:2285 |
+| https://www.cdc.gov/steadi/pdf/Steadi-Coordinated-Care-Plan.pdf | Part_03_Patient_Assessment.md:1428 |
+| https://www.healthcare.uiowa.edu/marcom/uihc/heart_vascular_center/Emergency-Care-for-the-HeartMate-3-Patient.pdf | Part_09_Special_Populations.md:2285 |
+| https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download | Appendix_E_Drug_Cards.md:587, Part_01_EMS_Foundations.md:747, Part_03_Patient_Assessment.md:1104, Part_04_Pharmacology.md:1562, Part_07_Medical_Emergencies.md:4106, Part_08_Trauma.md:2681 |
+| https://www.mcgill.ca/infoneuro/files/infoneuro/epilepsy_patient_guide_us_1.pdf | Part_09_Special_Populations.md:2282 |
+
+The Massachusetts Statewide Treatment Protocols 2026.2 are now served as a Word file. Page numbers in citations refer to the earlier PDF; use the section numbers.

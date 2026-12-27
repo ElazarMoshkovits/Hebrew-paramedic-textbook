@@ -77,3 +77,4 @@ The draft is an educational source reconciliation and internal medical/editorial
 - Material changes to accepted medical text, dose examples, algorithms, references and artwork require renewed nonauthor review. All artwork/third-party credits and source links are maintained in the [catalog](../assets/illustrations/catalog.json) and [attribution file](../assets/illustrations/ATTRIBUTION.md).
 
 The earlier [draft 0.04 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.04/docs/verification.md), [draft 0.03 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.03/docs/verification.md) and [draft 0.02 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.02/docs/verification.md) are preserved by release tag.
+- A [December 27, 2026 audit](audit-2026-12-27.md) read the whole book and fixed errors found. It did not verify every statement; see its open items.
