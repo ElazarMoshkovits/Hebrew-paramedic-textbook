@@ -65,6 +65,8 @@ The following differences in the 2024 publication, and between the publication a
 
 ## Remaining professional review requirements
 
+- The draft 0.05 text and bibliographies have not been audited against the [source policy](source-policy.md). Check each citation for free full-text access, professional authorship and traceability, and replace or remove content that does not meet it.
+
 The draft is an educational source reconciliation and internal medical/editorial review. Qualified external validation is pending before use as a clinical training authority, operational protocol or accredited professional publication.
 
 - Qualified Israeli EMS medical directors and specialty clinicians, with a qualified clinical pharmacist, should confirm current local updates, dose/route/concentration/interval/maximum, age and weight thresholds, contraindications, consultation requirements, local device use, transport pathways, medication stock and the source ambiguities above.

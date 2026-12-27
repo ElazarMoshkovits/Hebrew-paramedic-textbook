@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Adopt a [source policy](docs/source-policy.md): all new and revised information must come from recognized, free-to-read, professionally authored and traceable sources. Existing content has not yet been audited against it.
+
 ## 0.05 — 2026-12-22
 
 - Standardize all chapter and appendix teaching language around Israeli EMS and ALS protocols and the specified April 2024 reference edition. Use organization-neutral citation labels with unchanged source URLs and preserve the actual publisher in the bibliography.

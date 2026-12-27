@@ -4,6 +4,10 @@
 
 An open educational textbook in Hebrew for paramedic students, with U.S. national EMS education standards retained as the academic curriculum and an independent Israeli ALS clinical learning context. Draft 0.05 uses general Israeli EMS and ALS terminology throughout the teaching narrative, based on the April 2024 reference edition of the [ALS professional handbook](https://www.mdais.org/media/5033/als-2024.pdf). Exact source authorship is recorded in the bibliography and [reference registry](docs/references.md). The 62 chapters, 455 numbered sections, nine appendices, 87 medication cards, 166 chapter illustrations and 30 synthetic calibrated ECG exercises retain their educational content and clinical source context. Operational application depends on the protocols, equipment, authorization and medical oversight applicable to the actual service.
 
+## Sources and credibility
+
+All information in this book must come from recognized, free-to-read sources written or issued by physicians, other healthcare providers or trusted professional, academic and government bodies, and must be cited so readers can trace it back. Every future addition and revision follows the [source policy](docs/source-policy.md). The content of draft 0.05 predates this policy and has not yet been audited against it.
+
 ## Read and download
 
 - [Download the illustrated Israeli ALS edition (draft 0.05)](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/releases/download/v0.05/Paramedic_Textbook_HE_Draft_0.05_Israeli_EMS.pdf)

@@ -13,7 +13,7 @@ Access checked 2026-12-20. Registry entries identify source availability, not au
 | HIST | NHTSA, National EMS Research Agenda | 2001, section History of EMS Research | https://www.ems.gov/assets/National_EMS_Research_Agenda_2001.pdf#page=16 | Official page extract inspected |
 | QI | NHTSA, Developing National EMS Performance Measures and Using Them to Improve Care | 2020, webinar description, NEMSQA and NEMSIS | https://www.ems.gov/resources/webinars/2020/developing-national-ems-performance-measures-and-using-them-to-improve-care/ | Official page inspected |
 
-The supplied commercial textbook is available as secondary reading (Sanders, 6th edition). It is neither the sole clinical authority nor a source for reproduced passages or illustrations.
+A commercial textbook (Sanders, 6th edition) was supplied during earlier drafting as secondary reading. Under the current [source policy](source-policy.md) it is not an accepted source and must not be used or cited for new or revised content.
 
 ## 2026-12-20 access update and specialist evidence
 
