@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Adopt a [source policy](docs/source-policy.md): all new and revised information must come from recognized, free-to-read, professionally authored and traceable sources. Existing content has not yet been audited against it.
+- Partial [book audit](docs/audit-2026-12-27.md): repair dead GOLD, OpenStax and SMFM links and one typo; record unresolved links and unchecked scope.
 
 ## 0.05 — 2026-12-22
 
