@@ -692,3 +692,39 @@ not checked (site refuses automated access)	https://fn.bmj.com/content/109/3/239
 not checked (site refuses automated access)	https://fn.bmj.com/content/fetalneonatal/109/3/239.full.pdf	Part_09_Special_Populations.md:553
 not checked (site refuses automated access)	https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf	Part_09_Special_Populations.md:1719
 not checked (site refuses automated access)	https://npiap.com/resource/resmgr/npuap-position-statement-on-.pdf	Part_09_Special_Populations.md:1719
+unclear response (HTTP 247)	https://www.mdais.org/101/emergency	Part_01_EMS_Foundations.md:52
+unclear response (HTTP 247)	https://www.mdais.org/news/260325-snakebite	Part_08_Trauma.md:3744
+unclear response (HTTP 202)	https://www.england.nhs.uk/patient-safety/patient-safety-insight/patient-safety-alerts/enduring-standards/standards-that-remain-valid/medical-device-safety/	Appendix_G_Practical_Competencies.md:314, Appendix_I_References_and_Index.md:115, Part_04_Pharmacology.md:776, Part_05_Respiratory_Emergencies.md:804, Part_11_Clinical_Practice_and_Exams.md:975
+unclear response (HTTP 202)	https://www.england.nhs.uk/long-read/major-incident-triage-tools-2/	Part_10_EMS_Operations.md:1440
+unclear response (HTTP 202)	https://www.england.nhs.uk/long-read/nhs-major-incident-triage-tool-mitt/	Part_10_EMS_Operations.md:1440
+unclear response (HTTP 202)	https://www.england.nhs.uk/long-read/casualty-labelling-following-triage/	Part_10_EMS_Operations.md:1440
+unclear response (HTTP 202)	https://www.england.nhs.uk/2016/07/nasogastric-tube-misplacement/	Part_09_Special_Populations.md:2285
+unclear response (HTTP 503)	https://link.springer.com/content/pdf/10.1007/s00134-026-08360-2.pdf	Part_04_Pharmacology.md:1123, Part_06_Cardiology_and_Resuscitation.md:2041, Part_07_Medical_Emergencies.md:3087, Part_11_Clinical_Practice_and_Exams.md:2238
+unclear response (HTTP 503)	https://link.springer.com/article/10.1007/s00134-026-08304-w	Part_05_Respiratory_Emergencies.md:380
+unclear response (HTTP 503)	https://link.springer.com/article/10.1007/s00125-024-06183-8	Part_07_Medical_Emergencies.md:863
+unclear response (HTTP 503)	https://link.springer.com/article/10.1186/s13017-018-0185-2	Part_07_Medical_Emergencies.md:1295
+unclear response (HTTP 503)	https://link.springer.com/article/10.1186/s13017-022-00443-x	Part_07_Medical_Emergencies.md:1306
+unclear response (HTTP 503)	https://link.springer.com/article/10.1186/s12882-025-04374-y	Part_07_Medical_Emergencies.md:1677
+unclear response (HTTP 503)	https://link.springer.com/article/10.1186/s13054-023-04327-7	Part_08_Trauma.md:1051
+unclear response (HTTP 503)	https://link.springer.com/article/10.1186/s13017-015-0037-2	Part_08_Trauma.md:2663
+unclear response (HTTP 503)	https://link.springer.com/article/10.1186/s13017-022-00418-y	Part_08_Trauma.md:2686
+unclear response (HTTP 503)	https://link.springer.com/article/10.1186/s13017-025-00651-1	Part_08_Trauma.md:3209
+unclear response (HTTP 503)	https://link.springer.com/article/10.1007/s13244-017-0586-x	Part_09_Special_Populations.md:561
+unclear response (HTTP 503)	https://link.springer.com/article/10.1007/s13244-017-0586-x/figures/2	Part_09_Special_Populations.md:561
+unclear response (HTTP 503)	https://www.fphcare.com/au/hospital/adult-respiratory/optiflow/	Part_05_Respiratory_Emergencies.md:1191
+unclear response (HTTP 503)	https://www.fphcare.com/en-fp/hospital/adult-respiratory/optiflow/airvo-3/	Part_05_Respiratory_Emergencies.md:1191
+unclear response (HTTP 247)	https://main.knesset.gov.il/News/PressReleases/pages/press17032026m.aspx	Part_01_EMS_Foundations.md:762
+unclear response (HTTP 247)	https://main.knesset.gov.il/apps/legislation/main/laws/2000296	Part_09_Special_Populations.md:2273
+unclear response (HTTP 202)	https://acf.gov/sites/default/files/documents/otip/im_definitions_and_principles_of_human_trafficking_prevention.pdf	Part_01_EMS_Foundations.md:1350
+unclear response (HTTP 202)	https://acf.gov/sites/default/files/documents/otip/PI-Human-Trafficking-Screening-Tools.pdf	Part_01_EMS_Foundations.md:1350
+unclear response (HTTP 202)	https://acf.gov/sites/default/files/documents/otip/adult_human_trafficking_screening_tool_and_guide.pdf	Part_01_EMS_Foundations.md:1350
+unclear response (HTTP 301)	https://israeldrugs.health.gov.il/	Part_04_Pharmacology.md:1589
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/heart-health/heart-health-and-aging	Part_02_Basic_Sciences.md:3017
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/skin-care/skin-care-and-aging	Part_02_Basic_Sciences.md:3017
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/publication/menopause-0	Part_02_Basic_Sciences.md:3017
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/medicines-and-medication-management/taking-medicines-safely-you-age	Part_02_Basic_Sciences.md:3017
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/health-care-professionals-information/talking-your-older-patients	Part_09_Special_Populations.md:1705
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/health-care-professionals-information/assessing-cognitive-impairment-older-patients	Part_09_Special_Populations.md:1708
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/managing-older-patients-cognitive-impairment	Part_09_Special_Populations.md:1708
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet	Part_09_Special_Populations.md:1708
+unclear response (HTTP 405)	https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated	Part_09_Special_Populations.md:1708
