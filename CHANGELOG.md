@@ -1,9 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.06 — 2026-12-28
 
-- Adopt a [source policy](docs/source-policy.md): all new and revised information must come from recognized, free-to-read, professionally authored and traceable sources. Existing content has not yet been audited against it.
-- [Book audit](docs/audit-2026-12-27.md) of all parts and appendices: corrections listed in docs/draft-0.06-changes.tsv, with unverified items recorded. Not a released draft.
+- Adopt the [source policy](docs/source-policy.md) and incorporate the [external audit](docs/audit-2026-12-27.md) and [follow-up review](docs/audit-follow-up-2026-12-28.md). The [change register](docs/draft-0.06-changes.tsv) includes 167 original entries and 285 follow-up entries.
+- Recheck selected resuscitation, pediatric, trauma, obstetric and pharmacology claims. Update the pediatric HHS pH criterion and clarify the contexts for adenosine, nitrates and trauma destination decisions.
+- Add sources for all 17 chronic medication cards. Clarify medication mechanisms, severity categories, pressure units, rate increments and worked calculations. Distinguish Israeli and international clinical examples.
+- Reconcile 22 protocol approval markers, update Appendix F and the local crosswalk, and synchronize Appendix H and the bilingual glossary.
+- Repair retired source links, document access limitations and recheck the ECG atlas, artwork credits, navigation and numerical layout in the [release PDF](docs/verification.md). Record open issues for professional review.
 
 ## 0.05 — 2026-12-22
 

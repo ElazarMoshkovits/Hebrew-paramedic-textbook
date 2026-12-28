@@ -2167,3 +2167,153 @@ Each responded when checked on that date. What was read in each source is record
 | https://www.mcgill.ca/infoneuro/files/infoneuro/epilepsy_patient_guide_us_1.pdf | Part_09_Special_Populations.md:2282 |
 
 The Massachusetts Statewide Treatment Protocols 2026.2 are now served as a Word file. Page numbers in citations refer to the earlier PDF; use the section numbers.
+
+## Draft 0.06 — Appendix E audit follow-up
+
+Clinical reader locations below identify the directly checked references, including the date of the DailyMed listing rather than the label’s last revision date. Each product label was consulted in full prescribing-information format from the National Library of Medicine’s DailyMed structured product labeling service. Product-specific facts apply to the cited formulation. The April 2024 Israeli reference provides dated context for local teaching.
+
+- **E-14** — NICE, 2013, updated 2017, [Intravenous Fluid Therapy in Adults in Hospital, CG174](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations), §§1.2.1, 1.2.3, 1.2.5, 1.3.1 and fluid overload table. NICE, 2016, [Major Trauma, NG39](https://www.nice.org.uk/guidance/ng39/chapter/recommendations), §§1.5.1–1.5.2, 1.5.22.
+- **E-15** — [Dextrose Injection, USP](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36e9478c-5df0-4b47-b97d-de3626d7cb29), §§1, 5.1, 5.4–5.5, 11 Table 1, 12.1 (2026-07-07). NICE CG174 §1.3.1, resuscitation.
+- **E-57** — [AMIDATE](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b7ed5bf8-ba75-44dc-8f81-96b4ad5766be), Clinical Pharmacology, Adverse Reactions (2026-05-25). Čižmáriková et al., 2025, [General Anesthetics: Aspects of Chirality, Pharmacodynamics, and Pharmacokinetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC11860141/), Etomidate, Figure 10 and receptor discussion.
+- **E-58** — [Rocuronium bromide injection](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c), §§1, 5.3–5.4, 12.1 (2026-12-07).
+- **E-59** — [QUELICIN](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb08161e-7711-406d-e7b3-ea4515c07983), §§1, 4, 5.1, 5.3–5.5, 5.14, 12.1 (2026-08-27). AHA, 2025, [Special Circumstances of Resuscitation](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation), §21.12, recommendation 9.
+- **E-63** — [Isosorbide dinitrate tablets](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6df6a2fa-c56c-4eb6-a485-c16585420eb0), Clinical Pharmacology and Contraindications, mechanism only (2026-08-07).
+- **E-C01** — [COREG (carvedilol)](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39), §§1.1, 1.3, 5.2–5.3, 7.6, 10 (2026-12-23). Evans et al., 2014, [Pre-injury beta blocker use does not affect the hyperdynamic response in older trauma patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC4231268/), Results and Discussion. [Metoprolol succinate ER](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b798601e-a369-4c8b-8235-08900e1b751d), §§1.1, 1.3, 10 (2026-08-19). NICE, 2013, updated 2017, [Intravenous fluid therapy, CG174](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations), §1.2.1.
+- **E-C02** — [Ramipril](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8cdec12-81d1-4ef4-82c0-d05d93c37a07), §§1.1, 5.1, 5.3, 5.5, 5.8 (2026-09-02). [Losartan](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5886220-43b7-46e1-9034-5242ba245bd1), §§1.1, 1.3, 5.2–5.4 (2026-11-05). [ENTRESTO](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f), §§1.1, 5.2–5.5 (2026-12-03).
+- **E-C03** — [NORVASC](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7367289c-b0b0-466a-83e2-558e2985c29f), §§1.1, 5.1, 6.1 (2025-12-10). [CARDIZEM LA](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e180dc7-c871-4efc-8755-cae882976c8d), §§1.1–1.2, 5.1 (2025-12-12). [Verapamil tablets](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0343397-897b-46d6-943f-a87e07e1de10), Indications and Mechanism of Action (2026-12-07).
+- **E-C04** — [LASIX](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a), Edema, General, Overdosage (2025-10-02). [Hydrochlorothiazide](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e03988e-4bc3-4a68-a69c-dab2d568006a), Indications, General (2026-12-25). [ALDACTONE](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc), §§1.1–1.3, 5.1–5.2 (2026-11-23).
+- **E-C05** — [LANOXIN](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc), §§1.1, 1.3, 2.1, 5.2–5.3, 7.1–7.2 (2025-01-09).
+- **E-C06** — [LIPITOR](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65), §§1, 5.1, 6.1, 7.1 (2026-07-15). [CRESTOR](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee), §§1, 5.1, 6.1, 7.1 (2026-09-30).
+- **E-C07** — [PLAVIX](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227), §§1.1–1.2, 5.2 (2025-06-11). [BRILINTA](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8), §§1.1, 5.1 (2026-08-07). NICE, 2023, [Head injury, NG232](https://www.nice.org.uk/guidance/ng232/chapter/recommendations), §1.5.13.
+- **E-C08** — [ELIQUIS](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0), §§1.1, 5.2–5.3 (2026-11-12). [LOVENOX](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59), §§1.1, 5.1 (2026-05-29). NICE, 2023, [Head injury, NG232](https://www.nice.org.uk/guidance/ng232/chapter/recommendations), §1.5.13. [Warfarin sodium](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=558b7a0d-5490-4c1b-802e-3ab3f1efe760), §§1, 5.1 (2026-06-03).
+- **E-C09** — [LANTUS](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a), §§1, 5.3 (2026-11-26). [GLUCOTROL XL](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eed99b60-d043-4249-9b2a-f05e46fb588d), §§1, 5.1, 10 (2026-07-23). Umpierrez et al., 2024, [Hyperglycemic Crises in Adults With Diabetes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/), Table 1, insulin omission.
+- **E-C10** — [Metformin ER](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1200ea71-8a9e-4e49-bb77-7d9fe0d84ae7), §§1, 5.1 (2026-09-23). [JARDIANCE](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565), §§1, 5.1–5.2 (2026-11-13). [MOUNJARO](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0), §§1, 5.5, 5.10, 11 (2026-12-14). [OZEMPIC](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79), §§1, 5.10, 12.2 (2026-06-10).
+- **E-C11** — [SYMBICORT](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fafa4cf1-99c2-43d5-73ad-51f256de3be0), §§1.1–1.2, 5.4 (2024-11-20). [SPIRIVA RESPIMAT](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b656b14-fcaa-2741-f6f0-e0be48971c02), §§1.1–1.2, 5.1 (2026-08-19). [VENTOLIN HFA](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967), §§1, 5.2, 5.8, 6.1–6.2 (2026-04-06).
+- **E-C12** — [Prednisone](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fec09050-5ac2-451b-a2b9-5a21b2def212), Endocrine Disorders, Immunosuppression, Endocrine adverse reactions (2026-10-01). ESE / Endocrine Society, 2024, [Glucocorticoid-Induced Adrenal Insufficiency](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency), R3.2.
+- **E-C13** — [ZOLOFT](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7), §§1, 5.2–5.3, 5.8 (2025-07-24). [CYMBALTA](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6), §§1, 5.4–5.5, 5.13 (2016-08-08). Yates et al., 2014, [EXTRIP recommendations on TCA poisoning](https://pmc.ncbi.nlm.nih.gov/articles/PMC4282541/), Overview of Tricyclic Antidepressant Poisoning. [Amitriptyline](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=705a2bae-031d-4218-82fe-4346542c0baa), Manifestations of overdose (2025-06-27).
+- **E-C14** — [Haloperidol tablets](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c559b0b0-4087-d12a-e718-c18ccb6811e6), Indications, Cardiovascular Effects, Falls, Neuroleptic Malignant Syndrome, Extrapyramidal Symptoms (2026-03-09).
+- **E-C15** — [LAMICTAL](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7e3572d-56fe-4727-2bb4-013ccca22678), §§1.1–1.2, 5.10 (2026-08-20). [Lithium carbonate ER](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e18d105-662d-4729-aa81-00be7472adde), Indications and Warnings, Lithium Toxicity (2025-08-18).
+- **E-C16** — [VALIUM](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6), §§1, 5.1, 5.3, 6 (2026-12-21). [AMBIEN](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97), §§1, 5.2, 5.7 (2025-02-10). [Morphine sulfate injection](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809), §§1, 5.2–5.3 (2026-10-16). See also E-33 and E-34.
+- **E-C17** — [SYNTHROID](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc), §§1, 5, 6 (2024-02-29). [Methimazole](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=141a91d5-b56e-06d6-e063-6394a90a11ba), Clinical Pharmacology, Agranulocytosis (2026-12-25). De Almeida et al., 2022, [Clinical Review and Update on the Management of Thyroid Storm](https://pmc.ncbi.nlm.nih.gov/articles/PMC9462913/), Introduction.
+
+**Additional verified sources used in this appendix**
+
+- **E-04** — [Resuscitation Council UK, Adult Advanced Life Support Guidelines 2025, Bradycardia](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines). [23-3]; RCUK, 2025, Adult ALS, Bradycardia.
+- **E-47** — [DailyMed, Hydralazine hydrochloride tablets, 2026-12-22, Adverse Reactions.](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7bfec3d-5222-4a26-8f99-6c2a28e14aa6)
+- **E-50** — [PBTC, 2025, Prehospital Blood Transfusion Coalition clinical practice guideline for civilian EMS, §7, p. 2.](https://prehospitaltransfusion.org/wp-content/uploads/2025/06/Prehospital-blood-transfusion-coalition-clinical-practice-guideline-for-civilian-emergency-medical-services.pdf)
+- **E-56** — [AHA 2025 Part 10, §21.9; ASRA, 2020, LAST Checklist v1.1, Lipid emulsion 20%.](https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf?sfvrsn%253D33b348e_2=#page=1)
+- **E-23** — [ADA, Standards of Care in Diabetes 2027, §6, Hypoglycemia Treatment, p. 15](https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15). [23-15]; ADA Standards 2027, recommendation 6.16 and Hypoglycemia Treatment p. 15.
+- **E-13, E-17, E-24, E-31 and E-33–E-38** — Massachusetts Department of Public Health, Statewide Treatment Protocols 2026.2, [§2.3A, p. 18](https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=18), [§2.6A, p. 23](https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=23), [§2.13, p. 37](https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=37), [§2.14, p. 38](https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=38) and [§2.16A, p. 42](https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=42).
+
+## Draft 0.06 — December 28, 2026, citation changes
+
+The preceding inventories are historical. The current reader locations below supersede retired links. The cited chapter or appendix supplies the publication title, issuing body, date and exact locator. Some publisher links require ordinary browser access. See the [audit follow-up](audit-follow-up-2026-12-28.md) and [current access results](draft-0.06-links.tsv).
+
+| Direct source | Reader location and final manuscript line |
+|---|---|
+| <https://academic.oup.com/jbcr/advance-article-pdf/doi/10.1093/jbcr/irad125/53976377/irad125.pdf#page=1> | Appendix C חישוב כוויות ונוזלים (Appendix_C:141) |
+| <https://allergy.org.au/wp-content/uploads/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026.pdf#page=5> | Chapter 39 references (Part_07_Me:2571) |
+| <https://allergy.org.au/wp-content/uploads/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026.pdf#page=6> | Chapter 39 references (Part_07_Me:2571) |
+| <https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf?sfvrsn%253D33b348e_2=#page=1> | E-56 (Appendix_E:366) |
+| <https://boards.bsd.dli.mt.gov/_docs/med/National-Model-EMS-Clinical-Guidelines-Version-3.pdf#page=165> | Chapter 56 references (Part_09_Sp:2948) |
+| <https://braintrauma.org/s/4_pTBI_2nd_edition_guidelines.pdf#page=23> | Appendix I מקורות הפרקים (Appendix_I:92), Chapter 47 references (Part_08_Tr:2110) |
+| <https://braintrauma.org/s/5_pTBI_2nd_edition_treatment_algorithms.pdf#page=8> | Appendix I מקורות הפרקים (Appendix_I:92), Chapter 47 references (Part_08_Tr:2110) |
+| <https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-PALS-Tachyarrhythmia-LngDscrp-250729-Ed.pdf?sc_lang=en#page=2> | Chapter 29 references (Part_06_Ca:793) |
+| <https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/systems-of-care> | Chapter 57 references (Part_10_EM:492) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f> | E-C02 (Appendix_E:476) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6> | E-C13 (Appendix_E:564) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39> | E-C01 (Appendix_E:468) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc> | E-C04 (Appendix_E:492) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1200ea71-8a9e-4e49-bb77-7d9fe0d84ae7> | E-C10 (Appendix_E:540) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=141a91d5-b56e-06d6-e063-6394a90a11ba> | E-C17 (Appendix_E:596) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc> | E-C17 (Appendix_E:596) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6> | E-C16 (Appendix_E:588) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a> | E-C04 (Appendix_E:492) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c> | E-58 (Appendix_E:380) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee> | E-C06 (Appendix_E:508) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36e9478c-5df0-4b47-b97d-de3626d7cb29> | E-15 (Appendix_E:103) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e180dc7-c871-4efc-8755-cae882976c8d> | E-C03 (Appendix_E:484) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59> | E-C08 (Appendix_E:524) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=558b7a0d-5490-4c1b-802e-3ab3f1efe760> | E-C08 (Appendix_E:524) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e18d105-662d-4729-aa81-00be7472adde> | E-C15 (Appendix_E:580) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6df6a2fa-c56c-4eb6-a485-c16585420eb0> | E-63 (Appendix_E:414) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=705a2bae-031d-4218-82fe-4346542c0baa> | E-C13 (Appendix_E:564) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7367289c-b0b0-466a-83e2-558e2985c29f> | E-C03 (Appendix_E:484) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97> | E-C16 (Appendix_E:588) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b656b14-fcaa-2741-f6f0-e0be48971c02> | E-C11 (Appendix_E:548) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e03988e-4bc3-4a68-a69c-dab2d568006a> | E-C04 (Appendix_E:492) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0343397-897b-46d6-943f-a87e07e1de10> | E-C03 (Appendix_E:484) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65> | E-C06 (Appendix_E:508) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8cdec12-81d1-4ef4-82c0-d05d93c37a07> | E-C02 (Appendix_E:476) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79> | E-C10 (Appendix_E:540) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b798601e-a369-4c8b-8235-08900e1b751d> | E-C01 (Appendix_E:468) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b7ed5bf8-ba75-44dc-8f81-96b4ad5766be> | E-57 (Appendix_E:373) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809> | E-C16 (Appendix_E:588) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c559b0b0-4087-d12a-e718-c18ccb6811e6> | E-C14 (Appendix_E:572) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0> | E-C10 (Appendix_E:540) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a> | E-C09 (Appendix_E:532) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7e3572d-56fe-4727-2bb4-013ccca22678> | E-C15 (Appendix_E:580) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc> | E-C05 (Appendix_E:500) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92c5d6b-ff10-4087-36a2-1cfc464cb967> | E-C11 (Appendix_E:548) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227> | E-C07 (Appendix_E:516) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5886220-43b7-46e1-9034-5242ba245bd1> | E-C02 (Appendix_E:476) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84> | Chapter 30 references (Part_06_Ca:1163) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0> | E-C08 (Appendix_E:524) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eed99b60-d043-4249-9b2a-f05e46fb588d> | E-C09 (Appendix_E:532) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8> | E-C07 (Appendix_E:516) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565> | E-C10 (Appendix_E:540) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fafa4cf1-99c2-43d5-73ad-51f256de3be0> | E-C11 (Appendix_E:548) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb08161e-7711-406d-e7b3-ea4515c07983> | E-59 (Appendix_E:387) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7> | E-C13 (Appendix_E:564) |
+| <https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fec09050-5ac2-451b-a2b9-5a21b2def212> | E-C12 (Appendix_E:556) |
+| <https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15> | Appendix E מפתח המקורות מפרק 23 (Appendix_E:616) |
+| <https://emergencymed.org.il/wp-content/uploads/2021/11/chopper.pdf#page=3> | Chapter 57 references (Part_10_EM:495) |
+| <https://emilms.fema.gov/_is0700b/groups/330.html> | Chapter 59 references (Part_10_EM:1443) |
+| <https://extranet.who.int/sph/sites/default/files/document-library/document/D.02%20Facilitators%20Manual%20Debrief%20AAR_sept2019.pdf#page=5> | Chapter 61 references (Part_11_Cl:991) |
+| <https://me.health.gov.il/parenting/raising-children/after-childbirth/initial-care-for-newborn-after-birth/baby-monitor/> | Chapter 53 references (Part_09_Sp:1217) |
+| <https://myasthenia.org/wp-content/uploads/2024/09/MGFA-Cautionary-Drug-List.pdf> | Chapter 55 references (Part_09_Sp:2293) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC11860141/> | E-57 (Appendix_E:373) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC11956280/> | Chapter 45 references (Part_08_Tr:1061), Chapter 48 references (Part_08_Tr:2674), Chapter 51 references (Part_08_Tr:4189) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC4231268/> | E-C01 (Appendix_E:468) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC4282541/> | E-C13 (Appendix_E:564) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC6014052/> | Chapter 50 references (Part_08_Tr:3745) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC7306161/> | 38.3 (Part_07_Me:1833), Chapter 36 references (Part_07_Me:1294) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC7805326/> | Chapter 38 references (Part_07_Me:2053) |
+| <https://pmc.ncbi.nlm.nih.gov/articles/PMC9462913/> | E-C17 (Appendix_E:596) |
+| <https://prehospitaltransfusion.org/wp-content/uploads/2025/06/Prehospital-blood-transfusion-coalition-clinical-practice-guideline-for-civilian-emergency-medical-services.pdf#page=2> | Chapter 48 references (Part_08_Tr:2666) |
+| <https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-%20ischemic-stroke/top-things-to-know> | Chapter 30 references (Part_06_Ca:1164) |
+| <https://publications.aap.org/pediatrics/article-split/158/6/e2026079371/211357/Prehospital-Trauma-Compendium-Prehospital> | Chapter 51 references (Part_08_Tr:4187) |
+| <https://pubmed.ncbi.nlm.nih.gov/41604638/> | Chapter 43 references (Part_07_Me:4500) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf> | Chapter 19 references (Part_03_Pa:1420), Chapter 3 references (Part_01_EM:745) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=15> | Chapter 18 references (Part_03_Pa:1104) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=179> | Chapter 24 references (Part_05_Re:365), Chapter 27 references (Part_05_Re:1577) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=180> | Chapter 24 references (Part_05_Re:365), Chapter 26 references (Part_05_Re:1184) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=182> | Chapter 19 references (Part_03_Pa:1434) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=184> | Chapter 24 references (Part_05_Re:365) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=187> | Chapter 24 references (Part_05_Re:365) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=199> | Chapter 26 references (Part_05_Re:1184) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=24> | Chapter 19 references (Part_03_Pa:1420) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=71> | Chapter 18 references (Part_03_Pa:1104) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=81> | Chapter 8 references (Part_02_Ba:834) |
+| <https://r5trauma.org/wp-content/uploads/2022/11/National-Model-EMS-Clinical-Guidelines_2022.pdf#page=9> | Chapter 16 references (Part_03_Pa:291), Chapter 17 references (Part_03_Pa:670) |
+| <https://wms.org/magazine/magazine/1494/Frostbite-Summary-2024/default.aspx> | Chapter 50 references (Part_08_Tr:3741) |
+| <https://www.ems.gov/assets/EMR_Instructional_Guidelines.pdf#page=86> | Chapter 46 references (Part_08_Tr:1532) |
+| <https://www.gov.il/he/pages/molsa-domestic-violence-neglect-and-abuse-of-the-helpless> | Chapter 54 references (Part_09_Sp:1714) |
+| <https://www.handtevy.com/wp-content/uploads/2025/03/Prehospital-Trauma-Compendium-Management-of-Injured-Pregnant-Patients-A-Position-Statement-and-Resource-Document-of-NAEMSP.pdf#page=2> | Chapter 56 references (Part_09_Sp:2960) |
+| <https://www.marian.edu/simulation-center/osce> | Chapter 61 references (Part_11_Cl:991) |
+| <https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=18> | Appendix E מפתח המקורות מפרק 23 (Appendix_E:609) |
+| <https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=23> | Appendix E מפתח המקורות מפרק 23 (Appendix_E:609) |
+| <https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=37> | Appendix E מפתח המקורות מפרק 23 (Appendix_E:609) |
+| <https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=38> | Appendix E מפתח המקורות מפרק 23 (Appendix_E:609) |
+| <https://www.mass.gov/doc/emergency-medical-services-statewide-treatment-protocols-version-20262-effective-september-1-2026/download#page=42> | Appendix E מפתח המקורות מפרק 23 (Appendix_E:609) |
+| <https://www.mayocliniclabs.com/test-catalog/overview/9109> | Chapter 10 references (Part_02_Ba:1360) |
+| <https://www.rch.org.au/clinicalguide/guideline_index/Fever_and_suspected_or_confirmed_neutropenia/> | Chapter 53 references (Part_09_Sp:1215) |
+| <https://www.resus.org.uk/media/337/download#page=26> | Chapter 24 references (Part_05_Re:382) |
+| <https://www.safercare.vic.gov.au/sites/default/files/2024-12/Abdominal%20wall%20defects%20%20October%202024.pdf#page=5> | Chapter 52 references (Part_09_Sp:547) |
+| <https://www.safercare.vic.gov.au/sites/default/files/2025-04/Subgaleal%20haemorrhage%20Good%20practice%20point.pdf#page=1> | Chapter 52 references (Part_09_Sp:557) |
+| <https://www.sciencedirect.com/science/article/pii/S0007091225006932> | Chapter 25 references (Part_05_Re:799) |
+| <https://www.vdh.virginia.gov/content/uploads/sites/23/Safe_Transport_of_Children_by_EMS-_Interim_Guidance_081425.pdf#page=2> | Chapter 57 references (Part_10_EM:489), Chapter 61 references (Part_11_Cl:990), Chapter 62 references (Part_11_Cl:2241) |
+
+Additional verification of the existing sources is recorded in the [audit follow-up](audit-follow-up-2026-12-28.md).
+
+Additional evidence for E-07. [REMEDYREPACK INC., Adenosine Injection, August 31, 2026](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9508caf5-0e3a-4d32-909d-bff7ea40ec30), Dosage and Administration, Pediatric Patients, supports the saline flush. For the comparative dose sequence see [AHA/AAP 2025, Pediatric Tachyarrhythmia With a Pulse Algorithm, p. 2](https://cpr.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-PALS-Tachyarrhythmia-LngDscrp-250729-Ed.pdf#page=2).

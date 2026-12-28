@@ -53,4 +53,4 @@ Also record new sources in the [reference registry](references.md), and record w
 
 ## Status of existing content
 
-This policy was adopted after draft 0.05. The existing text and bibliographies have **not yet been audited** against it. Some citations may point to subscription content, abstracts or other material this policy does not accept, and not every statement may have a traceable citation. These are to be checked, then replaced or removed, as chapters are reviewed.
+This policy was adopted after draft 0.05. The [draft 0.06 follow-up](audit-follow-up-2026-12-28.md) applied the policy to selected revisions. A complete audit of the legacy text and bibliographies remains pending. Some citations may point to subscription content, abstracts or other material this policy does not accept, and not every statement may have a traceable citation. These are to be checked, then replaced or removed, as chapters are reviewed.

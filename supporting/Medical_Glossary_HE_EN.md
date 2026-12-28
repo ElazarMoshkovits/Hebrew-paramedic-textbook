@@ -15,7 +15,7 @@
 | אוטם ללא עליית ST | Non-ST-elevation myocardial infarction | NSTEMI | — | 30 |
 | אוטם שריר הלב | Myocardial infarction | MI | פגיעה חריפה בשריר הלב עם עדות לאיסכמיה | 30/31 |
 | אוטם שריר הלב עם עליית מקטע ST | ST-Elevation Myocardial Infarction | STEMI | — | 1.7/30/31 |
-| אולטרה־סאונד בנקודת הטיפול | Point-of-care ultrasound | POCUS | — | 18 |
+| אולטרה־סאונד בנקודת הטיפול | Point-of-care ultrasound | POCUS | — | 31/32/46/48 |
 | אוסמוזה | Osmosis | — | מעבר מים דרך קרום בררני | 8 |
 | אוסמולליות | Osmolality | — | ריכוז חלקיקים אוסמוטיים ליחידת מסת ממס | 8 |
 | אופיואיד | Opioid | — | — | 20/23/41 |
@@ -45,7 +45,7 @@
 | אנטיגן | Antigen | — | — | 14 |
 | אנמיה | Anemia | — | מיעוט כושר נשיאת חמצן עקב Hb נמוך | 38/53/54 |
 | אנפילקסיס | Anaphylaxis | — | — | 5.10/23/39/53 |
-| אסיסטולה | Asystole | — | היעדר פעילות חשמלית חדרית מזוהה | 31/33 |
+| אסיסטולה | Asystole | — | היעדר פעילות חשמלית חדרית מזוהה | 29/33 |
 | אספירציה | Aspiration | — | שאיפה של חומר זר לדרכי נשימה | 24/25 |
 | אסתמה | Asthma | — | גנחת הסימפונות | 27 |
 | אפידמיולוגיה | Epidemiology | — | — | 5.1 |
@@ -64,7 +64,7 @@
 | בטיחות המטופל | Patient safety | — | — | 1 |
 | ביו־אינפורמטיקה | Bioinformatics | — | — | 5.9 |
 | ביקרבונט | Bicarbonate | HCO₃⁻ | מימן פחמתי | 8 |
-| בלוטת התריס | Thyroid gland | — | בלוטת המגן | 14 |
+| בלוטת התריס | Thyroid gland | — | בלוטת המגן | 12 |
 | בלענות | Phagocytosis | — | פגוציטוזה | 14 |
 | בססת | Alkalosis | — | תהליך המעלה pH | 8 |
 | בצקת ריאות חריפה | Acute pulmonary edema | APO | — | 27/31 |
@@ -99,9 +99,9 @@
 | דלקת מכסה הגרון | Epiglottitis | — | אפיגלוטיטיס | 27 |
 | דלקת ריאות | Pneumonia | — | — | 27 |
 | דמנציה | Dementia | — | שיטיון | 54 |
-| דפיברילטור חיצוני אוטומטי | Automated external defibrillator | AED | — | 31/33 |
+| דפיברילטור חיצוני אוטומטי | Automated external defibrillator | AED | — | 33 |
 | דפיברילציה | Defibrillation | — | שוק לא מסונכרן | 29/33 |
-| דקירת מחט | Needlestick Injury | — | — | 2.1 |
+| דקירת מחט | Needlestick Injury | — | — | 2.2 |
 | הבטחת איכות | Quality assurance | QA | אבטחת איכות | 1 |
 | הגבלה פיזית | Physical Restraint | — | ריסון פיזי | 3.7 |
 | הגבלת תנועת עמוד השדרה | Spinal Motion Restriction | SMR | — | 2.8 |
@@ -123,7 +123,7 @@
 | היפוקלמיה | Hypokalemia | — | אשלגן נמוך בדם | 8/35 |
 | היפוקסיה | Hypoxia | — | חמצון רקמה לקוי | 6/11/24/32 |
 | היפוקסמיה | Hypoxemia | — | חמצון דם עורקי לקוי | 6/11/24 |
-| היפותלמוס | Hypothalamus | — | — | 14 |
+| היפותלמוס | Hypothalamus | — | — | 12 |
 | היפותרמיה | Hypothermia | — | תת־חום | 50 |
 | היפרגליקמיה | Hyperglycemia | — | גלוקוז גבוה בדם | 35 |
 | היפרדות שליה | Placental abruption | — | — | 56 |
@@ -213,13 +213,13 @@
 | חצוצרה | Fallopian tube | — | — | 12/56 |
 | חרחורים | Crackles | — | קרפיטציות בהאזנה | 24/27 |
 | חרלת | Urticaria | — | אורטיקריה | 39 |
-| חשיפה תעסוקתית | Occupational Exposure | — | — | 2.1 |
+| חשיפה תעסוקתית | Occupational Exposure | — | — | 2.2 |
 | טביעה | Drowning | — | הפרעה נשימתית בעקבות טבילה או שקיעה | 50 |
 | טווח בטיחות יחסי | Therapeutic index | — | מדד תרפויטי | 20 |
 | טחול | Spleen | — | — | 12 |
 | טיהור | Decontamination | Decon | הסרת מזהם | 58 |
 | טיפול מודע־טראומה | Trauma-Informed Care | — | גישה רגישה לטראומה | 3.4/5.7/37.5/55.7 |
-| טיפול מונע לאחר חשיפה | Post-Exposure Prophylaxis | PEP | — | 2.1 |
+| טיפול מונע לאחר חשיפה | Post-Exposure Prophylaxis | PEP | — | 2.2 |
 | טכיפנאה | Tachypnea | — | נשימה מהירה | 24 |
 | טכיקרדיה | Tachycardia | — | קצב לב מהיר | 29 |
 | טכיקרדיה חדרית | Ventricular tachycardia | VT | — | 29 |
@@ -229,8 +229,8 @@
 | טסית דם | Platelet | — | תרומבוציט | 10 |
 | טריאז׳ | Triage | — | מיון לפי דחיפות ומשאבים | 59 |
 | טרכאוסטומיה | Tracheostomy | — | פתח לקנה הנשימה | 55 |
-| יותרת הכליה | Adrenal gland | — | אדרנל | 14 |
-| יותרת המוח | Pituitary gland | — | היפופיזה | 14 |
+| יותרת הכליה | Adrenal gland | — | אדרנל | 12 |
+| יותרת המוח | Pituitary gland | — | היפופיזה | 12 |
 | יחס הסיכון | Risk Ratio | RR | — | 5.11 |
 | יילוד | Neonate | — | 28 הימים הראשונים | 52 |
 | יכולת לקבל החלטה | Decision-Making Capacity | — | יכולת קבלת החלטות; כשירות לקבלת החלטות | 1.3/3.1 |
@@ -244,7 +244,7 @@
 | כיווציות שריר הלב | Contractility | — | יכולת פנימית של שריר הלב לפתח כוח כיווץ, בנפרד מהשפעות קדם־עומס ואחר־עומס | 6–11 |
 | כימי ביולוגי רדיולוגי גרעיני וחומרי נפץ | Chemical, biological, radiological, nuclear and explosive | CBRNE | — | 58 |
 | כליאת כתפיים | Shoulder dystocia | — | — | 56 |
-| כמעט־אירוע | Near Miss | — | כמעט־טעות | 1.5/5.6 |
+| כמעט־אירוע | Near Miss | — | כמעט־טעות | 1.5 |
 | כריתת גרון | Laryngectomy | — | — | 55 |
 | כשירות מינימלית לסטודנט | Student Minimum Competency | SMC | המלצות CoAEMSP | 61 |
 | כשירות משפטית | Legal Competence | — | — | 3.1 |
@@ -293,7 +293,7 @@
 | מכסה הגרון | Epiglottis | — | אפיגלוטיס | 11 |
 | מכת חום | Heat stroke | — | — | 50 |
 | מלנה | Melena | — | צואה שחורה מדימום | 36 |
-| מנגנון או תלונה, פגיעות או מידע, סימנים, טיפול | Mechanism/medical complaint, injuries/information, signs, treatment | MIST | מסגרת מסירה | 4/19 |
+| מנגנון או תלונה, פגיעות או מידע, סימנים, טיפול | Mechanism/medical complaint, injuries/information, signs, treatment | MIST | מסגרת מסירה | 4 |
 | מנה | Dose | — | — | 21 |
 | מנה בדידה בזמן קצר | Bolus | — | בולוס; אינו בהכרח מנת העמסה | 21–22 |
 | מנהל רפואי | Medical Director | — | — | 1.4 |
@@ -324,7 +324,7 @@
 | משבר אדרנלי | Adrenal crisis | — | — | 12/23/35 |
 | משבר מיקסדמטי | Myxedema coma | — | תת־פעילות תריס חמורה | 35/54 |
 | משולש ההערכה בילדים | Pediatric Assessment Triangle | PAT | — | 15/16/24 |
-| מתהמוגלובין | Methemoglobin | MetHb | — | 38/41 |
+| מתהמוגלובין | Methemoglobin | MetHb | — | 11/41 |
 | מתיחה | Strain | — | פגיעת שריר או גיד | 49 |
 | נאדית ריאה | Alveolus | — | אלוואולה | 11 |
 | נוגדן | Antibody | — | — | 14 |
@@ -347,7 +347,7 @@
 | סודיות רפואית | Confidentiality | — | — | 3.3 |
 | סוכרת | Diabetes mellitus | DM | — | 35 |
 | סולם ההכרה של גלזגו | Glasgow Coma Scale | GCS | — | 16/47 |
-| סולם תגובה מהיר | Alert, Voice, Pain/Pressure, Unresponsive | AVPU | ערני, קול, לחץ/כאב, ללא תגובה | 17/34 |
+| סולם תגובה מהיר | Alert, Voice, Pain/Pressure, Unresponsive | AVPU | ערני, קול, לחץ/כאב, ללא תגובה | 16/34 |
 | סורפקטנט | Surfactant | — | חומר מפחית מתח פנים | 11/52 |
 | סטטוס אפילפטיקוס | Status epilepticus | SE | פרכוס ממושך/חוזר ללא התאוששות בהתאם להגדרה | 34 |
 | סטרידור | Stridor | — | רעש נשימתי ממקור נתיב עליון | 24/27 |
@@ -405,7 +405,7 @@
 | פרמדיק | Paramedic | — | — | 1 |
 | פרמקודינמיקה | Pharmacodynamics | — | מה התרופה עושה לגוף | 20 |
 | פרמקוקינטיקה | Pharmacokinetics | — | מה הגוף עושה לתרופה | 20 |
-| פרפור חדרים | Ventricular fibrillation | VF | — | 29/31/33 |
+| פרפור חדרים | Ventricular fibrillation | VF | — | 29/33 |
 | פרפור עליות | Atrial fibrillation | AF | — | 29 |
 | פתיחת נתיב דרך קרום הקריקו־תירואיד | Cricothyrotomy | — | — | 25 |
 | צדי | Lateral | — | לטרלי | 6 |
@@ -423,14 +423,14 @@
 | קדמי | Anterior | — | ונטרלי בהקשר המתאים | 6 |
 | קוצר נשימה | Dyspnea | — | דיספנאה | 6–11/24/27 |
 | קיבה | Stomach | — | — | 12 |
-| קיבולת חיונית מאומצת | Forced vital capacity | FVC | — | 11/24 |
+| קיבולת חיונית מאומצת | Forced vital capacity | FVC | — | 34/55 |
 | קיצוב דרך העור | Transcutaneous pacing | TCP | — | 29 |
 | קנה הנשימה | Trachea | — | — | 11 |
 | קפנוגרפיה | Capnography | — | ניטור גל פחמן דו־חמצני | 18/25/26 |
 | קצב לב | Heart rate | HR | מספר פעימות הלב בדקה. הקצב החשמלי באק״ג עשוי להיות שונה מקצב הדופק המוחש | 18 |
 | קצב נשימה | Respiratory rate | RR | — | 18 |
 | קצב סינוס | Sinus rhythm | — | — | 29 |
-| קרבוקסי־המוגלובין | Carboxyhemoglobin | COHb | — | 38/41 |
+| קרבוקסי־המוגלובין | Carboxyhemoglobin | COHb | — | 11/41 |
 | קרום התא | Cell membrane | — | ממברנה | 7 |
 | קרומי המוח | Meninges | — | — | 9 |
 | קרופ | Croup | — | דלקת נתיב עליון אופיינית בילדים | 27/53 |
@@ -503,7 +503,7 @@
 | תסמונת מצוקה נשימתית חדה | Acute respiratory distress syndrome | ARDS | — | 27 |
 | תסמונת רעילות | Toxidrome | — | טוקסידרום | 41 |
 | תפוקת הלב | Cardiac output | CO | נפח הדם הנפלט מחדר בדקה | 6–11 |
-| תקשורת במעגל סגור | Closed-Loop Communication | — | — | 1.6/4.7 |
+| תקשורת במעגל סגור | Closed-Loop Communication | — | — | 1.6/4.4 |
 | תרבות בטיחות | Safety Culture | — | — | 1.5 |
 | תרבות הוגנת | Just Culture | — | — | 1.5 |
 | תשישות חום | Heat exhaustion | — | — | 50 |
@@ -531,7 +531,7 @@
 | אירוע ביולוגי חריג | Unusual Biological Incident | אבח״ר | אירוע תחלואה חריגה המחייב תיאום עם גורמי בריאות הציבור | 5.4/59.5 |
 | מטמיזול | Metamizole (Dipyrone) | — | אופטלגין; ראו כרטיס E-62 | 23.4 |
 | איזוסורביד דיניטראט | Isosorbide Dinitrate | ISDN | איזוקט; ראו כרטיס E-63 | 23.1/27.4 |
-| דרופרידול | Droperidol | — | ראו כרטיס E-64 | 23.4/42.3 |
+| דרופרידול | Droperidol | — | ראו כרטיס E-64 | 23.4/42.8 |
 | הפרין | Heparin | — | נוגד קרישה; ראו כרטיס E-65 | 23.1/30.4 |
 | טרמדול | Tramadol | — | טרמדקס; ראו כרטיס E-66 | 23.4 |
 | מטופרולול | Metoprolol | — | חוסם בטא; ראו כרטיס E-67 | 23.1/29.3 |
