@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.07 — 2026-12-28
+
+- Continue the [medical review](docs/audit-follow-up-0.07.md) with 142 entries in the [change register](docs/draft-0.07-changes.tsv). Check adult ACS, stroke, ECG criteria, obstetric trauma, neonatal care, pediatric glucose guidance and selected device and medication sources.
+- Distinguish the two Massachusetts protocol versions, identify the WAO poster independently of the 2026 treatment text, and clarify the role of each source in the drug cards and exercises.
+- Add device-specific practice examples for pressure dressings and electric suction. Clarify airway and suction options for congenital diaphragmatic hernia and reconcile the answer with the teaching section.
+- Rebuild the Hebrew PDF and verify illustrations, clinical quantities, navigation, source links, page geometry and curriculum coverage. See [remaining professional review requirements](docs/verification.md).
+
 ## 0.06 — 2026-12-28
 
 - Adopt the [source policy](docs/source-policy.md) and incorporate the [external audit](docs/audit-2026-12-27.md) and [follow-up review](docs/audit-follow-up-2026-12-28.md). The [change register](docs/draft-0.06-changes.tsv) includes 167 original entries and 285 follow-up entries.

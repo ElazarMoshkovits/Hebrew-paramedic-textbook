@@ -245,7 +245,7 @@
 
 - AHA, ACC, HRS, [Clinical Competence in ECG and Ambulatory ECG, p.3](https://www.ahajournals.org/doi/pdf/10.1161/circ.104.25.3169#page=3), כיול 25 mm/s ו־10 mm/mV.
 - AHA/ACCF/HRS, [ECG Standardization Part III, 2009](https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.108.191095#page=2), הולכה, QRS וקדם־עירור. ראו פרקים 28–29 להגדרות והקשרים.
-- ACC/AHA/ACEP/NAEMSP/SCAI, [2025 ACS Guidelines Table 3 and §3.1.1](https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009), פענוח איסכמיה, חיבורים אחוריים ו־STEMI.
+- ACC/AHA/ACEP/NAEMSP/SCAI, [2025 ACS Guidelines, Table 3 and §3.1.1, p.e780](https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001309?download=true#page=10), פענוח איסכמיה, חיבורים אחוריים ו־STEMI.
 - AHA, [Adult ALS 2025](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support), [Electrical Cardioversion Algorithm](https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Electrical-Cardioversion-250514.pdf#page=1), פרקים 29–31 ו־33.
 - UKKA, [Hyperkalemia in Adults, July 2026](https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf), שינויים רעילים וטיפול.
 - ראו פרקים 28–31, 35, 60 ו־62 לתרגול נוסף. יש להשלים ביקורת מקצועית של האיורים והכללתם בהכשרת ECG מפוקחת. נתוני הכיול והאיורים נוצרו במיוחד עבור ספר זה בדצמבר 2026.

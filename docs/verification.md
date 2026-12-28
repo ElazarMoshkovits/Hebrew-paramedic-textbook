@@ -1,36 +1,34 @@
-# Draft 0.06 verification and outstanding clinical review
+# Draft 0.07 verification and outstanding clinical review
 
-December 28, 2026. The [December 27 audit](audit-2026-12-27.md) was merged at commit `ac3146e`. The [follow-up report](audit-follow-up-2026-12-28.md) documents the subsequent checks and corrections. The [change register](draft-0.06-changes.tsv) includes 167 original entries and 285 follow-up entries. The [previous verification record](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.05/docs/verification.md) provides the comparison baseline.
+December 28, 2026. The baseline is [draft 0.06](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/tree/v0.06), commit `e14c87e`. The [medical follow-up](audit-follow-up-0.07.md) documents checks against the December 27 audit. The [change register](draft-0.07-changes.tsv) identifies 142 revisions and the [reference registry](references.md) records the new citations and reader locations.
 
 ## Clinical and curriculum review
 
-Independent reviewers examined the changes across the 11 parts and nine appendices. They checked selected claims against the underlying clinical publications, compared the Israeli pathways with their linked source pages and reconciled the medication cards with the relevant teaching passages. The follow-up includes 17 chronic medication cards, the complete set of 22 protocol approval markers and the high-priority questions from the audit. The [reference registry](references.md) identifies the supporting publications and [link inventory](draft-0.06-links.tsv) records access outcomes. A complete clinical source audit of the legacy text remains open.
+Independent reviewers compared the clinical revisions with primary sources and cross-checked the changes in the chapters, appendices, exercises and drug cards. They reviewed the equipment examples, drug protocols, obstetric trauma, neonatal care, anaphylaxis and cardiovascular material. They corrected the PALS source locator and distinguished the neonatal airway and gastric suction guidance across the cited protocols. The [link inventory](draft-0.07-links.tsv) distinguishes new access checks from inherited results.
 
-The [curriculum review](draft-0.06-curriculum-review.md) confirmed 1,062 baseline identities, 24 supplemental MUCC criteria, 421 learning objectives and 121 skills and institutional entries. The local crosswalk includes 128 topics with usable linked evidence and two explicitly unresolved lessons. The prior evidence status and supervision requirements remain in force.
+All 1,062 curriculum identities, 24 additional MUCC criteria, 421 learning objectives, and 121 skills and institutional entries were reconciled. The [curriculum review](draft-0.07-curriculum-review.md) records the two local equipment lessons for which the source still lacks instructions.
 
 ## Release PDF
 
-The [manifest](draft-0.06-manifest.json) binds the PDF to 20 manuscript files and 196 images. The release check compares all 216 source hashes and the entire PDF.
+The [manifest](draft-0.07-manifest.json) covers 20 manuscript files and 196 images. The release check verified the 216 source hashes and PDF hash.
 
-- File `Paramedic_Textbook_HE_Draft_0.06_Israeli_EMS.pdf`
-- 1,677 pages, 60,009,383 bytes, 1,666 portrait and 11 landscape pages
-- SHA-256 `a28c24129dc54d789883f9f1724fb35786d6e60353c96ddb38fa96f8e3265f46`
+- File `Paramedic_Textbook_HE_Draft_0.07_Israeli_EMS.pdf`
+- 1,678 pages, 60,067,712 bytes, 1,667 portrait pages and 11 landscape pages
+- SHA-256 `5dfe2181e545226d7bdfd4419a131113a4a8302755473169a6cc9c6654c24c04`
 
 | Check | Result |
 |---|---|
-| Text and page geometry | All 71 regions passed. Zero deficient source alphanumeric characters, missing critical symbols, replacement characters or out-of-bounds text. All 1,676 numbered pages and footer links passed. |
-| Navigation | All 976 named destinations and 810 outline entries resolved. The production verifier checked 733 printed page references. The independent checker matched 703 front contents rows to their destinations. All 9,013 internal and 12,944 external link annotations passed structural checks. |
-| Source links | All 4,841 explicit manuscript citation occurrences were represented in their source regions. All 245 distinct Israeli ALS targets were present. Structural verification checks link annotations. Network access is reported separately. |
-| Artwork | All 166 chapter illustrations and 30 ECG plates matched their catalog pixels. No missing, unexpected or duplicated rasters. All chapter figure destinations, 64 third-party credit checks and 30 ECG scale measurements passed. |
-| Visual review | Compared every page body with draft 0.05, inspected all 458 changed bodies in the first reviewed export and checked the 11 landscape pages. The final corrections changed 18 pages, each reviewed again. All other 1,659 complete page rasters matched the reviewed export exactly. |
+| Text and geometry | All 71 regions passed. No missing source alphanumeric characters, critical symbol deficits, replacement glyphs or text outside the page bounds. All 1,677 numbered pages and footer links passed. |
+| Navigation | All 976 named destinations, 810 outline entries, 9,023 internal links and 13,033 external link annotations passed structural checks. The print verifier matched 733 page references. The independent check matched 703 front contents entries to their destinations. |
+| Source references | All 4,875 explicit manuscript URL occurrences were represented in their reader regions, including 1,612 Israeli reference citations and 245 distinct local targets. These are PDF annotation checks. External access results are in the link inventory. |
+| Artwork | All 166 chapter illustrations and 30 ECG plates matched the catalog pixels. All figure anchors, 64 third-party credit checks and 30 ECG measurements passed. |
+| Visual review | Compared all pages to draft 0.06. Reviewers inspected 236 changed page bodies and the landscape pages. The final neonatal revisions changed pp. 1201, 1202 and 1210. All three were independently checked in full, and the other 1,675 complete pages matched the reviewed export exactly. |
 
 ## Right-to-left numerical verification
 
-The whole-book scan compared 7,801 expected expressions with the rendered text and physical glyph positions. Logical extraction matched 7,786. Reviewers reconciled the 14 inherited extraction differences and one additional calculation on p. 1554. The printed burn-fluid exercise displays `80×25×2=4,000 mL` and the subsequent rate of 214.3 mL/h.
+The whole-book inventory contained 7,807 expressions. Logical extraction matched 7,792, with the same 15 residuals reconciled in draft 0.06. Strict same-line checks matched 5,972 expressions and 2,881 of 3,057 Hebrew number-unit pairs. Line breaks, bidirectional text and alternate glyph encodings affect those counts. Reviewers reconciled changes in the residuals with the baseline and rendered passages.
 
-Strict same-line matching located 5,964 expressions and 2,843 of 3,013 Hebrew number-unit pairs. These conservative tests can miss line breaks, mirrored comparison signs and mixed-direction text. The review compared residuals with the accepted baseline and checked the affected clinical passages in the rendered PDF. The final directed inventory covered 867 blocks. Of these, 773 had the same source passage, raster, extracted text and glyph order as reviewed material. The other 94 underwent fresh checks, including 875 expression groups, 74 flagged groups and two passages that continue over a page boundary. Reviewers also checked 68 historical groups. No clinical numerical rendering error remained in these checks.
-
-The separate source-link geometry audit associated all 3,518 numeral tokens and 391 left-to-right ranges with the correct labels for 244 numbered Israeli source targets. The 245th target is the unnumbered reference document.
+The directed assessment covered 104 changed blocks on 90 pages and 1,028 groups. Reviewers examined all 46 flagged groups and the three low-confidence windows spanning page breaks. They also checked numerical associations in 71 supplementary passages. No unresolved numerical rendering error was found in the reviewed material. The final link geometry check matched 3,523 numeral tokens and 391 left-to-right ranges across 244 numbered Israeli source targets.
 
 ## Source discrepancies and issues requiring professional clarification
 
@@ -63,8 +61,11 @@ The following differences in the 2024 publication, and between the publication a
 
 ## Remaining professional review requirements
 
+- Confirm the applicable Massachusetts order before using the comparative examples. The two official files disagree about the EMT albuterol repeat ceiling and pediatric subcutaneous morphine. The dextrose repeat ceiling requires clarification. [Massachusetts 2026.2](https://www.mass.gov/lists/emergency-medical-services-statewide-treatment-protocols)
+- Validate the alternate neonatal airway and gastric decompression pathways with the neonatal service and the equipment for each station with the local training lead. The two new examples fill a teaching gap using separate professional sources. The local publication’s missing lessons remain documented in the crosswalk.
+
 - Confirm the current tracheostomy algorithms before use. The [NTSP adult material](https://tracheostomy.org.uk/ntsp-algorithms-and-bedheads) has a scheduled review date of January 1, 2027. The pediatric materials have earlier review dates.
-- Complete the outstanding checks in the [18 original audit reports](audit-2026-12-27.md), including inaccessible professional guidance, the full primary text of the adult ACS and universal myocardial infarction definition sources, and source support for inherited material. The [follow-up](audit-follow-up-2026-12-28.md) records the checks already completed. The 2026 ISPAD HHS section was available for review, while the separate pediatric hypoglycemia update remains pending.
+- The [18 original audit reports](audit-2026-12-27.md) contain additional items beyond the focused checks in the [0.06 report](audit-follow-up-2026-12-28.md) and [0.07 follow-up](audit-follow-up-0.07.md). Remaining work includes inaccessible or abstract-only publications, the California jury instructions, selected specialist and device sources and legacy claims that have yet to be compared with their citations. The 2026 ISPAD HHS section was available for review. The separate pediatric hypoglycemia update remains pending.
 
 - The [source policy](source-policy.md) review is incomplete for the legacy text and bibliographies. Check each citation for free full-text access, professional authorship and traceability, and replace or remove content that does not meet it.
 
@@ -77,5 +78,5 @@ The draft is an educational source reconciliation and internal medical/editorial
 - Full-text review of the November 2026 ISPAD pediatric hypoglycemia update and December 2026 NASEMSO prehospital transfusion guideline remains pending as documented in [international source access](references.md#newly-released-guideline-access). The cited local source edition was available in full except the two device lesson pages noted above.
 - Material changes to accepted medical text, dose examples, algorithms, references and artwork require renewed nonauthor review. All artwork/third-party credits and source links are maintained in the [catalog](../assets/illustrations/catalog.json) and [attribution file](../assets/illustrations/ATTRIBUTION.md).
 
-The earlier [draft 0.04 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.04/docs/verification.md), [draft 0.03 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.03/docs/verification.md) and [draft 0.02 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.02/docs/verification.md) are preserved by release tag.
+The [draft 0.06 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.06/docs/verification.md), [draft 0.04 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.04/docs/verification.md), [draft 0.03 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.03/docs/verification.md) and [draft 0.02 verification report](https://github.com/ElazarMoshkovits/Hebrew-paramedic-textbook/blob/v0.02/docs/verification.md) are preserved by release tag.
 - A [December 27, 2026 audit](audit-2026-12-27.md) read the whole book and fixed errors found. It did not verify every statement; see its open items.
